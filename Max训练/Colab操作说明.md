@@ -169,6 +169,25 @@ bash colab/colab.sh download -s max /content/max_status.txt /tmp/max_status.txt 
 
 会显示当前任务、GPU 占用、最近一次同步时间，以及最新的训练或验证记录。
 
+### 本机看门狗
+
+```bash
+bash colab/watchdog.sh
+```
+
+它每分钟读取一次远端状态：
+
+- **一个阶段正常结束、且阶段检查通过：**在同一会话里自动开始下一阶段，顺序是 warmup → distill → finetune → quality → finish；finish 依次做校准、正式评测和导出。全部完成后关闭所有 L4 会话。
+- **遇到任何问题：**停止训练，关闭所有 L4 会话，不重开会话、也不续训。下列情况都算问题：
+  - 训练进程非 0 退出，或阶段检查没通过；
+  - 连续 5 次读不到状态，比如会话到了时长上限；
+  - 状态 10 分钟没有更新；
+  - 最新训练记录 40 分钟没有变化；
+  - 自动开始下一阶段后 15 分钟内没有运行起来。
+- **会话列表读不到时：**报告"无法核实"，不会误报为已关闭。
+
+关机前，它会把最后的状态和会话日志取回到 WSL 的 `~/.cache/pose69/`（`last_status.txt`、`last_session.log`），运行记录在同目录的 `watchdog.log`。看门狗跑在本机，电脑休眠时无法工作。离线测试见 `tests/test_watchdog.sh`（8 项）。
+
 ### 主动停止
 
 ```bash

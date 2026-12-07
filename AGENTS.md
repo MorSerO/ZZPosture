@@ -14,6 +14,10 @@
 
 ## 1. 最新任务与当前状态
 
+2026-12-07 L4会话max在分配后约2小时25分钟（训练约2小时、第1490步）消失，看门狗连续5次读不到状态后核对会话已不存在，按用户规则停机、未重开，会话列表为空、计算单元余额193.43（本会话约扣6.5）。Drive上保留的断点为warmup第1200步（epoch 0，offset 76800），last.pt 3,753,092,992字节，Drive端SHA-256与收据一致；第1201–1490步需重算。断开原因未确认：可能与本地`colab exec`客户端早已退出、AI Pro无后台执行有关，也可能是平台回收，并非FAQ所说约12小时上限。
+
+2026-12-07用户要求：训练中遇到任何问题（进程意外停止、会话时长上限等）一律直接停止训练，不尝试重开，确保关闭所有L4会话后再通知用户。已新增`Max训练/colab/watchdog.sh`并在本机后台运行：进程退出（含正常完成）、连续5次读不到状态、状态10分钟未更新、步数40分钟未前进时，取回最后状态与会话日志，再停止全部L4会话并核对列表；不重开会话。用户随后决定阶段正常完成后自动接下一阶段：看门狗改为阶段检查通过后在同一会话依次启动distill→finetune→quality→finish，finish的export完成后关闭全部L4；任何问题仍停机不重开。会话列表命令失败时报告COULD NOT VERIFY而非已关闭。`tests/test_watchdog.sh`用假CLI覆盖8种情况全部通过。新版于第290步时替换旧看门狗，首次Drive同步已完成。
+
 2026-12-07 Max在Colab L4开训。第37次申请分到L4（此前约半小时均Service Unavailable）；实际扣费2.73计算单元/小时。L4机器12核CPU、22 GiB可用显存、PyTorch 2.14.1+cu130。首次`setup.py`用时16.0分钟（从Drive解压COCO 5.2分钟、Open Images 7.6分钟），MAE 292个张量/303,098,880参数载入，模型312,748,531参数，config/data/teachers检查通过。`bench.py`：微批8开梯度检查点11.68人/秒、峰值6.24 GiB；微批8关检查点14.55人/秒、11.53 GiB；微批16开检查点11.77人/秒、8.37 GiB；供图8线程172.2人/秒。按14.55人/秒估真值锚定9.1、蒸馏101.3、精调24.2小时，合计134.6小时（不含验证、保存、质量阶段和会话重开），约367计算单元。据此把两份配置的`models.max.checkpointing`改为false，重打`max_code.zip`（190,820字节）后重跑setup（0.4分钟）并启动`train_warmup.py`；开训后约14.2人/秒、GPU 100%、显存13.7 GB，loss由第20步0.137降到第30步0.105。新增`Max训练/colab/watch.sh`在WSL每分钟读取远端状态。Colab CLI本地进程退出后远端训练继续；每次新会话`drivemount`都需用户浏览器授权。根目录已于同日`git init`并首次提交（ce1221f），数据/权重/环境/预测输出由.gitignore排除，.gitattributes关闭换行转换。
 
 2026-12-07 Drive数据准备完成。`base`四个文件由本机rclone上传（约60分钟，`index.sqlite`中途自动重传一次），Drive端SHA-256与`SHA256SUMS.json`一致。CPU会话prep（2核、226 GB盘）运行`prefetch.py`用时28.5分钟：从官方源下载100,743张图（21.83 GiB）并校验，打包写入Drive `pose69_max/images/`（coco2017.tar 9,309,317,120字节、openimages.tar 14,314,680,320字节、local_images_meta.tar 28,477,440字节，PACKED.json大小一致，清单指纹与索引相同）；MAE权重1,213,314,565字节存于`pose69_max/pretrained/`，SHA-256为`d2ceff4892889d0c0f5418fa8bcb02e6a25a37fc3bdc0619c3cacd7d3d05c39f`，GPU会话的`write_config`从Drive记录读取。会话已停止，计算单元200.00→199.95。Colab CLI的`exec`默认30秒无输出即报超时并退出本地进程，远端程序不受影响，操作说明已对所有长任务加`--timeout 0`；`drivemount`要在浏览器授权后回终端按回车。下一步为开L4会话运行`setup.py`与`bench.py`。

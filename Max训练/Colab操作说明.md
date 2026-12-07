@@ -155,6 +155,14 @@ bash colab/colab.sh exec -s max --timeout 0 -f colab/train_quality.py
 
 ### 查看进度
 
+实时查看（每分钟刷新，Ctrl+C 只退出查看）：
+
+```bash
+bash colab/watch.sh
+```
+
+只看一次：
+
 ```bash
 bash colab/colab.sh download -s max /content/max_status.txt /tmp/max_status.txt && cat /tmp/max_status.txt
 ```

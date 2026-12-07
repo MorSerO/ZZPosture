@@ -31,7 +31,7 @@
       "batch_size": 8,
       "grad_accum": 8,
       "eval_batch": 8,
-      "checkpointing": true,
+      "checkpointing": false,
       "optimizer": "adamw",
       "warmup_init": "mae",
       "mae_checkpoint": "pretrained/mae_pretrain_vit_large.pth",

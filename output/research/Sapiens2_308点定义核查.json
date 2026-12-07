@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-12",
+  "status": "static_point_definition_comparison",
+  "source": "https://github.com/facebookresearch/sapiens2/blob/main/sapiens/pose/configs/_base_/keypoints308.py",
+  "verification_method": "Manual inspection of official source sections through web, with declared grouping and tooth-removal arithmetic; not model execution.",
+  "declared_keypoints": 344,
+  "teeth_removed": 36,
+  "final_keypoints": 308,
+  "groups": {
+    "body": 17,
+    "foot": 6,
+    "hand_fingers": 40,
+    "extra_body": 7,
+    "face_after_tooth_removal": 238
+  },
+  "extra_body_names": [
+    "neck",
+    "left_olecranon",
+    "right_olecranon",
+    "left_cubital_fossa",
+    "right_cubital_fossa",
+    "left_acromion",
+    "right_acromion"
+  ],
+  "ear_landmark_name_examples": [
+    "l_bottom_point_of_tragus",
+    "l_protruding_point_of_tragus",
+    "l_top_point_of_tragus",
+    "r_bottom_point_of_tragus",
+    "r_protruding_point_of_tragus",
+    "r_top_point_of_tragus"
+  ],
+  "gpa_chain_not_defined_in_the_308_body_groups": [
+    "pelv",
+    "spin",
+    "spi1",
+    "spi2",
+    "spi3",
+    "head",
+    "htop"
+  ],
+  "explicit_C7_ASIS_PSIS_labels_in_the_308_body_groups": false,
+  "raw_config_download_completed": false,
+  "raw_source_retained": false,
+  "remote_python_executed": false,
+  "model_inference_executed": false,
+  "new_weights_downloaded": false,
+  "clinical_validity_established": false,
+  "candidate_69_modified": false,
+  "document_sha256": "cddf712608eaa751bbc0071b258c961abaf54d3134e45ee43a0b52066d1e5e7b",
+  "existing_reference_sha256": {
+    "output/research/69点候选点表与指标依赖.json": "7494740f6e57ae99402388c31b52d58c91f5ecdd00ae536f864379aedcb61ba2",
+    "34点模型测试/实验/20261108_full_gpu_001/models/metrabs-l-384/joint_mapping.json": "ef5362c4ae46bf0f37004dee6478bb1e18f1267073c06d742edf1aeb21a3e721"
+  }
+}

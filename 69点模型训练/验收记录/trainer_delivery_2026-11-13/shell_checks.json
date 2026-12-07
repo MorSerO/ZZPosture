@@ -1,0 +1,26 @@
+{
+  "state": "passed",
+  "checks": [
+    {
+      "script": "label_common_teachers.sh",
+      "exit_code": 0
+    },
+    {
+      "script": "prepare_ready_data.sh",
+      "exit_code": 0
+    },
+    {
+      "script": "run_flash_preview.sh",
+      "exit_code": 0
+    },
+    {
+      "script": "run_stage.sh",
+      "exit_code": 0
+    },
+    {
+      "script": "setup_env.sh",
+      "exit_code": 0
+    }
+  ],
+  "scripts_executed": false
+}

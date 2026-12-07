@@ -1,0 +1,344 @@
+nohup: ignoring input
+[     8.6s] Checking the GPU attention path before loading the 5B model.
+[    10.9s] Verifying config.json SHA256
+[    10.9s] Verifying model.safetensors SHA256
+[    30.9s] Hash check model.safetensors still running (20s)
+[    32.5s] Verifying preprocessor_config.json SHA256
+[    32.5s] Starting probe: 5 images
+[     5.6s] Dependencies accepted; verifying cohort and pinned model files.
+[     6.7s] Verifying config.json SHA256
+[     6.7s] Verifying model.safetensors SHA256
+[    25.0s] Verifying preprocessor_config.json SHA256
+[    28.7s] Loading the pinned 5B checkpoint on CUDA; this phase can take several minutes.
+
+Loading weights:   0%|          | 0/967 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 30/967 [00:00<00:03, 263.23it/s]
+Loading weights:   8%|▊         | 81/967 [00:00<00:02, 364.55it/s]
+Loading weights:  15%|█▌        | 149/967 [00:00<00:01, 444.96it/s]
+Loading weights:  22%|██▏       | 217/967 [00:00<00:01, 508.38it/s]
+Loading weights:  31%|███       | 301/967 [00:00<00:01, 615.89it/s]
+Loading weights:  38%|███▊      | 364/967 [00:00<00:00, 615.54it/s]
+Loading weights:  44%|████▍     | 427/967 [00:00<00:00, 591.92it/s]
+Loading weights:  51%|█████     | 489/967 [00:00<00:00, 580.78it/s]
+Loading weights:  57%|█████▋    | 548/967 [00:01<00:00, 530.96it/s]
+Loading weights:  65%|██████▍   | 625/967 [00:01<00:00, 551.28it/s]
+Loading weights:  72%|███████▏  | 693/967 [00:01<00:00, 561.79it/s]
+Loading weights:  79%|███████▊  | 761/967 [00:01<00:00, 568.48it/s]
+Loading weights:  87%|████████▋ | 842/967 [00:01<00:00, 631.89it/s]
+Loading weights:  94%|█████████▍| 907/967 [00:01<00:00, 618.19it/s]
+Loading weights: 100%|██████████| 967/967 [00:01<00:00, 566.18it/s]
+[    31.7s] Checkpoint loaded; beginning real CUDA profiling and warmup.
+[    31.7s] Running CUDA heavy-operation profiling on the first real person.
+[    35.3s] GPU execution accepted; warmup count=5
+[    37.2s] Warmup 5/5
+[    51.6s] Images 5/5; persons 6/6; elapsed model loop 14.4s
+[    51.7s] Scoring body17 and foot6 AP; full-308 accuracy is not available from this reference set.
+[    51.7s] Re-scoring saved baseline coordinates: dwpose-l-384
+[    51.8s] Re-scoring saved baseline coordinates: dwpose-m-256
+[    52.0s] Re-scoring saved baseline coordinates: rtmw-l-256
+[    52.1s] Re-scoring saved baseline coordinates: rtmw-l-384
+[    52.2s] Re-scoring saved baseline coordinates: vitpose-plus-b-133
+[    52.4s] Re-scoring saved baseline coordinates: vitpose-plus-h-133
+[    52.5s] Re-scoring saved baseline coordinates: vitpose-plus-l-133
+[    52.6s] Re-scoring saved baseline coordinates: vitpose-plus-s-133
+[    54.9s] Report, part tables, joint tables and comparison plots saved.
+[    55.0s] Completed 2026-11-12_probe_001; model-only full-cohort estimate 17.9 minutes
+[    89.3s] Starting pilot: 50 images
+[     7.6s] Dependencies accepted; verifying cohort and pinned model files.
+[     9.0s] Verifying config.json SHA256
+[     9.0s] Verifying model.safetensors SHA256
+[    29.0s] Hash check model.safetensors still running (20s)
+[    29.7s] Verifying preprocessor_config.json SHA256
+[    33.9s] Loading the pinned 5B checkpoint on CUDA; this phase can take several minutes.
+
+Loading weights:   0%|          | 0/967 [00:00<?, ?it/s]
+Loading weights:   5%|▍         | 47/967 [00:00<00:02, 342.14it/s]
+Loading weights:  12%|█▏        | 115/967 [00:00<00:02, 415.73it/s]
+Loading weights:  17%|█▋        | 166/967 [00:00<00:01, 426.66it/s]
+Loading weights:  24%|██▍       | 234/967 [00:00<00:01, 489.99it/s]
+Loading weights:  29%|██▉       | 285/967 [00:00<00:01, 461.96it/s]
+Loading weights:  37%|███▋      | 353/967 [00:00<00:01, 477.88it/s]
+Loading weights:  44%|████▎     | 421/967 [00:00<00:01, 510.25it/s]
+Loading weights:  51%|█████     | 489/967 [00:01<00:00, 526.61it/s]
+Loading weights:  58%|█████▊    | 557/967 [00:01<00:00, 553.44it/s]
+Loading weights:  65%|██████▍   | 625/967 [00:01<00:00, 549.50it/s]
+Loading weights:  72%|███████▏  | 693/967 [00:01<00:00, 580.02it/s]
+Loading weights:  79%|███████▊  | 761/967 [00:01<00:00, 531.85it/s]
+Loading weights:  86%|████████▌ | 829/967 [00:01<00:00, 520.97it/s]
+Loading weights:  93%|█████████▎| 897/967 [00:01<00:00, 538.34it/s]
+Loading weights: 100%|█████████▉| 966/967 [00:01<00:00, 561.21it/s]
+Loading weights: 100%|██████████| 967/967 [00:01<00:00, 519.22it/s]
+[    36.9s] Checkpoint loaded; beginning real CUDA profiling and warmup.
+[    36.9s] Running CUDA heavy-operation profiling on the first real person.
+[    39.6s] GPU execution accepted; warmup count=50
+[    43.5s] Warmup 10/50
+[    47.3s] Warmup 20/50
+[    51.2s] Warmup 30/50
+[    55.0s] Warmup 40/50
+[    58.9s] Warmup 50/50
+[    70.5s] Images 5/50; persons 6/120; elapsed model loop 11.6s
+[    73.7s] Images 10/50; persons 14/120; elapsed model loop 14.8s
+[    76.0s] Images 15/50; persons 20/120; elapsed model loop 17.1s
+[    81.8s] Images 20/50; persons 35/120; elapsed model loop 22.9s
+[    84.9s] Images 25/50; persons 43/120; elapsed model loop 26.0s
+[    87.6s] Images 30/50; persons 50/120; elapsed model loop 28.7s
+[    93.0s] Images 35/50; persons 64/120; elapsed model loop 34.1s
+[   104.5s] Images 40/50; persons 94/120; elapsed model loop 45.6s
+[   109.1s] Images 45/50; persons 106/120; elapsed model loop 50.3s
+[   114.5s] Images 50/50; persons 120/120; elapsed model loop 55.7s
+[   114.7s] Scoring body17 and foot6 AP; full-308 accuracy is not available from this reference set.
+[   114.8s] Re-scoring saved baseline coordinates: dwpose-l-384
+[   117.3s] Re-scoring saved baseline coordinates: dwpose-m-256
+[   119.7s] Re-scoring saved baseline coordinates: rtmw-l-256
+[   122.1s] Re-scoring saved baseline coordinates: rtmw-l-384
+[   124.6s] Re-scoring saved baseline coordinates: vitpose-plus-b-133
+[   126.4s] Re-scoring saved baseline coordinates: vitpose-plus-h-133
+[   128.2s] Re-scoring saved baseline coordinates: vitpose-plus-l-133
+[   130.0s] Re-scoring saved baseline coordinates: vitpose-plus-s-133
+[   133.1s] Report, part tables, joint tables and comparison plots saved.
+[   133.2s] Completed 2026-11-12_pilot_001; model-only full-cohort estimate 17.9 minutes
+[   224.2s] Pilot model-only estimate for 1000 images: 17.9 minutes; loading/scoring/output are additional.
+[   224.2s] Starting full: 1000 images
+[     7.4s] Dependencies accepted; verifying cohort and pinned model files.
+[     8.9s] Verifying config.json SHA256
+[     8.9s] Verifying model.safetensors SHA256
+[    28.9s] Hash check model.safetensors still running (20s)
+[    29.6s] Verifying preprocessor_config.json SHA256
+[    32.4s] Loading the pinned 5B checkpoint on CUDA; this phase can take several minutes.
+
+Loading weights:   0%|          | 0/967 [00:00<?, ?it/s]
+Loading weights:   6%|▌         | 55/967 [00:00<00:01, 528.92it/s]
+Loading weights:  11%|█         | 108/967 [00:00<00:01, 500.23it/s]
+Loading weights:  17%|█▋        | 166/967 [00:00<00:01, 465.17it/s]
+Loading weights:  26%|██▌       | 251/967 [00:00<00:01, 528.61it/s]
+Loading weights:  33%|███▎      | 319/967 [00:00<00:01, 538.91it/s]
+Loading weights:  40%|████      | 387/967 [00:00<00:01, 549.49it/s]
+Loading weights:  46%|████▌     | 442/967 [00:00<00:00, 545.28it/s]
+Loading weights:  52%|█████▏    | 506/967 [00:00<00:00, 542.69it/s]
+Loading weights:  59%|█████▉    | 574/967 [00:01<00:00, 547.61it/s]
+Loading weights:  66%|██████▋   | 642/967 [00:01<00:00, 564.01it/s]
+Loading weights:  73%|███████▎  | 710/967 [00:01<00:00, 582.41it/s]
+Loading weights:  80%|████████  | 778/967 [00:01<00:00, 579.33it/s]
+Loading weights:  87%|████████▋ | 846/967 [00:01<00:00, 577.07it/s]
+Loading weights:  95%|█████████▍| 914/967 [00:01<00:00, 567.45it/s]
+Loading weights: 100%|██████████| 967/967 [00:01<00:00, 566.72it/s]
+[    35.2s] Checkpoint loaded; beginning real CUDA profiling and warmup.
+[    35.2s] Running CUDA heavy-operation profiling on the first real person.
+[    38.0s] GPU execution accepted; warmup count=50
+[    41.8s] Warmup 10/50
+[    45.7s] Warmup 20/50
+[    49.5s] Warmup 30/50
+[    53.4s] Warmup 40/50
+[    57.2s] Warmup 50/50
+[    68.9s] Images 5/1000; persons 6/2803; elapsed model loop 11.7s
+[    72.0s] Images 10/1000; persons 14/2803; elapsed model loop 14.8s
+[    74.3s] Images 15/1000; persons 20/2803; elapsed model loop 17.1s
+[    80.1s] Images 20/1000; persons 35/2803; elapsed model loop 22.9s
+[    83.2s] Images 25/1000; persons 43/2803; elapsed model loop 26.0s
+[    85.9s] Images 30/1000; persons 50/2803; elapsed model loop 28.7s
+[    91.2s] Images 35/1000; persons 64/2803; elapsed model loop 34.1s
+[   102.8s] Images 40/1000; persons 94/2803; elapsed model loop 45.6s
+[   107.4s] Images 45/1000; persons 106/2803; elapsed model loop 50.2s
+[   112.8s] Images 50/1000; persons 120/2803; elapsed model loop 55.6s
+[   115.9s] Images 55/1000; persons 128/2803; elapsed model loop 58.7s
+[   120.5s] Images 60/1000; persons 140/2803; elapsed model loop 63.3s
+[   127.8s] Images 65/1000; persons 159/2803; elapsed model loop 70.6s
+[   131.7s] Images 70/1000; persons 169/2803; elapsed model loop 74.5s
+[   137.1s] Images 75/1000; persons 183/2803; elapsed model loop 79.9s
+[   141.7s] Images 80/1000; persons 195/2803; elapsed model loop 84.5s
+[   144.0s] Images 85/1000; persons 201/2803; elapsed model loop 86.8s
+[   151.0s] Images 90/1000; persons 219/2803; elapsed model loop 93.8s
+[   159.5s] Images 95/1000; persons 241/2803; elapsed model loop 102.3s
+[   167.2s] Images 100/1000; persons 261/2803; elapsed model loop 110.0s
+[   169.2s] Images 105/1000; persons 266/2803; elapsed model loop 112.0s
+[   174.6s] Images 110/1000; persons 280/2803; elapsed model loop 117.4s
+[   181.1s] Images 115/1000; persons 297/2803; elapsed model loop 123.9s
+[   185.0s] Images 120/1000; persons 307/2803; elapsed model loop 127.8s
+[   192.3s] Images 125/1000; persons 326/2803; elapsed model loop 135.1s
+[   199.3s] Images 130/1000; persons 344/2803; elapsed model loop 142.1s
+[   202.4s] Images 135/1000; persons 352/2803; elapsed model loop 145.2s
+[   207.8s] Images 140/1000; persons 366/2803; elapsed model loop 150.6s
+[   212.0s] Images 145/1000; persons 377/2803; elapsed model loop 154.8s
+[   219.3s] Images 150/1000; persons 396/2803; elapsed model loop 162.1s
+[   225.8s] Images 155/1000; persons 413/2803; elapsed model loop 168.6s
+[   229.7s] Images 160/1000; persons 423/2803; elapsed model loop 172.5s
+[   232.8s] Images 165/1000; persons 431/2803; elapsed model loop 175.6s
+[   237.8s] Images 170/1000; persons 444/2803; elapsed model loop 180.6s
+[   247.0s] Images 175/1000; persons 468/2803; elapsed model loop 189.9s
+[   251.7s] Images 180/1000; persons 480/2803; elapsed model loop 194.5s
+[   259.1s] Images 185/1000; persons 499/2803; elapsed model loop 201.9s
+[   263.7s] Images 190/1000; persons 511/2803; elapsed model loop 206.5s
+[   267.9s] Images 195/1000; persons 522/2803; elapsed model loop 210.7s
+[   275.6s] Images 200/1000; persons 542/2803; elapsed model loop 218.4s
+[   281.4s] Images 205/1000; persons 557/2803; elapsed model loop 224.2s
+[   287.6s] Images 210/1000; persons 573/2803; elapsed model loop 230.4s
+[   299.7s] Images 215/1000; persons 604/2803; elapsed model loop 242.5s
+[   307.8s] Images 220/1000; persons 625/2803; elapsed model loop 250.6s
+[   311.2s] Images 225/1000; persons 634/2803; elapsed model loop 254.0s
+[   315.8s] Images 230/1000; persons 646/2803; elapsed model loop 258.7s
+[   324.0s] Images 235/1000; persons 667/2803; elapsed model loop 266.8s
+[   332.2s] Images 240/1000; persons 688/2803; elapsed model loop 275.0s
+[   336.8s] Images 245/1000; persons 700/2803; elapsed model loop 279.6s
+[   341.9s] Images 250/1000; persons 713/2803; elapsed model loop 284.7s
+[   348.9s] Images 255/1000; persons 731/2803; elapsed model loop 291.7s
+[   350.9s] Images 260/1000; persons 736/2803; elapsed model loop 293.7s
+[   352.8s] Images 265/1000; persons 741/2803; elapsed model loop 295.7s
+[   357.5s] Images 270/1000; persons 753/2803; elapsed model loop 300.3s
+[   361.3s] Images 275/1000; persons 763/2803; elapsed model loop 304.1s
+[   367.1s] Images 280/1000; persons 778/2803; elapsed model loop 309.9s
+[   376.7s] Images 285/1000; persons 803/2803; elapsed model loop 319.5s
+[   383.6s] Images 290/1000; persons 821/2803; elapsed model loop 326.4s
+[   392.1s] Images 295/1000; persons 843/2803; elapsed model loop 334.9s
+[   395.6s] Images 300/1000; persons 852/2803; elapsed model loop 338.4s
+[   401.4s] Images 305/1000; persons 867/2803; elapsed model loop 344.2s
+[   406.0s] Images 310/1000; persons 879/2803; elapsed model loop 348.8s
+[   409.1s] Images 315/1000; persons 887/2803; elapsed model loop 351.9s
+[   418.4s] Images 320/1000; persons 911/2803; elapsed model loop 361.2s
+[   425.0s] Images 325/1000; persons 928/2803; elapsed model loop 367.8s
+[   427.3s] Images 330/1000; persons 934/2803; elapsed model loop 370.1s
+[   429.3s] Images 335/1000; persons 939/2803; elapsed model loop 372.1s
+[   437.5s] Images 340/1000; persons 960/2803; elapsed model loop 380.3s
+[   442.6s] Images 345/1000; persons 973/2803; elapsed model loop 385.4s
+[   448.4s] Images 350/1000; persons 988/2803; elapsed model loop 391.2s
+[   451.8s] Images 355/1000; persons 997/2803; elapsed model loop 394.6s
+[   458.4s] Images 360/1000; persons 1014/2803; elapsed model loop 401.2s
+[   464.2s] Images 365/1000; persons 1029/2803; elapsed model loop 407.0s
+[   467.7s] Images 370/1000; persons 1038/2803; elapsed model loop 410.5s
+[   477.3s] Images 375/1000; persons 1063/2803; elapsed model loop 420.2s
+[   485.1s] Images 380/1000; persons 1083/2803; elapsed model loop 427.9s
+[   488.5s] Images 385/1000; persons 1092/2803; elapsed model loop 431.3s
+[   491.6s] Images 390/1000; persons 1100/2803; elapsed model loop 434.4s
+[   498.9s] Images 395/1000; persons 1119/2803; elapsed model loop 441.7s
+[   507.0s] Images 400/1000; persons 1140/2803; elapsed model loop 449.8s
+[   510.1s] Images 405/1000; persons 1148/2803; elapsed model loop 452.9s
+[   513.6s] Images 410/1000; persons 1157/2803; elapsed model loop 456.4s
+[   522.8s] Images 415/1000; persons 1181/2803; elapsed model loop 465.7s
+[   526.7s] Images 420/1000; persons 1191/2803; elapsed model loop 469.6s
+[   533.3s] Images 425/1000; persons 1208/2803; elapsed model loop 476.1s
+[   536.8s] Images 430/1000; persons 1217/2803; elapsed model loop 479.6s
+[   543.7s] Images 435/1000; persons 1235/2803; elapsed model loop 486.5s
+[   550.3s] Images 440/1000; persons 1252/2803; elapsed model loop 493.1s
+[   553.0s] Images 445/1000; persons 1259/2803; elapsed model loop 495.8s
+[   557.2s] Images 450/1000; persons 1270/2803; elapsed model loop 500.0s
+[   563.8s] Images 455/1000; persons 1287/2803; elapsed model loop 506.6s
+[   568.8s] Images 460/1000; persons 1300/2803; elapsed model loop 511.6s
+[   572.3s] Images 465/1000; persons 1309/2803; elapsed model loop 515.1s
+[   579.6s] Images 470/1000; persons 1328/2803; elapsed model loop 522.4s
+[   584.6s] Images 475/1000; persons 1341/2803; elapsed model loop 527.4s
+[   588.5s] Images 480/1000; persons 1351/2803; elapsed model loop 531.3s
+[   592.7s] Images 485/1000; persons 1362/2803; elapsed model loop 535.6s
+[   598.2s] Images 490/1000; persons 1376/2803; elapsed model loop 541.0s
+[   607.8s] Images 495/1000; persons 1401/2803; elapsed model loop 550.6s
+[   618.0s] Images 500/1000; persons 1427/2803; elapsed model loop 560.8s
+[   622.7s] Images 505/1000; persons 1439/2803; elapsed model loop 565.5s
+[   627.4s] Images 510/1000; persons 1451/2803; elapsed model loop 570.2s
+[   631.6s] Images 515/1000; persons 1462/2803; elapsed model loop 574.4s
+[   633.6s] Images 520/1000; persons 1467/2803; elapsed model loop 576.4s
+[   635.5s] Images 525/1000; persons 1472/2803; elapsed model loop 578.3s
+[   640.2s] Images 530/1000; persons 1484/2803; elapsed model loop 583.0s
+[   644.5s] Images 535/1000; persons 1495/2803; elapsed model loop 587.3s
+[   648.3s] Images 540/1000; persons 1505/2803; elapsed model loop 591.1s
+[   655.6s] Images 545/1000; persons 1524/2803; elapsed model loop 598.4s
+[   658.3s] Images 550/1000; persons 1531/2803; elapsed model loop 601.1s
+[   667.5s] Images 555/1000; persons 1555/2803; elapsed model loop 610.3s
+[   670.6s] Images 560/1000; persons 1563/2803; elapsed model loop 613.4s
+[   677.2s] Images 565/1000; persons 1580/2803; elapsed model loop 620.0s
+[   680.3s] Images 570/1000; persons 1588/2803; elapsed model loop 623.1s
+[   683.4s] Images 575/1000; persons 1596/2803; elapsed model loop 626.2s
+[   686.1s] Images 580/1000; persons 1603/2803; elapsed model loop 628.9s
+[   690.3s] Images 585/1000; persons 1614/2803; elapsed model loop 633.1s
+[   693.8s] Images 590/1000; persons 1623/2803; elapsed model loop 636.6s
+[   698.8s] Images 595/1000; persons 1636/2803; elapsed model loop 641.6s
+[   704.6s] Images 600/1000; persons 1651/2803; elapsed model loop 647.4s
+[   709.6s] Images 605/1000; persons 1664/2803; elapsed model loop 652.4s
+[   713.4s] Images 610/1000; persons 1674/2803; elapsed model loop 656.2s
+[   717.3s] Images 615/1000; persons 1684/2803; elapsed model loop 660.1s
+[   721.9s] Images 620/1000; persons 1696/2803; elapsed model loop 664.7s
+[   727.3s] Images 625/1000; persons 1710/2803; elapsed model loop 670.1s
+[   734.3s] Images 630/1000; persons 1728/2803; elapsed model loop 677.1s
+[   737.4s] Images 635/1000; persons 1736/2803; elapsed model loop 680.2s
+[   740.5s] Images 640/1000; persons 1744/2803; elapsed model loop 683.3s
+[   749.8s] Images 645/1000; persons 1768/2803; elapsed model loop 692.6s
+[   752.1s] Images 650/1000; persons 1774/2803; elapsed model loop 694.9s
+[   760.2s] Images 655/1000; persons 1795/2803; elapsed model loop 703.0s
+[   764.1s] Images 660/1000; persons 1805/2803; elapsed model loop 706.9s
+[   767.2s] Images 665/1000; persons 1813/2803; elapsed model loop 710.0s
+[   773.5s] Images 670/1000; persons 1829/2803; elapsed model loop 716.3s
+[   781.2s] Images 675/1000; persons 1849/2803; elapsed model loop 724.0s
+[   789.3s] Images 680/1000; persons 1870/2803; elapsed model loop 732.1s
+[   792.0s] Images 685/1000; persons 1877/2803; elapsed model loop 734.8s
+[   797.0s] Images 690/1000; persons 1890/2803; elapsed model loop 739.8s
+[   801.3s] Images 695/1000; persons 1901/2803; elapsed model loop 744.1s
+[   808.6s] Images 700/1000; persons 1920/2803; elapsed model loop 751.4s
+[   812.0s] Images 705/1000; persons 1929/2803; elapsed model loop 754.8s
+[   816.7s] Images 710/1000; persons 1941/2803; elapsed model loop 759.5s
+[   827.8s] Images 715/1000; persons 1970/2803; elapsed model loop 770.6s
+[   831.3s] Images 720/1000; persons 1979/2803; elapsed model loop 774.1s
+[   837.9s] Images 725/1000; persons 1996/2803; elapsed model loop 780.7s
+[   846.3s] Images 730/1000; persons 2018/2803; elapsed model loop 789.1s
+[   853.3s] Images 735/1000; persons 2036/2803; elapsed model loop 796.1s
+[   860.6s] Images 740/1000; persons 2055/2803; elapsed model loop 803.4s
+[   863.7s] Images 745/1000; persons 2063/2803; elapsed model loop 806.5s
+[   866.4s] Images 750/1000; persons 2070/2803; elapsed model loop 809.2s
+[   869.5s] Images 755/1000; persons 2078/2803; elapsed model loop 812.3s
+[   871.8s] Images 760/1000; persons 2084/2803; elapsed model loop 814.6s
+[   876.0s] Images 765/1000; persons 2095/2803; elapsed model loop 818.9s
+[   879.2s] Images 770/1000; persons 2103/2803; elapsed model loop 822.0s
+[   886.2s] Images 775/1000; persons 2121/2803; elapsed model loop 829.0s
+[   890.5s] Images 780/1000; persons 2132/2803; elapsed model loop 833.3s
+[   895.5s] Images 785/1000; persons 2145/2803; elapsed model loop 838.3s
+[   899.8s] Images 790/1000; persons 2156/2803; elapsed model loop 842.6s
+[   906.4s] Images 795/1000; persons 2173/2803; elapsed model loop 849.2s
+[   912.5s] Images 800/1000; persons 2189/2803; elapsed model loop 855.3s
+[   919.5s] Images 805/1000; persons 2207/2803; elapsed model loop 862.3s
+[   928.3s] Images 810/1000; persons 2230/2803; elapsed model loop 871.1s
+[   932.6s] Images 815/1000; persons 2241/2803; elapsed model loop 875.4s
+[   936.9s] Images 820/1000; persons 2252/2803; elapsed model loop 879.7s
+[   940.8s] Images 825/1000; persons 2262/2803; elapsed model loop 883.7s
+[   945.9s] Images 830/1000; persons 2275/2803; elapsed model loop 888.7s
+[   951.3s] Images 835/1000; persons 2289/2803; elapsed model loop 894.1s
+[   957.5s] Images 840/1000; persons 2305/2803; elapsed model loop 900.3s
+[   964.2s] Images 845/1000; persons 2322/2803; elapsed model loop 907.0s
+[   967.7s] Images 850/1000; persons 2331/2803; elapsed model loop 910.5s
+[   970.1s] Images 855/1000; persons 2337/2803; elapsed model loop 912.9s
+[   977.0s] Images 860/1000; persons 2355/2803; elapsed model loop 919.8s
+[   984.1s] Images 865/1000; persons 2373/2803; elapsed model loop 926.9s
+[   989.6s] Images 870/1000; persons 2387/2803; elapsed model loop 932.4s
+[   994.2s] Images 875/1000; persons 2399/2803; elapsed model loop 937.0s
+[   998.4s] Images 880/1000; persons 2410/2803; elapsed model loop 941.2s
+[  1002.3s] Images 885/1000; persons 2420/2803; elapsed model loop 945.1s
+[  1010.7s] Images 890/1000; persons 2442/2803; elapsed model loop 953.5s
+[  1013.4s] Images 895/1000; persons 2449/2803; elapsed model loop 956.3s
+[  1020.4s] Images 900/1000; persons 2467/2803; elapsed model loop 963.2s
+[  1027.3s] Images 905/1000; persons 2485/2803; elapsed model loop 970.1s
+[  1030.8s] Images 910/1000; persons 2494/2803; elapsed model loop 973.6s
+[  1033.5s] Images 915/1000; persons 2501/2803; elapsed model loop 976.3s
+[  1042.4s] Images 920/1000; persons 2524/2803; elapsed model loop 985.2s
+[  1050.1s] Images 925/1000; persons 2544/2803; elapsed model loop 992.9s
+[  1054.3s] Images 930/1000; persons 2555/2803; elapsed model loop 997.1s
+[  1057.1s] Images 935/1000; persons 2562/2803; elapsed model loop 999.9s
+[  1061.3s] Images 940/1000; persons 2573/2803; elapsed model loop 1004.2s
+[  1068.7s] Images 945/1000; persons 2592/2803; elapsed model loop 1011.5s
+[  1080.6s] Images 950/1000; persons 2623/2803; elapsed model loop 1023.4s
+[  1086.8s] Images 955/1000; persons 2639/2803; elapsed model loop 1029.6s
+[  1101.4s] Images 960/1000; persons 2677/2803; elapsed model loop 1044.2s
+[  1106.1s] Images 965/1000; persons 2689/2803; elapsed model loop 1049.0s
+[  1109.2s] Images 970/1000; persons 2697/2803; elapsed model loop 1052.0s
+[  1116.2s] Images 975/1000; persons 2715/2803; elapsed model loop 1059.0s
+[  1120.9s] Images 980/1000; persons 2727/2803; elapsed model loop 1063.7s
+[  1133.9s] Images 985/1000; persons 2761/2803; elapsed model loop 1076.8s
+[  1140.2s] Images 990/1000; persons 2777/2803; elapsed model loop 1083.0s
+[  1145.6s] Images 995/1000; persons 2791/2803; elapsed model loop 1088.4s
+[  1150.2s] Images 1000/1000; persons 2803/2803; elapsed model loop 1093.0s
+[  1152.4s] Scoring body17 and foot6 AP; full-308 accuracy is not available from this reference set.
+[  1155.1s] Re-scoring saved baseline coordinates: dwpose-l-384
+[  1203.8s] Re-scoring saved baseline coordinates: dwpose-m-256
+[  1251.7s] Re-scoring saved baseline coordinates: rtmw-l-256
+[  1297.8s] Re-scoring saved baseline coordinates: rtmw-l-384
+[  1345.2s] Re-scoring saved baseline coordinates: vitpose-plus-b-133
+[  1391.7s] Re-scoring saved baseline coordinates: vitpose-plus-h-133
+[  1436.2s] Re-scoring saved baseline coordinates: vitpose-plus-l-133
+[  1479.0s] Re-scoring saved baseline coordinates: vitpose-plus-s-133
+[  1525.5s] Report, part tables, joint tables and comparison plots saved.
+[  1525.7s] Completed 2026-11-12_full_001; model-only full-cohort estimate 17.9 minutes
+[  1751.5s] All stages complete. Formal report: 2026-11-12_full_001/report.md

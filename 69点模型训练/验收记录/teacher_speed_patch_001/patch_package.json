@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-14",
+  "patch_bytes": 27107,
+  "patch_sha256": "5b3fe8c46c0de5d2988c0cd071be0e3967c7f58ce66477a4d199c5727000d608",
+  "file_count": 7,
+  "payload": [
+    {
+      "path": "code/pose69train/data.py",
+      "bytes": 21003,
+      "sha256": "6fee6b4c883abad65cd8db5cbe1f8e6d3acf7126b14e8e3e100953d7f4c39cc0",
+      "accepted_before_sha256": [
+        "6fee6b4c883abad65cd8db5cbe1f8e6d3acf7126b14e8e3e100953d7f4c39cc0",
+        "18ae28a7e4d103dff0d3971fd7e1355377484adc2f338fcd82ccf36f8e0ff378"
+      ]
+    },
+    {
+      "path": "code/pose69train/teacher_io.py",
+      "bytes": 18031,
+      "sha256": "7bb211a861a97889f7e9447181b32e694b1382ac01d1e4b653eac30539dafb09",
+      "accepted_before_sha256": [
+        null
+      ]
+    },
+    {
+      "path": "code/pose69train/teachers.py",
+      "bytes": 14386,
+      "sha256": "0cfb681e05aef87e008e60ed0e94dc6c6cb2e64ea54386eb4d49520de3b6d4e5",
+      "accepted_before_sha256": [
+        "a869df5b7e7878ffe63200896290a6c4e07203b89625c36b998fac15ec019d2c"
+      ]
+    }
+  ]
+}

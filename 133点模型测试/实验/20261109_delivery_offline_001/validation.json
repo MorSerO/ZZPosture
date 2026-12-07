@@ -1,0 +1,22 @@
+{
+  "state": "passed",
+  "gpu_pilot": "20261109_pilot_cuda_002",
+  "protocol": "coco133-native-head-v2",
+  "runtime_modules_identical_to_gpu_pilot": [
+    "worker.py",
+    "inference.py",
+    "data_metrics.py",
+    "ap_metrics.py",
+    "official_cocoeval.py",
+    "runtime.py",
+    "dependencies.py",
+    "benchmark.py",
+    "io_utils.py",
+    "reporting.py"
+  ],
+  "all_effective_model_contracts_identical": true,
+  "provenance_metadata": "final catalog references each archived size-specific head config; effective computation unchanged",
+  "tests": 16,
+  "original_experiment_files_changed": false,
+  "full1000_executed": false
+}

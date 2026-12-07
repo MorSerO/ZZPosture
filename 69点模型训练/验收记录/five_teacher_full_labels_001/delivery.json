@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-15",
+  "state": "passed",
+  "active_teacher_ids": [
+    "dwpose-l-384",
+    "metrabs-xl-384",
+    "rtmw-l-384",
+    "sapiens2-5b",
+    "vitpose-plus-h-133"
+  ],
+  "local_active_teachers": 4,
+  "existing_dwpose_rows_preserved": 331506,
+  "actual_dwpose_bytes_sha256": "ba68c0d80ca6e99587b0183729a61cbdbe8b61848113b94de733544d1e8dc64c",
+  "dwpose_complete_flag_preserved": true,
+  "legacy_metrabs_rows_archived": 176525,
+  "legacy_metrabs_valid_rows_archived": 15888,
+  "archive_path": "migrations/five-teacher-001_001/legacy_teacher_bank.sqlite",
+  "archive_sha256": "794b8689be8f3d8ec84b06fdbd0d1e96dc36954d169fbd7b3187cee162b107d3",
+  "sample_rows_unchanged": 379813,
+  "unknown_camera_real_images_probed": 2,
+  "pseudo_labels_require_input_ground_truth": false,
+  "unit_tests_passed": 81,
+  "fresh_zip_tiny_commands": 26,
+  "patch_bytes": 66969,
+  "patch_sha256": "0b7197cfbf638e7adc1d47b07c2521d0a20f29771c3ecbf53937706b958f49aa",
+  "source_zip_bytes": 222088,
+  "source_zip_sha256": "c9de67d71d33a2d5a41bf5632da415886148f9b7d4bdeef088b3a496a30b6884",
+  "cloud_accessed": false,
+  "formal_label_job_started": false,
+  "local_program_replaced": true,
+  "environments_or_weights_reinstalled": false,
+  "new_accuracy_claimed": false
+}

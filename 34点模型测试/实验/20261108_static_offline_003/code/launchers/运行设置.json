@@ -1,0 +1,15 @@
+{
+  "default_backend": "wsl",
+  "native_python": "D:/conda_envs/metrabs-cpu/python.exe",
+  "static_python": "D:/conda_envs/pose-bench/python.exe",
+  "wsl_python": "/mnt/d/conda_envs/metrabs-gpu/bin/python",
+  "wsl_distribution": "",
+  "models": [
+    "metrabs-s-256",
+    "metrabs-s-384",
+    "metrabs-l-384",
+    "metrabs-xl-384"
+  ],
+  "warmup": 20,
+  "threads": 4
+}

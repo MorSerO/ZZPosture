@@ -1,0 +1,7 @@
+numpy==1.26.4
+opencv-python==4.11.0.86
+onnx==1.19.1
+onnxruntime-gpu==1.26.0
+pycocotools==2.0.11
+matplotlib==3.10.3
+Pillow==13.0.0

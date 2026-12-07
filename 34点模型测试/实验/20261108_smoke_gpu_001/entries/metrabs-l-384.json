@@ -1,0 +1,75 @@
+{
+  "id": "metrabs-l-384",
+  "label": "EfficientNetV2-L 384",
+  "backbone": "EfficientNetV2-L",
+  "input_hw": [
+    384,
+    384
+  ],
+  "archive": "Metrabs/metrabs_eff2l_y4_384px_800k_28ds.tar.gz",
+  "archive_sha256": "fa31b5b043f227588c3d224e56db89307d021bfbbb52e36028919f90e1f96c89",
+  "archive_bytes": 708332780,
+  "unpacked_bytes": 1156468170,
+  "saved_model_root": ".",
+  "extract_dir": "模型/tensorflow/metrabs-l-384",
+  "skeleton": "gpa_34",
+  "framework": "tensorflow_saved_model",
+  "export_tensorflow": "2.10.0",
+  "official_url": "https://bit.ly/metrabs_l",
+  "files": [
+    {
+      "path": "saved_model.pb",
+      "bytes": 94592151,
+      "sha256": "7eb757f46aeb5360194ba55cf6edad4f97e5e688de82bbc6f50a6d50c99468d8"
+    },
+    {
+      "path": "variables/variables.data-00000-of-00001",
+      "bytes": 1061756416,
+      "sha256": "54f4719eaf59d15c25be0a6c83fe1780dfec6baf1a98fdefad0a444d2fbe702d"
+    },
+    {
+      "path": "variables/variables.index",
+      "bytes": 119603,
+      "sha256": "6e536fffc32693aea91703db1e4ffa90cdb623141ff4f96b4b09b67de36115bf"
+    }
+  ],
+  "variable_counts": {
+    "whole_saved_model": {
+      "variables": 1946,
+      "elements": 188579531,
+      "trainable_elements": 187995968,
+      "floating_point_elements": 188574848,
+      "trainable_floating_point_elements": 187995968,
+      "dtypes": {
+        "string": 24,
+        "int64": 3,
+        "int32": 47,
+        "float32": 1872
+      }
+    },
+    "crop_model": {
+      "variables": 1336,
+      "elements": 124147788,
+      "trainable_elements": 123632867,
+      "floating_point_elements": 124145443,
+      "trainable_floating_point_elements": 123632867,
+      "dtypes": {
+        "string": 1,
+        "int64": 3,
+        "int32": 1,
+        "float32": 1331
+      }
+    },
+    "detector": {
+      "variables": 541,
+      "elements": 64429405,
+      "trainable_elements": 64363101,
+      "floating_point_elements": 64429405,
+      "trainable_floating_point_elements": 64363101,
+      "dtypes": {
+        "float32": 541
+      }
+    }
+  },
+  "custom_op_candidates": []
+}

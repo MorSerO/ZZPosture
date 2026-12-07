@@ -1,0 +1,45 @@
+{
+  "stage": "smoke",
+  "device": "gpu",
+  "model_ids": [
+    "metrabs-s-256",
+    "metrabs-s-384",
+    "metrabs-l-384",
+    "metrabs-xl-384"
+  ],
+  "dataset": "/mnt/d/Personal Documents/2026个人项目/34点模型测试/数据/GPA/subsets/gpa_cropped_test_1000_20261108_001",
+  "images": 5,
+  "dataset_fingerprint": "8a884c6dca934fc1ef2cb42d2931e549ab1845e70ff302164046a6c7d35c8320",
+  "selected_annotation_ids": [
+    150819,
+    225573,
+    36733,
+    6753,
+    147543
+  ],
+  "warmup": 20,
+  "threads": 4,
+  "box_padding": 1.25,
+  "num_aug": 1,
+  "skeleton": "gpa_34",
+  "runtime_cache": "/mnt/d/Personal Documents/2026个人项目/34点模型测试/.cache",
+  "framework_seed": 20261108,
+  "deterministic_ops": true,
+  "source_resolution_wh": [
+    256,
+    256
+  ],
+  "frame": "camera",
+  "units_3d": "millimeters",
+  "distortion_coefficients": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "detector_used": false,
+  "tf32_enabled": false,
+  "exported_precision": "mixed; no forced recast of saved weights",
+  "model_path": "/mnt/d/Personal Documents/2026个人项目/34点模型测试/模型/tensorflow/metrabs-xl-384"
+}

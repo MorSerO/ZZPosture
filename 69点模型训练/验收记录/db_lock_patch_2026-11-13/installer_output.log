@@ -1,0 +1,7 @@
+PATCH APPLIED; SELF-TEST PASSED
+Code backup: _patch_backups\teacher-db-lock-001_001
+Preserved label counts: {"fixture": 100}
+No environment install is required. Re-run the same teacher-label command.
+
+PATCH ALREADY APPLIED; SELF-TEST PASSED {"rows": 4096, "periodic_commits_and_checkpoints": "passed", "model_loaded": false}
+RESUMED ALL 4096 RECORDS; PRESERVED PREVIOUS 100

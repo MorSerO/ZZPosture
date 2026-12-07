@@ -1,0 +1,59 @@
+{
+  "dataset": {
+    "image_count": 1000,
+    "joint_count": 34,
+    "camera_counts": {
+      "00": 200,
+      "01": 200,
+      "04": 200,
+      "03": 200,
+      "02": 200
+    },
+    "dimensions_wh": [
+      [
+        256,
+        256
+      ]
+    ],
+    "variant": "official_cropped",
+    "split": "official_test",
+    "hashes_checked": true,
+    "checksummed_files_checked": 1021,
+    "dataset_fingerprint": "8a884c6dca934fc1ef2cb42d2931e549ab1845e70ff302164046a6c7d35c8320",
+    "globally_uniform_random_sample": false,
+    "reference_bbox": "all 34 reference points; tight; unclipped; unpadded"
+  },
+  "archives": [
+    {
+      "model_id": "metrabs-s-256",
+      "sha256": "9b0fed64d1e121962ebce97ef55a53d8a29567ac7ae3ec3f475f0432763e3164",
+      "archive_bytes": 344182487,
+      "unpacked_bytes": 743546534,
+      "custom_op_candidates": []
+    },
+    {
+      "model_id": "metrabs-s-384",
+      "sha256": "a1c5d020911b62598131a42c6a550aaa96abb346b43b4a341d9977942525dc4e",
+      "archive_bytes": 344181307,
+      "unpacked_bytes": 743573478,
+      "custom_op_candidates": []
+    },
+    {
+      "model_id": "metrabs-l-384",
+      "sha256": "fa31b5b043f227588c3d224e56db89307d021bfbbb52e36028919f90e1f96c89",
+      "archive_bytes": 708332780,
+      "unpacked_bytes": 1156468170,
+      "custom_op_candidates": []
+    },
+    {
+      "model_id": "metrabs-xl-384",
+      "sha256": "6777372ced557de4c0cbf2075cbd5047b01e2547338a763aea5d99e38e7823f6",
+      "archive_bytes": 1042587216,
+      "unpacked_bytes": 1524338465,
+      "custom_op_candidates": []
+    }
+  ],
+  "static_only": true,
+  "tensorflow_load_tested": false,
+  "model_inference_tested": false
+}

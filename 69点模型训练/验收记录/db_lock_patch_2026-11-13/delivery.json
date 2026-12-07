@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-13",
+  "state": "passed",
+  "patch_bytes": 4799,
+  "patch_sha256": "0c4ad9fa1335fbaa1b40ff4854e16377e241aebe3c4ce9778657603478b50f31",
+  "patch_script_bytes": 7492,
+  "source_release_bytes": 157357,
+  "source_release_sha256": "5d007207353744a2230c8da56c15f12354e700be608b5af489d71fddeaefdf18",
+  "source_files": 55,
+  "production_code_matches_fresh_archive_workflow": true,
+  "post_e2e_changed_files": [
+    "tests/test_database_streaming.py"
+  ],
+  "tiny_workflow_commands": 26,
+  "regression_tests_passed": 37,
+  "linux_and_local_sqlite_reproduction_passed": true,
+  "installer_with_existing_100_labels_passed": true,
+  "cloud_server_accessed": false,
+  "environment_reinstallation_required": false,
+  "training_protocol_changed": false,
+  "checkpoint_retention_changed": false,
+  "checkpoints_deleted": false,
+  "teacher_weights_downloaded_locally": false
+}

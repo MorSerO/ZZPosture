@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-13",
+  "state": "archived_before_unified_full_manual",
+  "files": [
+    {
+      "path": "训练程序操作指南.md",
+      "sha256": "20c711010ddcde5ad51a9d3363011d1bda89f47213fe7025f06b7a01e7b28aa1"
+    },
+    {
+      "path": "云端上传与启动.md",
+      "sha256": "92be157ccbd8019466f48435e9b2b793bfc7263dc515ca84fcd633cf3b2e2406"
+    },
+    {
+      "path": "训练程序/docs/OPERATIONS.md",
+      "sha256": "20c711010ddcde5ad51a9d3363011d1bda89f47213fe7025f06b7a01e7b28aa1"
+    },
+    {
+      "path": "训练程序/docs/READY_DATA.md",
+      "sha256": "92be157ccbd8019466f48435e9b2b793bfc7263dc515ca84fcd633cf3b2e2406"
+    },
+    {
+      "path": "训练程序/README.md",
+      "sha256": "3b0db7569d90bb140c0ff54cba2c00d211eb109d34841187bfbe1124eaf1d147"
+    }
+  ]
+}

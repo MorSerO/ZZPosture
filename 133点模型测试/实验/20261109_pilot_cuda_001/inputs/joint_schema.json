@@ -1,0 +1,1254 @@
+{
+  "date": "2026-11-08",
+  "status": "reference_schema_only; downloaded_models_not_inspected",
+  "dataset": "COCO-WholeBody v1.0",
+  "num_keypoints": 133,
+  "coordinate_dimension": 2,
+  "parts": [
+    {
+      "id": "body",
+      "label": "身体",
+      "start": 0,
+      "end_exclusive": 17,
+      "count": 17,
+      "annotation_field": "keypoints",
+      "validity_field": null
+    },
+    {
+      "id": "foot",
+      "label": "足部",
+      "start": 17,
+      "end_exclusive": 23,
+      "count": 6,
+      "annotation_field": "foot_kpts",
+      "validity_field": "foot_valid"
+    },
+    {
+      "id": "face",
+      "label": "脸部",
+      "start": 23,
+      "end_exclusive": 91,
+      "count": 68,
+      "annotation_field": "face_kpts",
+      "validity_field": "face_valid"
+    },
+    {
+      "id": "lefthand",
+      "label": "左手",
+      "start": 91,
+      "end_exclusive": 112,
+      "count": 21,
+      "annotation_field": "lefthand_kpts",
+      "validity_field": "lefthand_valid"
+    },
+    {
+      "id": "righthand",
+      "label": "右手",
+      "start": 112,
+      "end_exclusive": 133,
+      "count": 21,
+      "annotation_field": "righthand_kpts",
+      "validity_field": "righthand_valid"
+    }
+  ],
+  "keypoints": [
+    {
+      "index": 0,
+      "name": "nose",
+      "swap": "",
+      "part": "body",
+      "oks_sigma": 0.026
+    },
+    {
+      "index": 1,
+      "name": "left_eye",
+      "swap": "right_eye",
+      "part": "body",
+      "oks_sigma": 0.025
+    },
+    {
+      "index": 2,
+      "name": "right_eye",
+      "swap": "left_eye",
+      "part": "body",
+      "oks_sigma": 0.025
+    },
+    {
+      "index": 3,
+      "name": "left_ear",
+      "swap": "right_ear",
+      "part": "body",
+      "oks_sigma": 0.035
+    },
+    {
+      "index": 4,
+      "name": "right_ear",
+      "swap": "left_ear",
+      "part": "body",
+      "oks_sigma": 0.035
+    },
+    {
+      "index": 5,
+      "name": "left_shoulder",
+      "swap": "right_shoulder",
+      "part": "body",
+      "oks_sigma": 0.079
+    },
+    {
+      "index": 6,
+      "name": "right_shoulder",
+      "swap": "left_shoulder",
+      "part": "body",
+      "oks_sigma": 0.079
+    },
+    {
+      "index": 7,
+      "name": "left_elbow",
+      "swap": "right_elbow",
+      "part": "body",
+      "oks_sigma": 0.072
+    },
+    {
+      "index": 8,
+      "name": "right_elbow",
+      "swap": "left_elbow",
+      "part": "body",
+      "oks_sigma": 0.072
+    },
+    {
+      "index": 9,
+      "name": "left_wrist",
+      "swap": "right_wrist",
+      "part": "body",
+      "oks_sigma": 0.062
+    },
+    {
+      "index": 10,
+      "name": "right_wrist",
+      "swap": "left_wrist",
+      "part": "body",
+      "oks_sigma": 0.062
+    },
+    {
+      "index": 11,
+      "name": "left_hip",
+      "swap": "right_hip",
+      "part": "body",
+      "oks_sigma": 0.107
+    },
+    {
+      "index": 12,
+      "name": "right_hip",
+      "swap": "left_hip",
+      "part": "body",
+      "oks_sigma": 0.107
+    },
+    {
+      "index": 13,
+      "name": "left_knee",
+      "swap": "right_knee",
+      "part": "body",
+      "oks_sigma": 0.087
+    },
+    {
+      "index": 14,
+      "name": "right_knee",
+      "swap": "left_knee",
+      "part": "body",
+      "oks_sigma": 0.087
+    },
+    {
+      "index": 15,
+      "name": "left_ankle",
+      "swap": "right_ankle",
+      "part": "body",
+      "oks_sigma": 0.089
+    },
+    {
+      "index": 16,
+      "name": "right_ankle",
+      "swap": "left_ankle",
+      "part": "body",
+      "oks_sigma": 0.089
+    },
+    {
+      "index": 17,
+      "name": "left_big_toe",
+      "swap": "right_big_toe",
+      "part": "foot",
+      "oks_sigma": 0.068
+    },
+    {
+      "index": 18,
+      "name": "left_small_toe",
+      "swap": "right_small_toe",
+      "part": "foot",
+      "oks_sigma": 0.066
+    },
+    {
+      "index": 19,
+      "name": "left_heel",
+      "swap": "right_heel",
+      "part": "foot",
+      "oks_sigma": 0.066
+    },
+    {
+      "index": 20,
+      "name": "right_big_toe",
+      "swap": "left_big_toe",
+      "part": "foot",
+      "oks_sigma": 0.092
+    },
+    {
+      "index": 21,
+      "name": "right_small_toe",
+      "swap": "left_small_toe",
+      "part": "foot",
+      "oks_sigma": 0.094
+    },
+    {
+      "index": 22,
+      "name": "right_heel",
+      "swap": "left_heel",
+      "part": "foot",
+      "oks_sigma": 0.094
+    },
+    {
+      "index": 23,
+      "name": "face-0",
+      "swap": "face-16",
+      "part": "face",
+      "oks_sigma": 0.042
+    },
+    {
+      "index": 24,
+      "name": "face-1",
+      "swap": "face-15",
+      "part": "face",
+      "oks_sigma": 0.043
+    },
+    {
+      "index": 25,
+      "name": "face-2",
+      "swap": "face-14",
+      "part": "face",
+      "oks_sigma": 0.044
+    },
+    {
+      "index": 26,
+      "name": "face-3",
+      "swap": "face-13",
+      "part": "face",
+      "oks_sigma": 0.043
+    },
+    {
+      "index": 27,
+      "name": "face-4",
+      "swap": "face-12",
+      "part": "face",
+      "oks_sigma": 0.04
+    },
+    {
+      "index": 28,
+      "name": "face-5",
+      "swap": "face-11",
+      "part": "face",
+      "oks_sigma": 0.035
+    },
+    {
+      "index": 29,
+      "name": "face-6",
+      "swap": "face-10",
+      "part": "face",
+      "oks_sigma": 0.031
+    },
+    {
+      "index": 30,
+      "name": "face-7",
+      "swap": "face-9",
+      "part": "face",
+      "oks_sigma": 0.025
+    },
+    {
+      "index": 31,
+      "name": "face-8",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.02
+    },
+    {
+      "index": 32,
+      "name": "face-9",
+      "swap": "face-7",
+      "part": "face",
+      "oks_sigma": 0.023
+    },
+    {
+      "index": 33,
+      "name": "face-10",
+      "swap": "face-6",
+      "part": "face",
+      "oks_sigma": 0.029
+    },
+    {
+      "index": 34,
+      "name": "face-11",
+      "swap": "face-5",
+      "part": "face",
+      "oks_sigma": 0.032
+    },
+    {
+      "index": 35,
+      "name": "face-12",
+      "swap": "face-4",
+      "part": "face",
+      "oks_sigma": 0.037
+    },
+    {
+      "index": 36,
+      "name": "face-13",
+      "swap": "face-3",
+      "part": "face",
+      "oks_sigma": 0.038
+    },
+    {
+      "index": 37,
+      "name": "face-14",
+      "swap": "face-2",
+      "part": "face",
+      "oks_sigma": 0.043
+    },
+    {
+      "index": 38,
+      "name": "face-15",
+      "swap": "face-1",
+      "part": "face",
+      "oks_sigma": 0.041
+    },
+    {
+      "index": 39,
+      "name": "face-16",
+      "swap": "face-0",
+      "part": "face",
+      "oks_sigma": 0.045
+    },
+    {
+      "index": 40,
+      "name": "face-17",
+      "swap": "face-26",
+      "part": "face",
+      "oks_sigma": 0.013
+    },
+    {
+      "index": 41,
+      "name": "face-18",
+      "swap": "face-25",
+      "part": "face",
+      "oks_sigma": 0.012
+    },
+    {
+      "index": 42,
+      "name": "face-19",
+      "swap": "face-24",
+      "part": "face",
+      "oks_sigma": 0.011
+    },
+    {
+      "index": 43,
+      "name": "face-20",
+      "swap": "face-23",
+      "part": "face",
+      "oks_sigma": 0.011
+    },
+    {
+      "index": 44,
+      "name": "face-21",
+      "swap": "face-22",
+      "part": "face",
+      "oks_sigma": 0.012
+    },
+    {
+      "index": 45,
+      "name": "face-22",
+      "swap": "face-21",
+      "part": "face",
+      "oks_sigma": 0.012
+    },
+    {
+      "index": 46,
+      "name": "face-23",
+      "swap": "face-20",
+      "part": "face",
+      "oks_sigma": 0.011
+    },
+    {
+      "index": 47,
+      "name": "face-24",
+      "swap": "face-19",
+      "part": "face",
+      "oks_sigma": 0.011
+    },
+    {
+      "index": 48,
+      "name": "face-25",
+      "swap": "face-18",
+      "part": "face",
+      "oks_sigma": 0.013
+    },
+    {
+      "index": 49,
+      "name": "face-26",
+      "swap": "face-17",
+      "part": "face",
+      "oks_sigma": 0.015
+    },
+    {
+      "index": 50,
+      "name": "face-27",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.009
+    },
+    {
+      "index": 51,
+      "name": "face-28",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.007
+    },
+    {
+      "index": 52,
+      "name": "face-29",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.007
+    },
+    {
+      "index": 53,
+      "name": "face-30",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.007
+    },
+    {
+      "index": 54,
+      "name": "face-31",
+      "swap": "face-35",
+      "part": "face",
+      "oks_sigma": 0.012
+    },
+    {
+      "index": 55,
+      "name": "face-32",
+      "swap": "face-34",
+      "part": "face",
+      "oks_sigma": 0.009
+    },
+    {
+      "index": 56,
+      "name": "face-33",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 57,
+      "name": "face-34",
+      "swap": "face-32",
+      "part": "face",
+      "oks_sigma": 0.016
+    },
+    {
+      "index": 58,
+      "name": "face-35",
+      "swap": "face-31",
+      "part": "face",
+      "oks_sigma": 0.01
+    },
+    {
+      "index": 59,
+      "name": "face-36",
+      "swap": "face-45",
+      "part": "face",
+      "oks_sigma": 0.017
+    },
+    {
+      "index": 60,
+      "name": "face-37",
+      "swap": "face-44",
+      "part": "face",
+      "oks_sigma": 0.011
+    },
+    {
+      "index": 61,
+      "name": "face-38",
+      "swap": "face-43",
+      "part": "face",
+      "oks_sigma": 0.009
+    },
+    {
+      "index": 62,
+      "name": "face-39",
+      "swap": "face-42",
+      "part": "face",
+      "oks_sigma": 0.011
+    },
+    {
+      "index": 63,
+      "name": "face-40",
+      "swap": "face-47",
+      "part": "face",
+      "oks_sigma": 0.009
+    },
+    {
+      "index": 64,
+      "name": "face-41",
+      "swap": "face-46",
+      "part": "face",
+      "oks_sigma": 0.007
+    },
+    {
+      "index": 65,
+      "name": "face-42",
+      "swap": "face-39",
+      "part": "face",
+      "oks_sigma": 0.013
+    },
+    {
+      "index": 66,
+      "name": "face-43",
+      "swap": "face-38",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 67,
+      "name": "face-44",
+      "swap": "face-37",
+      "part": "face",
+      "oks_sigma": 0.011
+    },
+    {
+      "index": 68,
+      "name": "face-45",
+      "swap": "face-36",
+      "part": "face",
+      "oks_sigma": 0.012
+    },
+    {
+      "index": 69,
+      "name": "face-46",
+      "swap": "face-41",
+      "part": "face",
+      "oks_sigma": 0.01
+    },
+    {
+      "index": 70,
+      "name": "face-47",
+      "swap": "face-40",
+      "part": "face",
+      "oks_sigma": 0.034
+    },
+    {
+      "index": 71,
+      "name": "face-48",
+      "swap": "face-54",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 72,
+      "name": "face-49",
+      "swap": "face-53",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 73,
+      "name": "face-50",
+      "swap": "face-52",
+      "part": "face",
+      "oks_sigma": 0.009
+    },
+    {
+      "index": 74,
+      "name": "face-51",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 75,
+      "name": "face-52",
+      "swap": "face-50",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 76,
+      "name": "face-53",
+      "swap": "face-49",
+      "part": "face",
+      "oks_sigma": 0.007
+    },
+    {
+      "index": 77,
+      "name": "face-54",
+      "swap": "face-48",
+      "part": "face",
+      "oks_sigma": 0.01
+    },
+    {
+      "index": 78,
+      "name": "face-55",
+      "swap": "face-59",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 79,
+      "name": "face-56",
+      "swap": "face-58",
+      "part": "face",
+      "oks_sigma": 0.009
+    },
+    {
+      "index": 80,
+      "name": "face-57",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.009
+    },
+    {
+      "index": 81,
+      "name": "face-58",
+      "swap": "face-56",
+      "part": "face",
+      "oks_sigma": 0.009
+    },
+    {
+      "index": 82,
+      "name": "face-59",
+      "swap": "face-55",
+      "part": "face",
+      "oks_sigma": 0.007
+    },
+    {
+      "index": 83,
+      "name": "face-60",
+      "swap": "face-64",
+      "part": "face",
+      "oks_sigma": 0.007
+    },
+    {
+      "index": 84,
+      "name": "face-61",
+      "swap": "face-63",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 85,
+      "name": "face-62",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.011
+    },
+    {
+      "index": 86,
+      "name": "face-63",
+      "swap": "face-61",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 87,
+      "name": "face-64",
+      "swap": "face-60",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 88,
+      "name": "face-65",
+      "swap": "face-67",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 89,
+      "name": "face-66",
+      "swap": "",
+      "part": "face",
+      "oks_sigma": 0.01
+    },
+    {
+      "index": 90,
+      "name": "face-67",
+      "swap": "face-65",
+      "part": "face",
+      "oks_sigma": 0.008
+    },
+    {
+      "index": 91,
+      "name": "left_hand_root",
+      "swap": "right_hand_root",
+      "part": "lefthand",
+      "oks_sigma": 0.029
+    },
+    {
+      "index": 92,
+      "name": "left_thumb1",
+      "swap": "right_thumb1",
+      "part": "lefthand",
+      "oks_sigma": 0.022
+    },
+    {
+      "index": 93,
+      "name": "left_thumb2",
+      "swap": "right_thumb2",
+      "part": "lefthand",
+      "oks_sigma": 0.035
+    },
+    {
+      "index": 94,
+      "name": "left_thumb3",
+      "swap": "right_thumb3",
+      "part": "lefthand",
+      "oks_sigma": 0.037
+    },
+    {
+      "index": 95,
+      "name": "left_thumb4",
+      "swap": "right_thumb4",
+      "part": "lefthand",
+      "oks_sigma": 0.047
+    },
+    {
+      "index": 96,
+      "name": "left_forefinger1",
+      "swap": "right_forefinger1",
+      "part": "lefthand",
+      "oks_sigma": 0.026
+    },
+    {
+      "index": 97,
+      "name": "left_forefinger2",
+      "swap": "right_forefinger2",
+      "part": "lefthand",
+      "oks_sigma": 0.025
+    },
+    {
+      "index": 98,
+      "name": "left_forefinger3",
+      "swap": "right_forefinger3",
+      "part": "lefthand",
+      "oks_sigma": 0.024
+    },
+    {
+      "index": 99,
+      "name": "left_forefinger4",
+      "swap": "right_forefinger4",
+      "part": "lefthand",
+      "oks_sigma": 0.035
+    },
+    {
+      "index": 100,
+      "name": "left_middle_finger1",
+      "swap": "right_middle_finger1",
+      "part": "lefthand",
+      "oks_sigma": 0.018
+    },
+    {
+      "index": 101,
+      "name": "left_middle_finger2",
+      "swap": "right_middle_finger2",
+      "part": "lefthand",
+      "oks_sigma": 0.024
+    },
+    {
+      "index": 102,
+      "name": "left_middle_finger3",
+      "swap": "right_middle_finger3",
+      "part": "lefthand",
+      "oks_sigma": 0.022
+    },
+    {
+      "index": 103,
+      "name": "left_middle_finger4",
+      "swap": "right_middle_finger4",
+      "part": "lefthand",
+      "oks_sigma": 0.026
+    },
+    {
+      "index": 104,
+      "name": "left_ring_finger1",
+      "swap": "right_ring_finger1",
+      "part": "lefthand",
+      "oks_sigma": 0.017
+    },
+    {
+      "index": 105,
+      "name": "left_ring_finger2",
+      "swap": "right_ring_finger2",
+      "part": "lefthand",
+      "oks_sigma": 0.021
+    },
+    {
+      "index": 106,
+      "name": "left_ring_finger3",
+      "swap": "right_ring_finger3",
+      "part": "lefthand",
+      "oks_sigma": 0.021
+    },
+    {
+      "index": 107,
+      "name": "left_ring_finger4",
+      "swap": "right_ring_finger4",
+      "part": "lefthand",
+      "oks_sigma": 0.032
+    },
+    {
+      "index": 108,
+      "name": "left_pinky_finger1",
+      "swap": "right_pinky_finger1",
+      "part": "lefthand",
+      "oks_sigma": 0.02
+    },
+    {
+      "index": 109,
+      "name": "left_pinky_finger2",
+      "swap": "right_pinky_finger2",
+      "part": "lefthand",
+      "oks_sigma": 0.019
+    },
+    {
+      "index": 110,
+      "name": "left_pinky_finger3",
+      "swap": "right_pinky_finger3",
+      "part": "lefthand",
+      "oks_sigma": 0.022
+    },
+    {
+      "index": 111,
+      "name": "left_pinky_finger4",
+      "swap": "right_pinky_finger4",
+      "part": "lefthand",
+      "oks_sigma": 0.031
+    },
+    {
+      "index": 112,
+      "name": "right_hand_root",
+      "swap": "left_hand_root",
+      "part": "righthand",
+      "oks_sigma": 0.029
+    },
+    {
+      "index": 113,
+      "name": "right_thumb1",
+      "swap": "left_thumb1",
+      "part": "righthand",
+      "oks_sigma": 0.022
+    },
+    {
+      "index": 114,
+      "name": "right_thumb2",
+      "swap": "left_thumb2",
+      "part": "righthand",
+      "oks_sigma": 0.035
+    },
+    {
+      "index": 115,
+      "name": "right_thumb3",
+      "swap": "left_thumb3",
+      "part": "righthand",
+      "oks_sigma": 0.037
+    },
+    {
+      "index": 116,
+      "name": "right_thumb4",
+      "swap": "left_thumb4",
+      "part": "righthand",
+      "oks_sigma": 0.047
+    },
+    {
+      "index": 117,
+      "name": "right_forefinger1",
+      "swap": "left_forefinger1",
+      "part": "righthand",
+      "oks_sigma": 0.026
+    },
+    {
+      "index": 118,
+      "name": "right_forefinger2",
+      "swap": "left_forefinger2",
+      "part": "righthand",
+      "oks_sigma": 0.025
+    },
+    {
+      "index": 119,
+      "name": "right_forefinger3",
+      "swap": "left_forefinger3",
+      "part": "righthand",
+      "oks_sigma": 0.024
+    },
+    {
+      "index": 120,
+      "name": "right_forefinger4",
+      "swap": "left_forefinger4",
+      "part": "righthand",
+      "oks_sigma": 0.035
+    },
+    {
+      "index": 121,
+      "name": "right_middle_finger1",
+      "swap": "left_middle_finger1",
+      "part": "righthand",
+      "oks_sigma": 0.018
+    },
+    {
+      "index": 122,
+      "name": "right_middle_finger2",
+      "swap": "left_middle_finger2",
+      "part": "righthand",
+      "oks_sigma": 0.024
+    },
+    {
+      "index": 123,
+      "name": "right_middle_finger3",
+      "swap": "left_middle_finger3",
+      "part": "righthand",
+      "oks_sigma": 0.022
+    },
+    {
+      "index": 124,
+      "name": "right_middle_finger4",
+      "swap": "left_middle_finger4",
+      "part": "righthand",
+      "oks_sigma": 0.026
+    },
+    {
+      "index": 125,
+      "name": "right_ring_finger1",
+      "swap": "left_ring_finger1",
+      "part": "righthand",
+      "oks_sigma": 0.017
+    },
+    {
+      "index": 126,
+      "name": "right_ring_finger2",
+      "swap": "left_ring_finger2",
+      "part": "righthand",
+      "oks_sigma": 0.021
+    },
+    {
+      "index": 127,
+      "name": "right_ring_finger3",
+      "swap": "left_ring_finger3",
+      "part": "righthand",
+      "oks_sigma": 0.021
+    },
+    {
+      "index": 128,
+      "name": "right_ring_finger4",
+      "swap": "left_ring_finger4",
+      "part": "righthand",
+      "oks_sigma": 0.032
+    },
+    {
+      "index": 129,
+      "name": "right_pinky_finger1",
+      "swap": "left_pinky_finger1",
+      "part": "righthand",
+      "oks_sigma": 0.02
+    },
+    {
+      "index": 130,
+      "name": "right_pinky_finger2",
+      "swap": "left_pinky_finger2",
+      "part": "righthand",
+      "oks_sigma": 0.019
+    },
+    {
+      "index": 131,
+      "name": "right_pinky_finger3",
+      "swap": "left_pinky_finger3",
+      "part": "righthand",
+      "oks_sigma": 0.022
+    },
+    {
+      "index": 132,
+      "name": "right_pinky_finger4",
+      "swap": "left_pinky_finger4",
+      "part": "righthand",
+      "oks_sigma": 0.031
+    }
+  ],
+  "skeleton_links": [
+    [
+      "left_ankle",
+      "left_knee"
+    ],
+    [
+      "left_knee",
+      "left_hip"
+    ],
+    [
+      "right_ankle",
+      "right_knee"
+    ],
+    [
+      "right_knee",
+      "right_hip"
+    ],
+    [
+      "left_hip",
+      "right_hip"
+    ],
+    [
+      "left_shoulder",
+      "left_hip"
+    ],
+    [
+      "right_shoulder",
+      "right_hip"
+    ],
+    [
+      "left_shoulder",
+      "right_shoulder"
+    ],
+    [
+      "left_shoulder",
+      "left_elbow"
+    ],
+    [
+      "right_shoulder",
+      "right_elbow"
+    ],
+    [
+      "left_elbow",
+      "left_wrist"
+    ],
+    [
+      "right_elbow",
+      "right_wrist"
+    ],
+    [
+      "left_eye",
+      "right_eye"
+    ],
+    [
+      "nose",
+      "left_eye"
+    ],
+    [
+      "nose",
+      "right_eye"
+    ],
+    [
+      "left_eye",
+      "left_ear"
+    ],
+    [
+      "right_eye",
+      "right_ear"
+    ],
+    [
+      "left_ear",
+      "left_shoulder"
+    ],
+    [
+      "right_ear",
+      "right_shoulder"
+    ],
+    [
+      "left_ankle",
+      "left_big_toe"
+    ],
+    [
+      "left_ankle",
+      "left_small_toe"
+    ],
+    [
+      "left_ankle",
+      "left_heel"
+    ],
+    [
+      "right_ankle",
+      "right_big_toe"
+    ],
+    [
+      "right_ankle",
+      "right_small_toe"
+    ],
+    [
+      "right_ankle",
+      "right_heel"
+    ],
+    [
+      "left_hand_root",
+      "left_thumb1"
+    ],
+    [
+      "left_thumb1",
+      "left_thumb2"
+    ],
+    [
+      "left_thumb2",
+      "left_thumb3"
+    ],
+    [
+      "left_thumb3",
+      "left_thumb4"
+    ],
+    [
+      "left_hand_root",
+      "left_forefinger1"
+    ],
+    [
+      "left_forefinger1",
+      "left_forefinger2"
+    ],
+    [
+      "left_forefinger2",
+      "left_forefinger3"
+    ],
+    [
+      "left_forefinger3",
+      "left_forefinger4"
+    ],
+    [
+      "left_hand_root",
+      "left_middle_finger1"
+    ],
+    [
+      "left_middle_finger1",
+      "left_middle_finger2"
+    ],
+    [
+      "left_middle_finger2",
+      "left_middle_finger3"
+    ],
+    [
+      "left_middle_finger3",
+      "left_middle_finger4"
+    ],
+    [
+      "left_hand_root",
+      "left_ring_finger1"
+    ],
+    [
+      "left_ring_finger1",
+      "left_ring_finger2"
+    ],
+    [
+      "left_ring_finger2",
+      "left_ring_finger3"
+    ],
+    [
+      "left_ring_finger3",
+      "left_ring_finger4"
+    ],
+    [
+      "left_hand_root",
+      "left_pinky_finger1"
+    ],
+    [
+      "left_pinky_finger1",
+      "left_pinky_finger2"
+    ],
+    [
+      "left_pinky_finger2",
+      "left_pinky_finger3"
+    ],
+    [
+      "left_pinky_finger3",
+      "left_pinky_finger4"
+    ],
+    [
+      "right_hand_root",
+      "right_thumb1"
+    ],
+    [
+      "right_thumb1",
+      "right_thumb2"
+    ],
+    [
+      "right_thumb2",
+      "right_thumb3"
+    ],
+    [
+      "right_thumb3",
+      "right_thumb4"
+    ],
+    [
+      "right_hand_root",
+      "right_forefinger1"
+    ],
+    [
+      "right_forefinger1",
+      "right_forefinger2"
+    ],
+    [
+      "right_forefinger2",
+      "right_forefinger3"
+    ],
+    [
+      "right_forefinger3",
+      "right_forefinger4"
+    ],
+    [
+      "right_hand_root",
+      "right_middle_finger1"
+    ],
+    [
+      "right_middle_finger1",
+      "right_middle_finger2"
+    ],
+    [
+      "right_middle_finger2",
+      "right_middle_finger3"
+    ],
+    [
+      "right_middle_finger3",
+      "right_middle_finger4"
+    ],
+    [
+      "right_hand_root",
+      "right_ring_finger1"
+    ],
+    [
+      "right_ring_finger1",
+      "right_ring_finger2"
+    ],
+    [
+      "right_ring_finger2",
+      "right_ring_finger3"
+    ],
+    [
+      "right_ring_finger3",
+      "right_ring_finger4"
+    ],
+    [
+      "right_hand_root",
+      "right_pinky_finger1"
+    ],
+    [
+      "right_pinky_finger1",
+      "right_pinky_finger2"
+    ],
+    [
+      "right_pinky_finger2",
+      "right_pinky_finger3"
+    ],
+    [
+      "right_pinky_finger3",
+      "right_pinky_finger4"
+    ]
+  ],
+  "source": {
+    "url": "https://github.com/open-mmlab/mmpose/blob/main/configs/_base_/datasets/coco_wholebody.py",
+    "blob_sha": "ef9b707017a24a1a133bb28566d212c618fee694"
+  },
+  "visibility_rule": "part valid when applicable AND v>0; v may be floating point; model confidence does not decide GT validity"
+}

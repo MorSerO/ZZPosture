@@ -1,0 +1,15 @@
+{
+  "archive_sha256": "46f80ac22b088444f3cbad839bccc34b105a57408f4fab8fdbc828bbbba865fe",
+  "archive_bytes": 102061656,
+  "launch_sha256": "77d3b750b9afacd0ca0cb2ddb24b4f7aca9e34724069efd8dc83b6cfbb849240",
+  "files": 256,
+  "seal_counts": {
+    "2026-11-12_full_001": 80,
+    "2026-11-12_pilot_001": 80,
+    "2026-11-12_probe_001": 79,
+    "2026-11-12_series_001": 3,
+    "2026-11-12_series_002": 3,
+    "2026-11-12_series_003": 3
+  },
+  "seal_failures": []
+}

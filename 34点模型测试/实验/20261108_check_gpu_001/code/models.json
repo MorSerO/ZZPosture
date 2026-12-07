@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-08",
+  "models": [
+    {
+      "id": "metrabs-s-256",
+      "label": "EfficientNetV2-S 256",
+      "backbone": "EfficientNetV2-S",
+      "input_hw": [
+        256,
+        256
+      ],
+      "archive": "Metrabs/metrabs_eff2s_y4_256px_1600k_28ds.tar.gz",
+      "archive_sha256": "9b0fed64d1e121962ebce97ef55a53d8a29567ac7ae3ec3f475f0432763e3164",
+      "archive_bytes": 344182487,
+      "unpacked_bytes": 743546534,
+      "saved_model_root": ".",
+      "extract_dir": "模型/tensorflow/metrabs-s-256",
+      "skeleton": "gpa_34",
+      "framework": "tensorflow_saved_model",
+      "export_tensorflow": "2.10.0",
+      "official_url": "https://bit.ly/metrabs_s_256",
+      "files": [
+        {
+          "path": "saved_model.pb",
+          "bytes": 71757180,
+          "sha256": "f3232d0669c477a99646ea5eab8c1a6050d0c923a30d95402d772873d28a4eeb"
+        },
+        {
+          "path": "variables/variables.data-00000-of-00001",
+          "bytes": 671708853,
+          "sha256": "df543a51bbff35d0bd34f21b50a334d56737d2e99d5d39756c4428e69e98da69"
+        },
+        {
+          "path": "variables/variables.index",
+          "bytes": 80501,
+          "sha256": "bf43d8e2ae6577987d36affef1bc271ad21086b37f5ecf679af4c8f365daa97f"
+        }
+      ],
+      "variable_counts": {
+        "whole_saved_model": {
+          "variables": 1287,
+          "elements": 91164043,
+          "trainable_elements": 90939184,
+          "floating_point_elements": 91159360,
+          "trainable_floating_point_elements": 90939184,
+          "dtypes": {
+            "string": 24,
+            "int64": 3,
+            "int32": 47,
+            "float32": 1213
+          }
+        },
+        "crop_model": {
+          "variables": 677,
+          "elements": 26732300,
+          "trainable_elements": 26576083,
+          "floating_point_elements": 26729955,
+          "trainable_floating_point_elements": 26576083,
+          "dtypes": {
+            "string": 1,
+            "int64": 3,
+            "int32": 1,
+            "float32": 672
+          }
+        },
+        "detector": {
+          "variables": 541,
+          "elements": 64429405,
+          "trainable_elements": 64363101,
+          "floating_point_elements": 64429405,
+          "trainable_floating_point_elements": 64363101,
+          "dtypes": {
+            "float32": 541
+          }
+        }
+      },
+      "custom_op_candidates": []
+    },
+    {
+      "id": "metrabs-s-384",
+      "label": "EfficientNetV2-S 384",
+      "backbone": "EfficientNetV2-S",
+      "input_hw": [
+        384,
+        384
+      ],
+      "archive": "Metrabs/metrabs_eff2s_y4_384px_800k_28ds.tar.gz",
+      "archive_sha256": "a1c5d020911b62598131a42c6a550aaa96abb346b43b4a341d9977942525dc4e",
+      "archive_bytes": 344181307,
+      "unpacked_bytes": 743573478,
+      "saved_model_root": ".",
+      "extract_dir": "模型/tensorflow/metrabs-s-384",
+      "skeleton": "gpa_34",
+      "framework": "tensorflow_saved_model",
+      "export_tensorflow": "2.10.0",
+      "official_url": "https://bit.ly/metrabs_s",
+      "files": [
+        {
+          "path": "saved_model.pb",
+          "bytes": 71784152,
+          "sha256": "04f0eeb95260770cea1290e5c37ecb601fae2beb541a909901986681fb176dda"
+        },
+        {
+          "path": "variables/variables.data-00000-of-00001",
+          "bytes": 671708825,
+          "sha256": "290eaa59e90ac9702b16a0e7498e7042b038fe4ab3b67d50b1310e69c2b1ec3e"
+        },
+        {
+          "path": "variables/variables.index",
+          "bytes": 80501,
+          "sha256": "e7439e2d37284a4312f4919acb00270909c1a57541f496d8df286dbe9149c49a"
+        }
+      ],
+      "variable_counts": {
+        "whole_saved_model": {
+          "variables": 1287,
+          "elements": 91164043,
+          "trainable_elements": 90939184,
+          "floating_point_elements": 91159360,
+          "trainable_floating_point_elements": 90939184,
+          "dtypes": {
+            "string": 24,
+            "int64": 3,
+            "int32": 47,
+            "float32": 1213
+          }
+        },
+        "crop_model": {
+          "variables": 677,
+          "elements": 26732300,
+          "trainable_elements": 26576083,
+          "floating_point_elements": 26729955,
+          "trainable_floating_point_elements": 26576083,
+          "dtypes": {
+            "string": 1,
+            "int64": 3,
+            "int32": 1,
+            "float32": 672
+          }
+        },
+        "detector": {
+          "variables": 541,
+          "elements": 64429405,
+          "trainable_elements": 64363101,
+          "floating_point_elements": 64429405,
+          "trainable_floating_point_elements": 64363101,
+          "dtypes": {
+            "float32": 541
+          }
+        }
+      },
+      "custom_op_candidates": []
+    },
+    {
+      "id": "metrabs-l-384",
+      "label": "EfficientNetV2-L 384",
+      "backbone": "EfficientNetV2-L",
+      "input_hw": [
+        384,
+        384
+      ],
+      "archive": "Metrabs/metrabs_eff2l_y4_384px_800k_28ds.tar.gz",
+      "archive_sha256": "fa31b5b043f227588c3d224e56db89307d021bfbbb52e36028919f90e1f96c89",
+      "archive_bytes": 708332780,
+      "unpacked_bytes": 1156468170,
+      "saved_model_root": ".",
+      "extract_dir": "模型/tensorflow/metrabs-l-384",
+      "skeleton": "gpa_34",
+      "framework": "tensorflow_saved_model",
+      "export_tensorflow": "2.10.0",
+      "official_url": "https://bit.ly/metrabs_l",
+      "files": [
+        {
+          "path": "saved_model.pb",
+          "bytes": 94592151,
+          "sha256": "7eb757f46aeb5360194ba55cf6edad4f97e5e688de82bbc6f50a6d50c99468d8"
+        },
+        {
+          "path": "variables/variables.data-00000-of-00001",
+          "bytes": 1061756416,
+          "sha256": "54f4719eaf59d15c25be0a6c83fe1780dfec6baf1a98fdefad0a444d2fbe702d"
+        },
+        {
+          "path": "variables/variables.index",
+          "bytes": 119603,
+          "sha256": "6e536fffc32693aea91703db1e4ffa90cdb623141ff4f96b4b09b67de36115bf"
+        }
+      ],
+      "variable_counts": {
+        "whole_saved_model": {
+          "variables": 1946,
+          "elements": 188579531,
+          "trainable_elements": 187995968,
+          "floating_point_elements": 188574848,
+          "trainable_floating_point_elements": 187995968,
+          "dtypes": {
+            "string": 24,
+            "int64": 3,
+            "int32": 47,
+            "float32": 1872
+          }
+        },
+        "crop_model": {
+          "variables": 1336,
+          "elements": 124147788,
+          "trainable_elements": 123632867,
+          "floating_point_elements": 124145443,
+          "trainable_floating_point_elements": 123632867,
+          "dtypes": {
+            "string": 1,
+            "int64": 3,
+            "int32": 1,
+            "float32": 1331
+          }
+        },
+        "detector": {
+          "variables": 541,
+          "elements": 64429405,
+          "trainable_elements": 64363101,
+          "floating_point_elements": 64429405,
+          "trainable_floating_point_elements": 64363101,
+          "dtypes": {
+            "float32": 541
+          }
+        }
+      },
+      "custom_op_candidates": []
+    },
+    {
+      "id": "metrabs-xl-384",
+      "label": "EfficientNetV2-XL 384",
+      "backbone": "EfficientNetV2-XL",
+      "input_hw": [
+        384,
+        384
+      ],
+      "archive": "Metrabs/metrabs_eff2xl_y4_384px_800k_28ds.tar.gz",
+      "archive_sha256": "6777372ced557de4c0cbf2075cbd5047b01e2547338a763aea5d99e38e7823f6",
+      "archive_bytes": 1042587216,
+      "unpacked_bytes": 1524338465,
+      "saved_model_root": ".",
+      "extract_dir": "模型/tensorflow/metrabs-xl-384",
+      "skeleton": "gpa_34",
+      "framework": "tensorflow_saved_model",
+      "export_tensorflow": "2.10.0",
+      "official_url": "https://bit.ly/metrabs_xl",
+      "files": [
+        {
+          "path": "saved_model.pb",
+          "bytes": 102735546,
+          "sha256": "a1974394d3b64a17485b8d6814e71a177d9c8fca70093699f0e404918bb8c314"
+        },
+        {
+          "path": "variables/variables.data-00000-of-00001",
+          "bytes": 1421460737,
+          "sha256": "85813f96f15f393f177632841a375daea68e526ee6bb4f070d83779e136b6c73"
+        },
+        {
+          "path": "variables/variables.index",
+          "bytes": 142182,
+          "sha256": "56a6697613252f1ad07d19928dd1b565e6d3a6503c4f6ca212923600ca2d868a"
+        }
+      ],
+      "variable_counts": {
+        "whole_saved_model": {
+          "variables": 2327,
+          "elements": 278448515,
+          "trainable_elements": 277600504,
+          "floating_point_elements": 278443832,
+          "trainable_floating_point_elements": 277600504,
+          "dtypes": {
+            "string": 24,
+            "int64": 3,
+            "int32": 47,
+            "float32": 2253
+          }
+        },
+        "crop_model": {
+          "variables": 1717,
+          "elements": 214016772,
+          "trainable_elements": 213237403,
+          "floating_point_elements": 214014427,
+          "trainable_floating_point_elements": 213237403,
+          "dtypes": {
+            "string": 1,
+            "int64": 3,
+            "int32": 1,
+            "float32": 1712
+          }
+        },
+        "detector": {
+          "variables": 541,
+          "elements": 64429405,
+          "trainable_elements": 64363101,
+          "floating_point_elements": 64429405,
+          "trainable_floating_point_elements": 64363101,
+          "dtypes": {
+            "float32": 541
+          }
+        }
+      },
+      "custom_op_candidates": []
+    }
+  ]
+}

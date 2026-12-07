@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-08",
+  "state": "preparation_materials_verified",
+  "weight_or_annotation_downloaded_by_assistant": false,
+  "model_inference_performed": false,
+  "recommended_models": 8,
+  "sdk_head_successes": 4,
+  "hf_files_with_published_digests": 397,
+  "h_bundle_files": 394,
+  "h_external_files": 393,
+  "known_download_bytes": 4860136951,
+  "shared_images": 5000,
+  "candidate_images": 1000,
+  "schema_points": 133,
+  "schema_edges": 65,
+  "local_markdown_links": 6,
+  "offline_asset_check": "incomplete as expected before user download",
+  "model_input_output_and_parameters_verified": false,
+  "gpu_execution_verified": false
+}

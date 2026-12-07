@@ -1,0 +1,48 @@
+test_503_retries_then_recovers_and_429_obeys_bounded_delay (test_teacher_network.NetworkTests.test_503_retries_then_recovers_and_429_obeys_bounded_delay) ... ok
+test_actual_http_503_and_404_status_are_retained (test_teacher_network.NetworkTests.test_actual_http_503_and_404_status_are_retained) ... ERROR
+[      0.1s] Teacher input pipeline ready {"teacher": "dwpose-l-384", "image_workers": 4, "prefetch_depth": 8, "cpu_threads": 4, "model_batch": 1, "models_parallel": 1}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "19", "source_family": "synthetic", "uri_sha256": "edc9c0a68fb964fa49e7647da8c8fd4f52404866db3a5d137adbbe5135c0edad", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "48", "source_family": "synthetic", "uri_sha256": "42fae78a4f90f71ed4ba11c58535a76d3aa049a0391f0d8a5d9a849da8db0d38", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "7", "source_family": "synthetic", "uri_sha256": "4e705116dc9ddf059dacb4dd95d207391e7ba7d02fc2f28e44bce32b9a071404", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "27", "source_family": "synthetic", "uri_sha256": "193edfa7f11ab3cec8f4784d7a8ecfd9f8029e6c3e3df1fb18639623b14beb15", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "73", "source_family": "synthetic", "uri_sha256": "e05a5f6237a0060bd71700d5f56809f92489f4d472ccbfab1caa01396c6e6fa8", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "3", "source_family": "synthetic", "uri_sha256": "8483ec489c7ac23ee5ec6aabf70c74f7367a54670b4ac317e287a80cb4c355db", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "58", "source_family": "synthetic", "uri_sha256": "a1c8a15cfb7018c05e69f2c3903151e3f67b489d040a00d2770e414f8ea636b7", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "29", "source_family": "synthetic", "uri_sha256": "f586f0a734e12cd327ed0cd0a784f37a614f97301f051e1bf72dd940a96bcadf", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "35", "source_family": "synthetic", "uri_sha256": "55970daa81e6a18b669eec2d37c9e3a11ce87ba8cc0cc3ae560d0eed8bef761e", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "81", "source_family": "synthetic", "uri_sha256": "38e603f7c0ebedc3a0ebff387ab5f246e0c375a599fe91884487f208d15b0d8d", "http_status": null, "error_kind": "TimeoutError", "http_attempts": 5, "retryable": true}
+[      0.1s] Teacher progress {"teacher": "dwpose-l-384", "completed": 0, "valid_coordinate_records": 0, "total": 100, "visited": 20, "pending_source_images": 20, "new_labels": 0, "cached_labels": 0, "provided_camera_labels": 0, "assumed_camera_labels": 0, "source_failure_events": 20, "new_people_per_second": 0.0, "image_wait_ms": 2.356899989536032, "pose_pipeline_ms": 0.0, "label_write_ms": 0.0, "space_scans": 1, "space_scan_s": 0.0018882000003941357, "cache_evictions": 0}
+test_broad_outage_stops_after_twenty_distinct_sources_without_marking_complete (test_teacher_network.NetworkTests.test_broad_outage_stops_after_twenty_distinct_sources_without_marking_complete) ... ok
+[      0.0s] Teacher input pipeline ready {"teacher": "dwpose-l-384", "image_workers": 4, "prefetch_depth": 8, "cpu_threads": 4, "model_batch": 1, "models_parallel": 1}
+[      0.0s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "3", "source_family": "synthetic", "uri_sha256": "8483ec489c7ac23ee5ec6aabf70c74f7367a54670b4ac317e287a80cb4c355db", "http_status": 503, "error_kind": "http", "http_attempts": 5, "retryable": true}
+[      0.1s] Retrying deferred source images {"teacher": "dwpose-l-384", "retry_sweep": 1, "pending": 1}
+[      0.1s] Teacher job finished {"teacher": "dwpose-l-384", "probe_only": false, "processed": 12}
+test_failed_image_is_repaired_by_automatic_final_sweep (test_teacher_network.NetworkTests.test_failed_image_is_repaired_by_automatic_final_sweep) ... ok
+test_http_404_not_retried_and_diagnostics_redact_url (test_teacher_network.NetworkTests.test_http_404_not_retried_and_diagnostics_redact_url) ... ok
+[      0.1s] Teacher input pipeline ready {"teacher": "dwpose-l-384", "image_workers": 4, "prefetch_depth": 8, "cpu_threads": 4, "model_batch": 1, "models_parallel": 1}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "4", "source_family": "synthetic", "uri_sha256": "95373dcec8c4f61becc61ae2b11070c1f341b98e036136d004bbd2fcff59c8fd", "http_status": 404, "error_kind": "http", "http_attempts": 1, "retryable": false}
+[      0.1s] Retrying deferred source images {"teacher": "dwpose-l-384", "retry_sweep": 1, "pending": 1}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "4", "source_family": "synthetic", "uri_sha256": "95373dcec8c4f61becc61ae2b11070c1f341b98e036136d004bbd2fcff59c8fd", "http_status": 404, "error_kind": "http", "http_attempts": 1, "retryable": false}
+[      0.1s] Retrying deferred source images {"teacher": "dwpose-l-384", "retry_sweep": 2, "pending": 1}
+[      0.1s] Source image deferred; other samples continue {"teacher": "dwpose-l-384", "sample_id": "4", "source_family": "synthetic", "uri_sha256": "95373dcec8c4f61becc61ae2b11070c1f341b98e036136d004bbd2fcff59c8fd", "http_status": 404, "error_kind": "http", "http_attempts": 1, "retryable": false}
+[      0.0s] Teacher input pipeline ready {"teacher": "dwpose-l-384", "image_workers": 4, "prefetch_depth": 8, "cpu_threads": 4, "model_batch": 1, "models_parallel": 1}
+[      0.0s] Teacher job finished {"teacher": "dwpose-l-384", "probe_only": false, "processed": 12}
+test_permanent_failure_keeps_all_other_labels_and_only_repairs_missing_on_resume (test_teacher_network.NetworkTests.test_permanent_failure_keeps_all_other_labels_and_only_repairs_missing_on_resume) ... ok
+test_timeout_after_five_attempts_and_hard_errors_not_hidden (test_teacher_network.NetworkTests.test_timeout_after_five_attempts_and_hard_errors_not_hidden) ... ok
+
+======================================================================
+ERROR: test_actual_http_503_and_404_status_are_retained (test_teacher_network.NetworkTests.test_actual_http_503_and_404_status_are_retained)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Personal Documents\2026个人项目\69点模型训练\训练程序\tests\test_teacher_network.py", line 60, in test_actual_http_503_and_404_status_are_retained
+    self.assertEqual(client.fetch(base+'/recover',10000),data)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Personal Documents\2026个人项目\69点模型训练\训练程序\code\pose69train\teacher_io.py", line 160, in fetch
+    if attempt==4 or not failure.retryable:raise failure from None
+                                           ^^^^^^^^^^^^^^^^^^^^^^^
+pose69train.teacher_io.SourceUnavailable: Source image unavailable: PermissionError; attempts=5; uri_sha256=ace2cee133b6f70a9a65968c848bf60d75ac44584b1fe8846228020ec06f0cd5
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.031s
+
+FAILED (errors=1)

@@ -1,0 +1,182 @@
+{
+  "record_id": "posture_products_20261113_001",
+  "checked_date": "2026-11-13",
+  "status": "public_material_review_only",
+  "report": "同类产品调研与正姿定位.md",
+  "purchased": false,
+  "installed": false,
+  "user_photos_uploaded": false,
+  "accuracy_benchmark_run": false,
+  "sources": [
+    {
+      "id": "P01",
+      "product": "PostureScreen Mobile",
+      "url": "https://www.postureanalysis.com/posturescreen-posture-movement-body-composition-analysis-assessment/",
+      "type": "official_product_page",
+      "checked_facts": [
+        "支持多视角照片、视觉辅助标志定位、专业人员确认、角度和位移测量。",
+        "有报告、动作和活动范围相关模块。"
+      ],
+      "limits": [
+        "未实测精度；未将所有模块视为无需额外服务。"
+      ]
+    },
+    {
+      "id": "P02",
+      "product": "PostureScreen workflow",
+      "url": "https://www.postureanalysis.com/",
+      "type": "official_product_workflow",
+      "checked_facts": [
+        "可对接运动内容及前后/趋势报告。",
+        "已有AI文档助手；专业人员需要核对测量及内容。"
+      ],
+      "limits": [
+        "AI文档功能不等同自由生成处方；未采用宣传效能数字。"
+      ]
+    },
+    {
+      "id": "P03",
+      "product": "APECS",
+      "url": "https://play.google.com/store/apps/details?id=corpusnovus.silverblood.apecs",
+      "type": "developer_store_listing",
+      "checked_facts": [
+        "照片/视频、角度/对称性/活动范围与PDF报告。",
+        "自动辅助定位、手动和绿色标记模式。"
+      ],
+      "limits": [
+        "不能将所有模式都称完全自动或无标记；未安装。"
+      ]
+    },
+    {
+      "id": "P04",
+      "product": "Visbody",
+      "url": "https://visbody.com/3d-posture-analysis/",
+      "type": "official_product_page",
+      "checked_facts": [
+        "专用3D扫描设备及体态/身体几何/前后对比报告。",
+        "页面列肩部不对称、头部前移、骨盆相关用途。"
+      ],
+      "limits": [
+        "不采用宣传的精度和诊断效能作本项目已验证事实。",
+        "硬件与单张手机照片输入不同。"
+      ]
+    },
+    {
+      "id": "P05",
+      "product": "Kemtai",
+      "url": "https://kemtai.com/",
+      "type": "official_product_page",
+      "checked_facts": [
+        "普通摄像头动作反馈、评估、训练与进展管理及接口。",
+        "页面描述111个身体数据点。"
+      ],
+      "limits": [
+        "111数据点的定义不能等同本项目同语义的解剖关节数。",
+        "未核实内部模型、训练集、逐点误差和校准流程。"
+      ]
+    },
+    {
+      "id": "P06",
+      "product": "Kemtai computer vision",
+      "url": "https://kemtai.com/our-computer-vision/",
+      "type": "official_technology_page",
+      "checked_facts": [
+        "提供视觉运动分析的技术说明入口。"
+      ],
+      "limits": [
+        "没有取得底层模型或运行接口测试。"
+      ]
+    },
+    {
+      "id": "P07",
+      "product": "Kaia Motion Coach",
+      "url": "https://kaiahealth.com/motion-coach/",
+      "type": "official_product_page",
+      "checked_facts": [
+        "手机/平板前置摄像头、身体标志、实时视听运动反馈。",
+        "描述柔韧性、活动范围和稳定性任务。"
+      ],
+      "limits": [
+        "动态反馈不能直接视作任意静态照片的身体参数有效性。"
+      ]
+    },
+    {
+      "id": "P08",
+      "product": "Sword Thrive",
+      "url": "https://sword.com/solutions/thrive",
+      "type": "official_product_page",
+      "checked_facts": [
+        "Vision AI运动数据、个性化计划及专业人员监督。",
+        "使用兼容手机或配套平板。"
+      ],
+      "limits": [
+        "专业服务的整体结果不能归因于单个姿态模型。"
+      ]
+    },
+    {
+      "id": "P09",
+      "product": "Sword camera workflow",
+      "url": "https://sword.com/articles/what-is-digital-physical-therapy",
+      "type": "official_product_explanation",
+      "checked_facts": [
+        "手机/平板摄像头跟踪与实时反馈的使用说明。"
+      ],
+      "limits": [
+        "未采用临床结果和付费条件作比较。"
+      ]
+    },
+    {
+      "id": "P10",
+      "product": "Posture AI",
+      "url": "https://postureai.app/",
+      "type": "official_product_page",
+      "checked_facts": [
+        "正面/侧面拍照，AI报告、运动内容与变化跟踪。"
+      ],
+      "limits": [
+        "未核实底层关键点实现、逐点误差或指标区间校准；未实测。"
+      ]
+    },
+    {
+      "id": "P11",
+      "product": "Vertebro Posture Scan + Coach",
+      "url": "https://play.google.com/store/apps/details?id=com.kylebanta.vertebro",
+      "type": "developer_store_listing",
+      "checked_facts": [
+        "两张照片自动分析体态项目、图像标注、运动内容与进展记录。"
+      ],
+      "limits": [
+        "开发者称端侧自助分析；原始点表、不确定性校准与理由机制未独立核实。"
+      ]
+    },
+    {
+      "id": "P12",
+      "product": "LeanLens",
+      "url": "https://leanlens.ai/ai-body-analysis-app",
+      "type": "official_product_page",
+      "checked_facts": [
+        "身体照片分析；公开强调估计范围、置信信息、照片质量和后续建议。"
+      ],
+      "limits": [
+        "侧重体脂、肌肉和体型，不据此确认具有同定义的关节点或体态角度区间。",
+        "公开描述不能替代校准有效性与原因准确性的独立实测。"
+      ]
+    }
+  ],
+  "interpretation": [
+    "用户明确的主要产品目标是无需专业人员逐次确认的自主拍照全自动流程，并要求不确定性与理由。",
+    "PostureScreen/APECS作为测量功能和专业流程参照；Posture AI/Vertebro作为自助产品参照。",
+    "已有自助和相邻置信范围描述，不能以自动化或显示置信度单项认定首创；同定义的逐点与体态量校准链条尚未核实。",
+    "理由需要观测证据和可核对测量依据，不能由低置信度推断具体成因；需要单独验证。",
+    "相似程度是资料分析而非性能排名；现有项目基线不能直接证明比完整竞品准确。"
+  ],
+  "revision": 2,
+  "target_workflow": "普通用户自主拍照，自动识别关节点、输出不确定性与证据理由，日常使用无需专业人员确认。",
+  "supplement": "自主拍照与可信解释产品定位补充.md",
+  "revision_notes": [
+    {
+      "date": "2026-11-13",
+      "change": "按用户澄清区分全自动自助产品与专业确认工具；补充消费端与范围说明产品，保留原来源。"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+# 正姿项目：只跟踪代码、文档、配置、实验报告和小型记录。
+# 数据集、模型权重、运行环境、训练工作区、发布压缩包和预测输出都不进 Git，
+# 它们体积大、可重新下载或生成，原件留在本机或 Google Drive。
+
+# ---- 运行环境与缓存 ----
+.venv/
+.envs/
+.cache/
+.qa/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- 训练工作区、图库与上传包 ----
+work/
+local_images/
+upload/
+_patch_backups/
+云端训练备份/
+
+# ---- 数据集 ----
+17点模型测试/COCO2017/
+17点模型测试/POLAR/
+17点模型测试/sitting_pose/
+34点模型测试/数据/
+34点模型测试/Metrabs/
+133点模型测试/数据/
+Sapiens2教师实验/data/
+
+# ---- 模型权重与下载原件 ----
+17点模型测试/pose_benchmark/weights/
+17点模型测试/权重来源核对/
+34点模型测试/模型/
+133点模型测试/模型/
+133点模型测试/下载原件/
+pretrained/
+*.onnx
+*.pth
+*.pt
+*.safetensors
+*.pb
+*.data-*-of-*
+*.ckpt
+*.bin
+
+# ---- 第三方仓库（自带 .git） ----
+17点模型测试/ViTPose/
+
+# ---- 发布包、压缩包与数据库 ----
+release/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.7z
+*.sqlite
+*.sqlite-*
+*.db
+
+# ---- 大体积预测与中间输出 ----
+*.npz
+*.npy
+*.jsonl
+*.h5
+predictions*.json
+# 实验运行时生成的骨架示意图（报告里的图是 PNG，仍然跟踪）
+*.jpg
+*.jpeg
+# 测试用的大图夹具与种子图
+*.asset
+69点模型训练/验收记录/*/fixtures/
+
+# ---- 系统文件 ----
+Thumbs.db
+desktop.ini
+.DS_Store

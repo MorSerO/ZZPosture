@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-11-05",
+  "project_folder": "34点模型测试",
+  "phase": "program_delivered_environment_pending",
+  "user_selected_models": [
+    "metrabs-s-256",
+    "metrabs-s-384",
+    "metrabs-l-384",
+    "metrabs-xl-384"
+  ],
+  "target_skeleton": "gpa_34",
+  "official_model_catalog": "https://istvansarandi.com/dozens/",
+  "verification_method": "HTTP HEAD with redirects; no archive body downloaded",
+  "models": [
+    {
+      "model_id": "metrabs-s-256",
+      "backbone": "EfficientNetV2-S",
+      "crop_hw": [
+        256,
+        256
+      ],
+      "format": "TensorFlow SavedModel archive",
+      "official_url": "https://bit.ly/metrabs_s_256",
+      "resolved_url": "https://omnomnom.vision.rwth-aachen.de/data/metrabs/metrabs_eff2s_y4_256px_1600k_28ds.tar.gz",
+      "filename": "metrabs_eff2s_y4_256px_1600k_28ds.tar.gz",
+      "http_status": 200,
+      "content_length_header": 344182487,
+      "suggested_archive_relative_path": "下载原件/models/metrabs_eff2s_y4_256px_1600k_28ds.tar.gz",
+      "suggested_extract_relative_path": "模型/tensorflow/metrabs-s-256",
+      "archive_downloaded_by_assistant": false,
+      "local_sha256": "9b0fed64d1e121962ebce97ef55a53d8a29567ac7ae3ec3f475f0432763e3164",
+      "present_locally": true,
+      "local_archive_relative_path": "Metrabs/metrabs_eff2s_y4_256px_1600k_28ds.tar.gz",
+      "prepared_relative_path": "模型/tensorflow/metrabs-s-256",
+      "static_checked": true,
+      "tensorflow_runtime_verified": false
+    },
+    {
+      "model_id": "metrabs-s-384",
+      "backbone": "EfficientNetV2-S",
+      "crop_hw": [
+        384,
+        384
+      ],
+      "format": "TensorFlow SavedModel archive",
+      "official_url": "https://bit.ly/metrabs_s",
+      "resolved_url": "https://omnomnom.vision.rwth-aachen.de/data/metrabs/metrabs_eff2s_y4_384px_800k_28ds.tar.gz",
+      "filename": "metrabs_eff2s_y4_384px_800k_28ds.tar.gz",
+      "http_status": 200,
+      "content_length_header": 344181307,
+      "suggested_archive_relative_path": "下载原件/models/metrabs_eff2s_y4_384px_800k_28ds.tar.gz",
+      "suggested_extract_relative_path": "模型/tensorflow/metrabs-s-384",
+      "archive_downloaded_by_assistant": false,
+      "local_sha256": "a1c5d020911b62598131a42c6a550aaa96abb346b43b4a341d9977942525dc4e",
+      "present_locally": true,
+      "local_archive_relative_path": "Metrabs/metrabs_eff2s_y4_384px_800k_28ds.tar.gz",
+      "prepared_relative_path": "模型/tensorflow/metrabs-s-384",
+      "static_checked": true,
+      "tensorflow_runtime_verified": false
+    },
+    {
+      "model_id": "metrabs-l-384",
+      "backbone": "EfficientNetV2-L",
+      "crop_hw": [
+        384,
+        384
+      ],
+      "format": "TensorFlow SavedModel archive",
+      "official_url": "https://bit.ly/metrabs_l",
+      "resolved_url": "https://omnomnom.vision.rwth-aachen.de/data/metrabs/metrabs_eff2l_y4_384px_800k_28ds.tar.gz",
+      "filename": "metrabs_eff2l_y4_384px_800k_28ds.tar.gz",
+      "http_status": 200,
+      "content_length_header": 708332780,
+      "suggested_archive_relative_path": "下载原件/models/metrabs_eff2l_y4_384px_800k_28ds.tar.gz",
+      "suggested_extract_relative_path": "模型/tensorflow/metrabs-l-384",
+      "archive_downloaded_by_assistant": false,
+      "local_sha256": "fa31b5b043f227588c3d224e56db89307d021bfbbb52e36028919f90e1f96c89",
+      "present_locally": true,
+      "local_archive_relative_path": "Metrabs/metrabs_eff2l_y4_384px_800k_28ds.tar.gz",
+      "prepared_relative_path": "模型/tensorflow/metrabs-l-384",
+      "static_checked": true,
+      "tensorflow_runtime_verified": false
+    },
+    {
+      "model_id": "metrabs-xl-384",
+      "backbone": "EfficientNetV2-XL",
+      "crop_hw": [
+        384,
+        384
+      ],
+      "format": "TensorFlow SavedModel archive",
+      "official_url": "https://bit.ly/metrabs_xl",
+      "resolved_url": "https://omnomnom.vision.rwth-aachen.de/data/metrabs/metrabs_eff2xl_y4_384px_800k_28ds.tar.gz",
+      "filename": "metrabs_eff2xl_y4_384px_800k_28ds.tar.gz",
+      "http_status": 200,
+      "content_length_header": 1042587216,
+      "suggested_archive_relative_path": "下载原件/models/metrabs_eff2xl_y4_384px_800k_28ds.tar.gz",
+      "suggested_extract_relative_path": "模型/tensorflow/metrabs-xl-384",
+      "archive_downloaded_by_assistant": false,
+      "local_sha256": "6777372ced557de4c0cbf2075cbd5047b01e2547338a763aea5d99e38e7823f6",
+      "present_locally": true,
+      "local_archive_relative_path": "Metrabs/metrabs_eff2xl_y4_384px_800k_28ds.tar.gz",
+      "prepared_relative_path": "模型/tensorflow/metrabs-xl-384",
+      "static_checked": true,
+      "tensorflow_runtime_verified": false
+    }
+  ],
+  "total_model_archive_bytes_from_headers": 2439283790,
+  "dataset": {
+    "name": "GPA",
+    "skeleton": "gpa_34",
+    "homepage": "https://wangzheallen.github.io/GPA",
+    "download_folder": "https://drive.google.com/drive/folders/14SWrgO3d_Ss2Vw3Q_vWb0b6JEZ5g8UgW?usp=sharing",
+    "directory_listing_checked_on": "2026-11-08",
+    "directory_listing_checked": true,
+    "full_dataset_downloaded_by_assistant": false,
+    "suggested_archive_relative_path": "下载原件/GPA",
+    "suggested_raw_relative_path": "数据/GPA/raw",
+    "priority_items": [
+      {
+        "name": "gaussian_fullimg.tar.gz",
+        "purpose": "full-size RGB images",
+        "priority": "stream_source_or_full_mode_only; not required as a full local copy"
+      },
+      {
+        "name": "xyz_gpa12_mdp_cntind_crop_cam_c2g.json",
+        "purpose": "joint and camera metadata",
+        "priority": "stream_source_or_full_mode_only; not required as a full local copy"
+      },
+      {
+        "name": "Sequence_ids and meta",
+        "purpose": "sequence and camera mappings; preserve full folder",
+        "priority": "use only verified mappings required by the chosen sampling protocol"
+      },
+      {
+        "name": "public_check_data.ipynb",
+        "purpose": "author data reading example",
+        "priority": "recommended"
+      },
+      {
+        "name": "c2gimgid.npy",
+        "purpose": "close-to-geometry subset IDs",
+        "priority": "auxiliary"
+      }
+    ],
+    "not_part_of_selected_model_matrix": "snapshot_24.pth.tar",
+    "page_display_sizes": {
+      "gaussian_fullimg.tar.gz": "117.85 GB",
+      "gaussian_cropped_images.tar.gz": "25.71 GB",
+      "xyz_gpa12_mdp_cntind_crop_cam_c2g.json": "1.08 GB",
+      "crop_md.tar": "85.38 GB"
+    },
+    "storage_strategy_update": {
+      "date": "2026-11-08",
+      "mode": "subset_first_no_full_archive_on_local_disk",
+      "suggested_pilot_images": 50,
+      "suggested_benchmark_images": 1000,
+      "suggested_data_limit_gb": 1,
+      "data_limit_excludes_models_environment_and_results": true,
+      "sample_size_and_space_measured": false,
+      "network_transfer_may_still_scan_most_of_archive": true,
+      "complete_subset_extraction_run": true,
+      "full_archive_download_run": false,
+      "documentation": "文档/GPA小样本与省空间方案.md"
+    },
+    "limited_probe": {
+      "date": "2026-11-08",
+      "successful_prefix_http_checks": 2,
+      "max_bytes_read_per_archive_request": 65536,
+      "gzip_prefix_observed": true,
+      "archives_saved_to_disk": false,
+      "complete_remote_tar_extraction_validated": false,
+      "subset_remote_extraction_validated": true
+    },
+    "cropped_coordinate_reference_check": {
+      "source": "https://drive.google.com/file/d/1StNai5gBlvHq86xDB2mCRi3xg4d7xUNY/view",
+      "reference_samples": 1,
+      "joint_cams_shape": [
+        3,
+        34
+      ],
+      "joint_imgs_shape": [
+        34,
+        2
+      ],
+      "mean_projection_error_cropped_intrinsics_pixels": 4.175729893299875e-06,
+      "model_accuracy_result": false,
+      "whole_dataset_validated": false
+    },
+    "available_local_subset": {
+      "date": "2026-11-08",
+      "subset_id": "gpa_cropped_test_1000_20261108_001",
+      "relative_path": "数据/GPA/subsets/gpa_cropped_test_1000_20261108_001",
+      "images": 1000,
+      "variant": "official_cropped",
+      "resolution_wh": [
+        256,
+        256
+      ],
+      "split": "official_test",
+      "camera_counts": {
+        "00": 200,
+        "01": 200,
+        "04": 200,
+        "03": 200,
+        "02": 200
+      },
+      "verified": true,
+      "total_bytes": 120235268,
+      "storage_limit_bytes": 1000000000,
+      "full_archive_saved": false,
+      "complete_annotation_file_saved": false,
+      "globally_uniform_random_sample": false,
+      "model_inference_run": false,
+      "readme": "数据/GPA/subsets/gpa_cropped_test_1000_20261108_001/README.md"
+    }
+  },
+  "selected_backend": "tensorflow_saved_model; gpu via WSL2 or explicit native CPU",
+  "gpu_runtime_validated": false,
+  "completed_model_runs": 0,
+  "notes": [
+    "Suggested relative paths are inside 34点模型测试 and are not evidence that the files already exist locally.",
+    "HTTP200 and Content-Length are link metadata, not archive SHA256 or execution validation.",
+    "Record download date, origin URL, local bytes and SHA256 in a new receipt after downloading."
+  ]
+}

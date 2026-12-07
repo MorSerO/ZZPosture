@@ -1,0 +1,16 @@
+{
+  "python": "D:\\conda_envs\\pose-bench\\python.exe",
+  "python_version": "3.11.18",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "onnxruntime": "1.26.0",
+  "numpy": "1.26.4",
+  "opencv": "4.11.0",
+  "onnx": "1.19.1",
+  "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB, 617.14",
+  "conv_execution_check": "passed",
+  "device": "cuda"
+}

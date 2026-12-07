@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-08",
+  "state": "passed_offline_only",
+  "tests": 19,
+  "test_record": "启动记录/20261108_tests_offline_003",
+  "static_record": "实验/20261108_static_offline_003",
+  "python_syntax_files": 12,
+  "json_parse_files": 4,
+  "local_markdown_links_checked": 21,
+  "static_output_files_verified": 38,
+  "code_and_launcher_snapshots_match_current": true,
+  "dataset": {
+    "image_count": 1000,
+    "joint_count": 34,
+    "camera_counts": {
+      "00": 200,
+      "01": 200,
+      "04": 200,
+      "03": 200,
+      "02": 200
+    },
+    "dimensions_wh": [
+      [
+        256,
+        256
+      ]
+    ],
+    "variant": "official_cropped",
+    "split": "official_test",
+    "hashes_checked": true,
+    "checksummed_files_checked": 1021,
+    "dataset_fingerprint": "8a884c6dca934fc1ef2cb42d2931e549ab1845e70ff302164046a6c7d35c8320",
+    "globally_uniform_random_sample": false,
+    "reference_bbox": "all 34 reference points; tight; unclipped; unpadded"
+  },
+  "archives": [
+    {
+      "model_id": "metrabs-s-256",
+      "sha256": "9b0fed64d1e121962ebce97ef55a53d8a29567ac7ae3ec3f475f0432763e3164",
+      "archive_bytes": 344182487,
+      "unpacked_bytes": 743546534,
+      "custom_op_candidates": []
+    },
+    {
+      "model_id": "metrabs-s-384",
+      "sha256": "a1c5d020911b62598131a42c6a550aaa96abb346b43b4a341d9977942525dc4e",
+      "archive_bytes": 344181307,
+      "unpacked_bytes": 743573478,
+      "custom_op_candidates": []
+    },
+    {
+      "model_id": "metrabs-l-384",
+      "sha256": "fa31b5b043f227588c3d224e56db89307d021bfbbb52e36028919f90e1f96c89",
+      "archive_bytes": 708332780,
+      "unpacked_bytes": 1156468170,
+      "custom_op_candidates": []
+    },
+    {
+      "model_id": "metrabs-xl-384",
+      "sha256": "6777372ced557de4c0cbf2075cbd5047b01e2547338a763aea5d99e38e7823f6",
+      "archive_bytes": 1042587216,
+      "unpacked_bytes": 1524338465,
+      "custom_op_candidates": []
+    }
+  ],
+  "old_coco_summary_sha256": "2c34d2fc6048bcf2f6d821b1fae7c715b22300817e046796ff0c51941950035e",
+  "tensorflow_installed_by_assistant": false,
+  "real_model_inference_performed": false,
+  "gpu_model_acceptance_performed": false,
+  "document_sha256": {
+    "README.md": "1e311132b1031cb395589828291a835a81511660441c0bdfc382482107f1c8d2",
+    "实验程序/README.md": "b14efde4c75e5c7b3c79724e1c24b58caed16b379caff1867a3768dc8c545fcc",
+    "文档/MeTRAbs环境安装说明.md": "8e69ed0b533511bc9710004bf486926aa2a471ac9aa87e92cf4fdf10109f1f6c",
+    "文档/MeTRAbs四模型调研与本地核对.md": "affe900abb86030ab4a138c0ff05f2311708efd9a9d8fd41747abe1d87ee4d11",
+    "文档/GPA34对齐与评测协议.md": "8466c61820bd4a84e54272d810acda8ca02b310cd616844f66beb19b00cde99b",
+    "文档/与既有COCO实验的指标对应.md": "637bffacb242f28045ff8fb09dddf16c245551d2660b6a263fdf6086550e5cc6",
+    "文档/MeTRAbs实验程序交付与验证记录.md": "7eb4b8da6c77c1fa83400e4827462390d2e024292fa66298d22c5034913f148d"
+  },
+  "verification_tool_sha256": "1bcf7968b3d81fb69ec3a3c7f91e3b31ce74d81337a71407660e8f365672b38b"
+}

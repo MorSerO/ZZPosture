@@ -1,0 +1,21 @@
+{
+  "state": "complete",
+  "selected_inference_route": "wsl2_gpu",
+  "removed_recreatable_bytes": 1709651114,
+  "removed_cache_paths": [
+    ".cache/native-export-env",
+    ".cache/native-conversion-probe",
+    ".cache/native-conversion-probe-binary"
+  ],
+  "retained_original_assets": true,
+  "retained_probe_records": true,
+  "retired_entry_files": [
+    "启动CPU实验.cmd",
+    "检查CPU环境.cmd",
+    "CPU预检5张.cmd",
+    "实验程序/requirements-cpu.txt"
+  ],
+  "tests": "启动记录/20261108_tests_offline_004",
+  "static": "实验/20261108_static_offline_004",
+  "new_gpu_inference_performed": false
+}

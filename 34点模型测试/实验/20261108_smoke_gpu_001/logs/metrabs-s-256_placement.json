@@ -1,0 +1,6 @@
+{
+  "heavy_op_placement_counts": {},
+  "examples": [],
+  "evidence_scope": "model load and first actual pose call; detector not invoked",
+  "control_ops_may_use_cpu": true
+}

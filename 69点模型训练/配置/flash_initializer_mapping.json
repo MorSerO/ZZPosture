@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-13",
+  "status": "not_applicable_to_current_transformer_flash",
+  "valid_for_architecture_version": "0.2 CNN only",
+  "current_version": "0.3",
+  "archive": "方案归档/v0.2/配置/flash_initializer_mapping.json",
+  "current_initializer_selected": false
+}

@@ -1,0 +1,30 @@
+{
+  "id": "dwpose-m-256",
+  "label": "DWPose-M",
+  "model_file": "模型/dwpose-m-256/end2end.onnx",
+  "graph_sha256": "94ca58fa2d6c4530b6957ac9548084ebc2fa27ed71e4e01f0b73844306ed01a6",
+  "floating_initializer_M": 17.941427,
+  "input_size_wh": [
+    192,
+    256
+  ],
+  "decoder": "simcc",
+  "color": "rgb",
+  "mean": [
+    123.675,
+    116.28,
+    103.53
+  ],
+  "std": [
+    58.395,
+    57.12,
+    57.375
+  ],
+  "padding": 1.25,
+  "simcc_split_ratio": 2.0,
+  "dark_kernel": 11,
+  "keypoints": 133,
+  "layout": "COCO-WholeBody133",
+  "precision": "FP32",
+  "pipeline_sha256": "212763bd04f0f883491f32db5fbaaf75ae50c756556650468b08868fb0e0d7f0"
+}

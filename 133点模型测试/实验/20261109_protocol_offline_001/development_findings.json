@@ -1,0 +1,14 @@
+{
+  "initial_test_attempt": {
+    "tests": 12,
+    "errors": 6,
+    "cause": "optional annotation filename attribute required by xtcocoapi but absent in standard pycocotools COCO",
+    "resolution": "getattr fallback for the unused optional attribute; scoring math unchanged"
+  },
+  "initial_corrected_attempt": {
+    "tests": 12,
+    "failures": 0,
+    "errors": 0
+  },
+  "native_logging_fix": "normalize mixed native stderr encoding and prefixes; viewer detects UTF-8 and UTF-16"
+}

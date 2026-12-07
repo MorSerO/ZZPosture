@@ -1,0 +1,8 @@
+{
+  "annotation_receipt.json": "6cc1ccf0bb432f1dffd5ef402b3664eec6b2f4c213fd745b56bda10ba6e6750c",
+  "assets.json": "e61fac2a434fff06d37cd58b5988bd78da41cc01f585440e68e3bdf8838b1c6b",
+  "events.jsonl": "473e300029b9bc93cb0d2f8af4b4c9ca99cc1e9d853c3d0da70a4fc8cc998d88",
+  "status.json": "5bcfe826e6effc32371b4f0f6d1decce5ec2915f7a2b2d41b36afe67ae514d80",
+  "code/acquire_assets.py": "997945d7d8b363b482ec157c3413b6ffa263424dc1a5419a757a2a0bf62bd442",
+  "inputs/download_manifest.json": "61ad143cf4a93711086b5116f7de676013b9a5ec581f9d0ff6fe986b3c254cad"
+}

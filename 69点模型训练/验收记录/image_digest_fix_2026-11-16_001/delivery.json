@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-16",
+  "state": "passed",
+  "actual_saved_vitpose_rows_preserved": 50902,
+  "actual_vitpose_coordinate_bytes_unchanged": true,
+  "actual_teacher_signatures_unchanged": true,
+  "actual_saved_label_counts": {
+    "dwpose-l-384": 331506,
+    "metrabs-xl-384": 331506,
+    "vitpose-plus-h-133": 50902
+  },
+  "original_image_binding_changed": false,
+  "failed_sample_refetched_with_original_hash": true,
+  "failed_sample_preflight_passed": true,
+  "sample_id": "openimages:44650549b90f48e8:0",
+  "unit_tests_passed": 88,
+  "fresh_release_tiny_commands": 26,
+  "patch_bytes": 17286,
+  "patch_sha256": "d7bf3dd97a2e3068f3437adceed85bc076e3a7e71496e213f4fd119a704e4d4a",
+  "source_zip_sha256": "10048fac0c9c5f0848a7f4af5bf8df801fea26326d27cf00c11ffc08f47bfb7d",
+  "source_zip_bytes": 226305,
+  "source_files": 75,
+  "model_mapping_data_checkpoint_sources_unchanged": true,
+  "local_installed": true,
+  "cloud_accessed": false,
+  "environment_reinstalled": false,
+  "formal_job_restarted": false,
+  "original_failed_http_body_available": false,
+  "original_failure_truncation_proven": false
+}

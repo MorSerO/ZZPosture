@@ -1,0 +1,21 @@
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.04s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *keypoints*
+DONE (t=0.60s).
+Accumulating evaluation results...
+DONE (t=0.01s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] = 0.803
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets= 20 ] = 0.953
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets= 20 ] = 0.873
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] = 0.776
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] = 0.847
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] = 0.836
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets= 20 ] = 0.960
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets= 20 ] = 0.896
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] = 0.804
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] = 0.886

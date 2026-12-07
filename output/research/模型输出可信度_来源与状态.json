@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-10",
+  "state": "research_proposal",
+  "sources": [
+    {
+      "title": "On the Calibration of Human Pose Estimation",
+      "url": "https://proceedings.mlr.press/v235/gu24a.html",
+      "scope": "pose-specific calibration gap and CCNet; abstract verified"
+    },
+    {
+      "title": "On Calibration of Modern Neural Networks",
+      "url": "https://proceedings.mlr.press/v70/guo17a.html",
+      "scope": "classification calibration; not a direct guarantee for pose regression"
+    },
+    {
+      "title": "Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/9ef2ed4b7fd2c810847ffa5fa85bce38-Abstract.html",
+      "scope": "ensemble uncertainty reference; heterogeneous pose consistency remains a project proposal"
+    },
+    {
+      "title": "Human Pose Regression with Residual Log-likelihood Estimation",
+      "url": "https://arxiv.org/abs/2107.11291",
+      "scope": "pose probability regression; PDF verified"
+    },
+    {
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "url": "https://arxiv.org/abs/2107.07511",
+      "scope": "prediction intervals, calibration and coverage assumptions; PDF verified"
+    },
+    {
+      "title": "Selective Regression under Fairness Criteria",
+      "url": "https://proceedings.mlr.press/v162/shah22a.html",
+      "scope": "joint assessment of predictive error and output coverage"
+    }
+  ],
+  "observations": [
+    {
+      "model_id": "rtmw-l-384",
+      "scope": "first saved person only",
+      "source": "133点模型测试/实验/20261109_full_cuda_001/models/rtmw-l-384/predictions.jsonl",
+      "responses": 133,
+      "minimum": 2.8523998260498047,
+      "maximum": 7.752048492431641
+    },
+    {
+      "model_id": "dwpose-m-256",
+      "scope": "first saved person only",
+      "source": "133点模型测试/实验/20261109_full_cuda_001/models/dwpose-m-256/predictions.jsonl",
+      "responses": 133,
+      "minimum": 0.3483502268791199,
+      "maximum": 1.0278432369232178
+    },
+    {
+      "model_id": "vitpose-plus-l-133",
+      "scope": "first saved person only",
+      "source": "133点模型测试/实验/20261109_full_cuda_001/models/vitpose-plus-l-133/predictions.jsonl",
+      "responses": 133,
+      "minimum": 0.7820001840591431,
+      "maximum": 0.9862196445465088
+    }
+  ],
+  "document_sha256": "5bd66e3825abe40767942f6b904a46ce45924cd53347a9ae8dc9c896ecb3035f",
+  "calibrator_fitted": false,
+  "reliability_model_trained": false,
+  "full_score_error_analysis_run": false,
+  "new_model_inference_run": false,
+  "existing_experiments_modified": false,
+  "website_package_modified": false,
+  "document_version": "1.1",
+  "user_clarification": "Joint coordinates plus per-joint uncertainty or a prediction region; no language reason required from the pose network.",
+  "verified_implementation": {
+    "head": "https://github.com/open-mmlab/mmpose/blob/main/mmpose/models/heads/regression_heads/rle_head.py",
+    "loss": "https://github.com/open-mmlab/mmpose/blob/main/mmpose/models/losses/regression_loss.py",
+    "forward_output": "N,K,4",
+    "target_supervision": "coordinates and keypoint weights; no separately annotated sigma"
+  },
+  "dataset_sources": [
+    {
+      "name": "COCO keypoint format",
+      "url": "https://github.com/cocodataset/cocodataset.github.io/blob/master/dataset/format-data.htm"
+    },
+    {
+      "name": "COCO-WholeBody",
+      "url": "https://github.com/jin-s13/COCO-WholeBody"
+    }
+  ],
+  "new_training_or_calibration_run": false
+}

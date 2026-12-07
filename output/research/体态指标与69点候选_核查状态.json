@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-10",
+  "status": "static_schema_check_only",
+  "keypoints": 69,
+  "metric_families": 34,
+  "main_metric_families": 30,
+  "optional_metric_families": 4,
+  "all_metric_dependencies_present": true,
+  "document_sha256": "5fa2cb8e6f722cf01eb00f757bd5023f8ee11c85fa1074eef5e5ca8bd73ce79e",
+  "schema_sha256": "7494740f6e57ae99402388c31b52d58c91f5ecdd00ae536f864379aedcb61ba2",
+  "sources_unchanged": true,
+  "model_inference_run": false,
+  "training_run": false,
+  "clinical_or_measurement_validity_established": false,
+  "website_package_modified": false
+}

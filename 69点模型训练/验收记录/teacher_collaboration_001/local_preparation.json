@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-14",
+  "state": "prepared",
+  "teachers_registered": [
+    "dwpose-l-384",
+    "metrabs-l-384",
+    "metrabs-s-384",
+    "metrabs-xl-384",
+    "rtmw-l-256",
+    "rtmw-l-384",
+    "vitpose-plus-h-133",
+    "vitpose-plus-l-133"
+  ],
+  "weights_downloaded": false,
+  "new_dataset_images_downloaded": false,
+  "source_data_and_models_reused": true,
+  "formal_labelling_started": false,
+  "index_preparation_required": false,
+  "student_environment_prepared": true,
+  "onnx_environment_prepared": true
+}

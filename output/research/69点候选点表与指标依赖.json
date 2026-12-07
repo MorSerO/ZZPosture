@@ -1,0 +1,1333 @@
+{
+  "date": "2026-11-10",
+  "status": "proposed_not_trained_or_validated",
+  "candidate_keypoints": 69,
+  "main_metric_families": 30,
+  "optional_metric_families": 4,
+  "coordinate_dimension_primary": 2,
+  "index_base": 0,
+  "points": [
+    {
+      "target_index": 0,
+      "id": "C0",
+      "label": "鼻",
+      "definition": "COCO body",
+      "source_name": "nose",
+      "source_index_coco17": 0,
+      "source_index_wholebody133": 0,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 1,
+      "id": "C1",
+      "label": "左眼",
+      "definition": "COCO body",
+      "source_name": "left_eye",
+      "source_index_coco17": 1,
+      "source_index_wholebody133": 1,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 2,
+      "id": "C2",
+      "label": "右眼",
+      "definition": "COCO body",
+      "source_name": "right_eye",
+      "source_index_coco17": 2,
+      "source_index_wholebody133": 2,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 3,
+      "id": "C3",
+      "label": "左耳",
+      "definition": "COCO body",
+      "source_name": "left_ear",
+      "source_index_coco17": 3,
+      "source_index_wholebody133": 3,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 4,
+      "id": "C4",
+      "label": "右耳",
+      "definition": "COCO body",
+      "source_name": "right_ear",
+      "source_index_coco17": 4,
+      "source_index_wholebody133": 4,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 5,
+      "id": "C5",
+      "label": "左肩",
+      "definition": "COCO body",
+      "source_name": "left_shoulder",
+      "source_index_coco17": 5,
+      "source_index_wholebody133": 5,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 6,
+      "id": "C6",
+      "label": "右肩",
+      "definition": "COCO body",
+      "source_name": "right_shoulder",
+      "source_index_coco17": 6,
+      "source_index_wholebody133": 6,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 7,
+      "id": "C7",
+      "label": "左肘",
+      "definition": "COCO body",
+      "source_name": "left_elbow",
+      "source_index_coco17": 7,
+      "source_index_wholebody133": 7,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 8,
+      "id": "C8",
+      "label": "右肘",
+      "definition": "COCO body",
+      "source_name": "right_elbow",
+      "source_index_coco17": 8,
+      "source_index_wholebody133": 8,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 9,
+      "id": "C9",
+      "label": "左腕",
+      "definition": "COCO body",
+      "source_name": "left_wrist",
+      "source_index_coco17": 9,
+      "source_index_wholebody133": 9,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 10,
+      "id": "C10",
+      "label": "右腕",
+      "definition": "COCO body",
+      "source_name": "right_wrist",
+      "source_index_coco17": 10,
+      "source_index_wholebody133": 10,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 11,
+      "id": "C11",
+      "label": "左髋",
+      "definition": "COCO body",
+      "source_name": "left_hip",
+      "source_index_coco17": 11,
+      "source_index_wholebody133": 11,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 12,
+      "id": "C12",
+      "label": "右髋",
+      "definition": "COCO body",
+      "source_name": "right_hip",
+      "source_index_coco17": 12,
+      "source_index_wholebody133": 12,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 13,
+      "id": "C13",
+      "label": "左膝",
+      "definition": "COCO body",
+      "source_name": "left_knee",
+      "source_index_coco17": 13,
+      "source_index_wholebody133": 13,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 14,
+      "id": "C14",
+      "label": "右膝",
+      "definition": "COCO body",
+      "source_name": "right_knee",
+      "source_index_coco17": 14,
+      "source_index_wholebody133": 14,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 15,
+      "id": "C15",
+      "label": "左踝",
+      "definition": "COCO body",
+      "source_name": "left_ankle",
+      "source_index_coco17": 15,
+      "source_index_wholebody133": 15,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 16,
+      "id": "C16",
+      "label": "右踝",
+      "definition": "COCO body",
+      "source_name": "right_ankle",
+      "source_index_coco17": 16,
+      "source_index_wholebody133": 16,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 17,
+      "id": "W17",
+      "label": "左大脚趾",
+      "definition": "COCO-WholeBody foot",
+      "source_name": "left_big_toe",
+      "source_index_wholebody133": 17,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 18,
+      "id": "W18",
+      "label": "左小脚趾",
+      "definition": "COCO-WholeBody foot",
+      "source_name": "left_small_toe",
+      "source_index_wholebody133": 18,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 19,
+      "id": "W19",
+      "label": "左足跟",
+      "definition": "COCO-WholeBody foot",
+      "source_name": "left_heel",
+      "source_index_wholebody133": 19,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 20,
+      "id": "W20",
+      "label": "右大脚趾",
+      "definition": "COCO-WholeBody foot",
+      "source_name": "right_big_toe",
+      "source_index_wholebody133": 20,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 21,
+      "id": "W21",
+      "label": "右小脚趾",
+      "definition": "COCO-WholeBody foot",
+      "source_name": "right_small_toe",
+      "source_index_wholebody133": 21,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 22,
+      "id": "W22",
+      "label": "右足跟",
+      "definition": "COCO-WholeBody foot",
+      "source_name": "right_heel",
+      "source_index_wholebody133": 22,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 23,
+      "id": "F0",
+      "label": "下颌外形 F0",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-0",
+      "source_index_face68": 0,
+      "source_index_wholebody133": 23,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 24,
+      "id": "F4",
+      "label": "下颌外形 F4",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-4",
+      "source_index_face68": 4,
+      "source_index_wholebody133": 27,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 25,
+      "id": "F8",
+      "label": "下颌外形 F8",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-8",
+      "source_index_face68": 8,
+      "source_index_wholebody133": 31,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 26,
+      "id": "F12",
+      "label": "下颌外形 F12",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-12",
+      "source_index_face68": 12,
+      "source_index_wholebody133": 35,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 27,
+      "id": "F16",
+      "label": "下颌外形 F16",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-16",
+      "source_index_face68": 16,
+      "source_index_wholebody133": 39,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 28,
+      "id": "F17",
+      "label": "眉 F17",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-17",
+      "source_index_face68": 17,
+      "source_index_wholebody133": 40,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 29,
+      "id": "F21",
+      "label": "眉 F21",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-21",
+      "source_index_face68": 21,
+      "source_index_wholebody133": 44,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 30,
+      "id": "F22",
+      "label": "眉 F22",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-22",
+      "source_index_face68": 22,
+      "source_index_wholebody133": 45,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 31,
+      "id": "F26",
+      "label": "眉 F26",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-26",
+      "source_index_face68": 26,
+      "source_index_wholebody133": 49,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 32,
+      "id": "F27",
+      "label": "鼻 F27",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-27",
+      "source_index_face68": 27,
+      "source_index_wholebody133": 50,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 33,
+      "id": "F28",
+      "label": "鼻 F28",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-28",
+      "source_index_face68": 28,
+      "source_index_wholebody133": 51,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 34,
+      "id": "F29",
+      "label": "鼻 F29",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-29",
+      "source_index_face68": 29,
+      "source_index_wholebody133": 52,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 35,
+      "id": "F30",
+      "label": "鼻 F30",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-30",
+      "source_index_face68": 30,
+      "source_index_wholebody133": 53,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 36,
+      "id": "F31",
+      "label": "鼻 F31",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-31",
+      "source_index_face68": 31,
+      "source_index_wholebody133": 54,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 37,
+      "id": "F32",
+      "label": "鼻 F32",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-32",
+      "source_index_face68": 32,
+      "source_index_wholebody133": 55,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 38,
+      "id": "F33",
+      "label": "鼻 F33",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-33",
+      "source_index_face68": 33,
+      "source_index_wholebody133": 56,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 39,
+      "id": "F34",
+      "label": "鼻 F34",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-34",
+      "source_index_face68": 34,
+      "source_index_wholebody133": 57,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 40,
+      "id": "F35",
+      "label": "鼻 F35",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-35",
+      "source_index_face68": 35,
+      "source_index_wholebody133": 58,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 41,
+      "id": "F36",
+      "label": "眼轮廓 F36",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-36",
+      "source_index_face68": 36,
+      "source_index_wholebody133": 59,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 42,
+      "id": "F37",
+      "label": "眼轮廓 F37",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-37",
+      "source_index_face68": 37,
+      "source_index_wholebody133": 60,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 43,
+      "id": "F38",
+      "label": "眼轮廓 F38",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-38",
+      "source_index_face68": 38,
+      "source_index_wholebody133": 61,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 44,
+      "id": "F39",
+      "label": "眼轮廓 F39",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-39",
+      "source_index_face68": 39,
+      "source_index_wholebody133": 62,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 45,
+      "id": "F40",
+      "label": "眼轮廓 F40",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-40",
+      "source_index_face68": 40,
+      "source_index_wholebody133": 63,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 46,
+      "id": "F41",
+      "label": "眼轮廓 F41",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-41",
+      "source_index_face68": 41,
+      "source_index_wholebody133": 64,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 47,
+      "id": "F42",
+      "label": "眼轮廓 F42",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-42",
+      "source_index_face68": 42,
+      "source_index_wholebody133": 65,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 48,
+      "id": "F43",
+      "label": "眼轮廓 F43",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-43",
+      "source_index_face68": 43,
+      "source_index_wholebody133": 66,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 49,
+      "id": "F44",
+      "label": "眼轮廓 F44",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-44",
+      "source_index_face68": 44,
+      "source_index_wholebody133": 67,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 50,
+      "id": "F45",
+      "label": "眼轮廓 F45",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-45",
+      "source_index_face68": 45,
+      "source_index_wholebody133": 68,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 51,
+      "id": "F46",
+      "label": "眼轮廓 F46",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-46",
+      "source_index_face68": 46,
+      "source_index_wholebody133": 69,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 52,
+      "id": "F47",
+      "label": "眼轮廓 F47",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-47",
+      "source_index_face68": 47,
+      "source_index_wholebody133": 70,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 53,
+      "id": "F48",
+      "label": "外唇 F48",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-48",
+      "source_index_face68": 48,
+      "source_index_wholebody133": 71,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 54,
+      "id": "F51",
+      "label": "外唇 F51",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-51",
+      "source_index_face68": 51,
+      "source_index_wholebody133": 74,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 55,
+      "id": "F54",
+      "label": "外唇 F54",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-54",
+      "source_index_face68": 54,
+      "source_index_wholebody133": 77,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 56,
+      "id": "F57",
+      "label": "外唇 F57",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-57",
+      "source_index_face68": 57,
+      "source_index_wholebody133": 80,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 57,
+      "id": "F60",
+      "label": "内唇 F60",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-60",
+      "source_index_face68": 60,
+      "source_index_wholebody133": 83,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 58,
+      "id": "F62",
+      "label": "内唇 F62",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-62",
+      "source_index_face68": 62,
+      "source_index_wholebody133": 85,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 59,
+      "id": "F64",
+      "label": "内唇 F64",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-64",
+      "source_index_face68": 64,
+      "source_index_wholebody133": 87,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 60,
+      "id": "F66",
+      "label": "内唇 F66",
+      "definition": "COCO-WholeBody face",
+      "source_name": "face-66",
+      "source_index_face68": 66,
+      "source_index_wholebody133": 89,
+      "source_index_gpa34": null
+    },
+    {
+      "target_index": 61,
+      "id": "G0",
+      "label": "骨盆中心节点",
+      "definition": "GPA skeleton node",
+      "source_name": "pelv",
+      "source_index_wholebody133": null,
+      "source_index_gpa34": 0
+    },
+    {
+      "target_index": 62,
+      "id": "G1",
+      "label": "躯干节点0",
+      "definition": "GPA skeleton node",
+      "source_name": "spin",
+      "source_index_wholebody133": null,
+      "source_index_gpa34": 1
+    },
+    {
+      "target_index": 63,
+      "id": "G2",
+      "label": "躯干节点1",
+      "definition": "GPA skeleton node",
+      "source_name": "spi1",
+      "source_index_wholebody133": null,
+      "source_index_gpa34": 2
+    },
+    {
+      "target_index": 64,
+      "id": "G3",
+      "label": "躯干节点2",
+      "definition": "GPA skeleton node",
+      "source_name": "spi2",
+      "source_index_wholebody133": null,
+      "source_index_gpa34": 3
+    },
+    {
+      "target_index": 65,
+      "id": "G4",
+      "label": "躯干节点3",
+      "definition": "GPA skeleton node",
+      "source_name": "spi3",
+      "source_index_wholebody133": null,
+      "source_index_gpa34": 4
+    },
+    {
+      "target_index": 66,
+      "id": "G5",
+      "label": "颈部骨架节点",
+      "definition": "GPA skeleton node",
+      "source_name": "neck",
+      "source_index_wholebody133": null,
+      "source_index_gpa34": 5
+    },
+    {
+      "target_index": 67,
+      "id": "G6",
+      "label": "头部骨架节点",
+      "definition": "GPA skeleton node",
+      "source_name": "head",
+      "source_index_wholebody133": null,
+      "source_index_gpa34": 6
+    },
+    {
+      "target_index": 68,
+      "id": "G7",
+      "label": "头顶骨架节点",
+      "definition": "GPA skeleton node",
+      "source_name": "htop",
+      "source_index_wholebody133": null,
+      "source_index_gpa34": 7
+    }
+  ],
+  "metrics": [
+    {
+      "id": "F01",
+      "name": "眼角线投影倾角",
+      "point_ids": [
+        "F36",
+        "F45"
+      ],
+      "view": "正面面部近照",
+      "unit": "deg",
+      "formula": "phi(F36,F45)",
+      "interpretation_limit": "不能单独区分相机滚转、头倾与眼部结构差异",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "F02",
+      "name": "双眼裂宽度比",
+      "point_ids": [
+        "F36",
+        "F39",
+        "F42",
+        "F45"
+      ],
+      "view": "正面面部近照",
+      "unit": "ratio",
+      "formula": "norm(F39-F36)/norm(F45-F42)",
+      "interpretation_limit": "不测瞳距或眼科功能",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "F03",
+      "name": "双眼开合比例差",
+      "point_ids": [
+        "F36",
+        "F37",
+        "F38",
+        "F39",
+        "F40",
+        "F41",
+        "F42",
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47"
+      ],
+      "view": "固定表情的正面面部近照",
+      "unit": "ratio",
+      "formula": "EAR_A-EAR_B",
+      "interpretation_limit": "表情和眨眼影响结果",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "F04",
+      "name": "眉眼相对高度差比",
+      "point_ids": [
+        "F17",
+        "F21",
+        "F22",
+        "F26",
+        "F36",
+        "F37",
+        "F38",
+        "F39",
+        "F40",
+        "F41",
+        "F42",
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47"
+      ],
+      "view": "固定表情的正面面部近照",
+      "unit": "ratio",
+      "formula": "(brow_eye_height_A-brow_eye_height_B)/D_F",
+      "interpretation_limit": "相对眼参照的外观量",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "F05",
+      "name": "口角线相对眼角线倾角",
+      "point_ids": [
+        "F48",
+        "F54",
+        "F36",
+        "F45"
+      ],
+      "view": "固定表情的正面面部近照",
+      "unit": "deg",
+      "formula": "wrap180(phi(F48,F54)-phi(F36,F45))",
+      "interpretation_limit": "不能据此确定口部疾病病因",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "F06",
+      "name": "鼻尖相对眼中线侧偏比",
+      "point_ids": [
+        "F30",
+        "F36",
+        "F45"
+      ],
+      "view": "正面面部近照",
+      "unit": "ratio",
+      "formula": "dot(F30-O,u)/D_F",
+      "interpretation_limit": "非鼻中隔判断",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "F07",
+      "name": "下巴相对眼中线侧偏比",
+      "point_ids": [
+        "F8",
+        "F36",
+        "F45"
+      ],
+      "view": "正面面部近照",
+      "unit": "ratio",
+      "formula": "dot(F8-O,u)/D_F",
+      "interpretation_limit": "非骨性颌面或咬合诊断",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "F08",
+      "name": "下颌外形镜像差比",
+      "point_ids": [
+        "F0",
+        "F4",
+        "F8",
+        "F12",
+        "F16",
+        "F36",
+        "F45"
+      ],
+      "view": "正面面部近照",
+      "unit": "ratio",
+      "formula": "mean(norm(F0-reflect(F16)),norm(F4-reflect(F12)))/D_F",
+      "interpretation_limit": "不是骨性下颌角",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "F09",
+      "name": "鼻部两侧相对宽度差",
+      "point_ids": [
+        "F31",
+        "F33",
+        "F35"
+      ],
+      "view": "正面面部近照",
+      "unit": "ratio",
+      "formula": "(norm(F31-F33)-norm(F35-F33))/(norm(F31-F33)+norm(F35-F33))",
+      "interpretation_limit": "不是鼻孔面积或通气功能",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "F10",
+      "name": "嘴部开合比",
+      "point_ids": [
+        "F60",
+        "F62",
+        "F64",
+        "F66"
+      ],
+      "view": "约定表情的正面面部近照",
+      "unit": "ratio",
+      "formula": "norm(F62-F66)/norm(F60-F64)",
+      "interpretation_limit": "不是咬合或神经功能评价",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "T01",
+      "name": "头部参照相对肩中心侧移比",
+      "point_ids": [
+        "C1",
+        "C2",
+        "C5",
+        "C6",
+        "C11",
+        "C12"
+      ],
+      "view": "正面全身或上身",
+      "unit": "ratio",
+      "formula": "(H.x-S.x)/D_T",
+      "interpretation_limit": "H为眼点中点代理",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "T02",
+      "name": "耳肩连线投影角",
+      "point_ids": [
+        "C3",
+        "C5",
+        "C4",
+        "C6"
+      ],
+      "view": "已知身体前向的侧面",
+      "unit": "deg",
+      "formula": "signed_angle(ear-shoulder,image_up)",
+      "interpretation_limit": "逐侧计算；不是CVA",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "T03",
+      "name": "肩线投影倾角",
+      "point_ids": [
+        "C5",
+        "C6"
+      ],
+      "view": "正面或背面",
+      "unit": "deg",
+      "formula": "phi(C5,C6)",
+      "interpretation_limit": "需独立水平依据",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "T04",
+      "name": "整体躯干投影倾角",
+      "point_ids": [
+        "C5",
+        "C6",
+        "C11",
+        "C12"
+      ],
+      "view": "正面或侧面分开定义",
+      "unit": "deg",
+      "formula": "signed_angle(S-P,image_up)",
+      "interpretation_limit": "不直接等于真实脊柱曲度",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "T05",
+      "name": "肩线髋线相对夹角",
+      "point_ids": [
+        "C5",
+        "C6",
+        "C11",
+        "C12"
+      ],
+      "view": "正面或背面",
+      "unit": "deg",
+      "formula": "wrap180(phi(C5,C6)-phi(C11,C12))",
+      "interpretation_limit": "不是三维扭转角",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "T06",
+      "name": "头轴与上段躯干相对角",
+      "point_ids": [
+        "G4",
+        "G5",
+        "G6",
+        "G7"
+      ],
+      "view": "明确视角的2D或独立定义的3D",
+      "unit": "deg",
+      "formula": "angle(G7-G6,G5-G4); optional angle(G6,G5,G4)",
+      "interpretation_limit": "探索；不是颈椎ROM",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "T07",
+      "name": "模型躯干上下段轴夹角",
+      "point_ids": [
+        "G0",
+        "G2",
+        "G4",
+        "G5"
+      ],
+      "view": "明确视角的2D或独立定义的3D",
+      "unit": "deg",
+      "formula": "angle(G2-G0,G5-G4)",
+      "interpretation_limit": "探索；不是腰椎或胸椎影像角",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "T08",
+      "name": "模型躯干中线最大偏移比",
+      "point_ids": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "view": "正背面2D或独立定义的3D",
+      "unit": "ratio",
+      "formula": "max(distance(Gi,line(G0,G5)),i=1..4)/norm(G5-G0)",
+      "interpretation_limit": "探索；不是Cobb角",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "T09",
+      "name": "模型躯干折线弯曲度",
+      "point_ids": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "view": "明确视角的2D或独立定义的3D",
+      "unit": "ratio",
+      "formula": "sum(norm(G[i+1]-G[i]),i=0..4)/norm(G5-G0)-1",
+      "interpretation_limit": "探索；不设置越直越健康的评分",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "L01",
+      "name": "髋点连线投影倾角",
+      "point_ids": [
+        "C11",
+        "C12"
+      ],
+      "view": "正面或背面",
+      "unit": "deg",
+      "formula": "phi(C11,C12)",
+      "interpretation_limit": "不是骨盆前倾",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "L02",
+      "name": "正面髋膝踝偏折角",
+      "point_ids": [
+        "C11",
+        "C13",
+        "C15",
+        "C12",
+        "C14",
+        "C16"
+      ],
+      "view": "正面",
+      "unit": "deg",
+      "formula": "signed(180-angle(hip,knee,ankle))",
+      "interpretation_limit": "非影像机械轴HKA；左右分别输出",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "L03",
+      "name": "膝点相对髋踝轴偏移比",
+      "point_ids": [
+        "C11",
+        "C13",
+        "C15",
+        "C12",
+        "C14",
+        "C16"
+      ],
+      "view": "正面",
+      "unit": "ratio",
+      "formula": "signed_distance(knee,line(hip,ankle))/norm(ankle-hip)",
+      "interpretation_limit": "与偏折角相关；左右分别输出",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "L04",
+      "name": "膝间距踝间距比",
+      "point_ids": [
+        "C13",
+        "C14",
+        "C15",
+        "C16"
+      ],
+      "view": "固定站距的正面",
+      "unit": "ratio",
+      "formula": "norm(C13-C14)/norm(C15-C16)",
+      "interpretation_limit": "不能仅据此诊断O/X腿",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "L05",
+      "name": "左右腿投影长度差比",
+      "point_ids": [
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16"
+      ],
+      "view": "明确姿势的正面",
+      "unit": "ratio",
+      "formula": "(L_left-L_right)/mean(L_left,L_right)",
+      "interpretation_limit": "非真实骨长差",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "L06",
+      "name": "躯干大腿投影夹角",
+      "point_ids": [
+        "C5",
+        "C11",
+        "C13",
+        "C6",
+        "C12",
+        "C14"
+      ],
+      "view": "侧面",
+      "unit": "deg",
+      "formula": "angle(shoulder,hip,knee)",
+      "interpretation_limit": "不是已验证的标准髋ROM",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "L07",
+      "name": "膝屈伸方向与投影角",
+      "point_ids": [
+        "C11",
+        "C13",
+        "C15",
+        "C12",
+        "C14",
+        "C16"
+      ],
+      "view": "已知身体前向的严格侧面",
+      "unit": "deg",
+      "formula": "signed(180-angle(hip,knee,ankle))",
+      "interpretation_limit": "身体前向不明则不区分过伸与屈膝",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "P01",
+      "name": "小腿足轴投影夹角",
+      "point_ids": [
+        "C13",
+        "C15",
+        "C14",
+        "C16",
+        "W19",
+        "W17",
+        "W22",
+        "W20"
+      ],
+      "view": "侧面足部清晰",
+      "unit": "deg",
+      "formula": "angle(knee-ankle,big_toe-heel)",
+      "interpretation_limit": "踝屈伸相关代理",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "P02",
+      "name": "双足俯视投影轴夹角",
+      "point_ids": [
+        "W17",
+        "W18",
+        "W19",
+        "W20",
+        "W21",
+        "W22"
+      ],
+      "view": "俯视且足部近似同平面",
+      "unit": "deg",
+      "formula": "angle(mean(toes_left)-heel_left,mean(toes_right)-heel_right)",
+      "interpretation_limit": "非普通正面图上的真实足进展角",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "P03",
+      "name": "足跟站距髋宽投影比",
+      "point_ids": [
+        "W19",
+        "W22",
+        "C11",
+        "C12"
+      ],
+      "view": "双足深度接近的正面或背面全身",
+      "unit": "ratio",
+      "formula": "norm(W22-W19)/norm(C12-C11)",
+      "interpretation_limit": "不是厘米站距",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "P04",
+      "name": "踝点相对足轴投影偏移比",
+      "point_ids": [
+        "C15",
+        "C16",
+        "W17",
+        "W18",
+        "W19",
+        "W20",
+        "W21",
+        "W22"
+      ],
+      "view": "俯视",
+      "unit": "ratio",
+      "formula": "signed_distance(ankle,line(heel,mean(toes)))/norm(mean(toes)-heel)",
+      "interpretation_limit": "探索；不诊断足跟内外翻",
+      "stage": "main",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "A01",
+      "name": "肘投影夹角",
+      "point_ids": [
+        "C5",
+        "C7",
+        "C9",
+        "C6",
+        "C8",
+        "C10"
+      ],
+      "view": "匹配手臂平面的视角",
+      "unit": "deg",
+      "formula": "angle(shoulder,elbow,wrist)",
+      "interpretation_limit": "非肌力/负荷测量",
+      "stage": "optional",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "A02",
+      "name": "上臂躯干投影夹角",
+      "point_ids": [
+        "C7",
+        "C5",
+        "C11",
+        "C8",
+        "C6",
+        "C12"
+      ],
+      "view": "正面或侧面分开定义",
+      "unit": "deg",
+      "formula": "angle(elbow,shoulder,hip)",
+      "interpretation_limit": "不是肩关节完整ROM",
+      "stage": "optional",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "A03",
+      "name": "鼻梁折线偏离比",
+      "point_ids": [
+        "F27",
+        "F28",
+        "F29",
+        "F30",
+        "F36",
+        "F45"
+      ],
+      "view": "正面面部近照",
+      "unit": "ratio",
+      "formula": "max(distance(F28,line(F27,F30)),distance(F29,line(F27,F30)))/D_F",
+      "interpretation_limit": "非鼻中隔判断",
+      "stage": "optional",
+      "validation_status": "not validated for this project"
+    },
+    {
+      "id": "A04",
+      "name": "手腕相对肩高度比",
+      "point_ids": [
+        "C9",
+        "C5",
+        "C10",
+        "C6",
+        "C11",
+        "C12"
+      ],
+      "view": "规定任务的正面或侧面",
+      "unit": "ratio",
+      "formula": "(wrist.y-shoulder.y)/D_T",
+      "interpretation_limit": "描述姿态；不诊断负荷或劳损",
+      "stage": "optional",
+      "validation_status": "not validated for this project"
+    }
+  ],
+  "notes": [
+    "This is a candidate union from the three actually used schemas, not their intersection.",
+    "Partial supervision requires per-point and part-valid masks.",
+    "Predicted GPA nodes are not vertebral landmarks or C7.",
+    "No medical diagnosis thresholds have been selected."
+  ],
+  "local_schema_sources": {
+    "133点模型测试/实验/20261109_full_cuda_001/inputs/joint_schema.json": "411e5304d74a0a35911517411daa7e26fc89e3ca8c0213e49292ac548fb775f0",
+    "34点模型测试/实验/20261108_full_gpu_001/models/metrabs-l-384/joint_mapping.json": "ef5362c4ae46bf0f37004dee6478bb1e18f1267073c06d742edf1aeb21a3e721"
+  },
+  "references": [
+    {
+      "title": "COCO-WholeBody annotation format",
+      "url": "https://github.com/jin-s13/COCO-WholeBody/blob/master/data_format.md"
+    },
+    {
+      "title": "WholeBody landmark illustration",
+      "url": "https://github.com/jin-s13/COCO-WholeBody/blob/master/imgs/Fig2_anno.png"
+    },
+    {
+      "title": "68-point contour grouping",
+      "url": "https://github.com/davisking/dlib/blob/master/dlib/image_processing/render_face_detections.h"
+    },
+    {
+      "title": "Scoliosis diagnosis",
+      "url": "https://www.srs.org/Patients/Diagnosis-And-Treatment/Diagnosing-Scoliosis"
+    },
+    {
+      "title": "Pose Landmarker",
+      "url": "https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker"
+    },
+    {
+      "title": "Face Landmarker",
+      "url": "https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker"
+    },
+    {
+      "title": "Holistic Landmarker",
+      "url": "https://developers.google.com/edge/mediapipe/solutions/vision/holistic_landmarker"
+    },
+    {
+      "title": "Frontal knee motion reliability and validity study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30414788/"
+    },
+    {
+      "title": "Limb length discrepancy",
+      "url": "https://www.orthoinfo.org/diseases--conditions/limb-length-discrepancy/"
+    },
+    {
+      "title": "Foot deformity assessment",
+      "url": "https://www.orthoinfo.org/bodypart/foot-ankle/posterior-tibial-tendon-dysfunction/"
+    }
+  ]
+}

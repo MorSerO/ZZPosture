@@ -1,0 +1,6 @@
+wsl: 不支持镜像网络模式： 主机上以不受支持的方式禁用了 IPv6 (HKLM\SYSTEM\CurrentControlSet\Services\Tcpip6\Parameters DisabledComponents=0xff)。
+正在回退到 NAT 网络。
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+LABEL EXPORT COMPLETE {"format": "pose69-teacher-transfer-v1", "date": "2026-11-18", "teacher": "metrabs-xl-384", "producer_id": "worker-a", "bytes": 124497920, "sha256": "a7a5036648573f4341e9cd0bbbbb48f81004d05fdd067d2150a71b0c9d78b649", "records": 331506, "portable_dataset_sha256": "35c8fec3e11f338d49e82e1a01a56e1f3767a60be2d5e21b24addf426a386dea", "file": "metrabs-xl-384.pose69.sqlite"}
+Download both: /mnt/d/Personal Documents/2026个人项目/本地教师标注/work/exchange/outgoing/metrabs-xl-384.pose69.sqlite /mnt/d/Personal Documents/2026个人项目/本地教师标注/work/exchange/outgoing/metrabs-xl-384.pose69.sqlite.json

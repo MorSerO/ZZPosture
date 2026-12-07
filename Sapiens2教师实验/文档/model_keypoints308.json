@@ -1,0 +1,1547 @@
+{
+  "date": "2026-11-12",
+  "source_commit": "7e5bae88456ac418ff0e58e74106c9fe192055d4",
+  "source_sha256": "8602450c4c1ba7cad62814d6ac2a32f25d98c9d498fa7366a6846419ee6b0008",
+  "keypoints": [
+    {
+      "index": 0,
+      "name": "nose",
+      "swap": ""
+    },
+    {
+      "index": 1,
+      "name": "left_eye",
+      "swap": "right_eye"
+    },
+    {
+      "index": 2,
+      "name": "right_eye",
+      "swap": "left_eye"
+    },
+    {
+      "index": 3,
+      "name": "left_ear",
+      "swap": "right_ear"
+    },
+    {
+      "index": 4,
+      "name": "right_ear",
+      "swap": "left_ear"
+    },
+    {
+      "index": 5,
+      "name": "left_shoulder",
+      "swap": "right_shoulder"
+    },
+    {
+      "index": 6,
+      "name": "right_shoulder",
+      "swap": "left_shoulder"
+    },
+    {
+      "index": 7,
+      "name": "left_elbow",
+      "swap": "right_elbow"
+    },
+    {
+      "index": 8,
+      "name": "right_elbow",
+      "swap": "left_elbow"
+    },
+    {
+      "index": 9,
+      "name": "left_hip",
+      "swap": "right_hip"
+    },
+    {
+      "index": 10,
+      "name": "right_hip",
+      "swap": "left_hip"
+    },
+    {
+      "index": 11,
+      "name": "left_knee",
+      "swap": "right_knee"
+    },
+    {
+      "index": 12,
+      "name": "right_knee",
+      "swap": "left_knee"
+    },
+    {
+      "index": 13,
+      "name": "left_ankle",
+      "swap": "right_ankle"
+    },
+    {
+      "index": 14,
+      "name": "right_ankle",
+      "swap": "left_ankle"
+    },
+    {
+      "index": 15,
+      "name": "left_big_toe",
+      "swap": "right_big_toe"
+    },
+    {
+      "index": 16,
+      "name": "left_small_toe",
+      "swap": "right_small_toe"
+    },
+    {
+      "index": 17,
+      "name": "left_heel",
+      "swap": "right_heel"
+    },
+    {
+      "index": 18,
+      "name": "right_big_toe",
+      "swap": "left_big_toe"
+    },
+    {
+      "index": 19,
+      "name": "right_small_toe",
+      "swap": "left_small_toe"
+    },
+    {
+      "index": 20,
+      "name": "right_heel",
+      "swap": "left_heel"
+    },
+    {
+      "index": 21,
+      "name": "right_thumb4",
+      "swap": "left_thumb4"
+    },
+    {
+      "index": 22,
+      "name": "right_thumb3",
+      "swap": "left_thumb3"
+    },
+    {
+      "index": 23,
+      "name": "right_thumb2",
+      "swap": "left_thumb2"
+    },
+    {
+      "index": 24,
+      "name": "right_thumb_third_joint",
+      "swap": "left_thumb_third_joint"
+    },
+    {
+      "index": 25,
+      "name": "right_forefinger4",
+      "swap": "left_forefinger4"
+    },
+    {
+      "index": 26,
+      "name": "right_forefinger3",
+      "swap": "left_forefinger3"
+    },
+    {
+      "index": 27,
+      "name": "right_forefinger2",
+      "swap": "left_forefinger2"
+    },
+    {
+      "index": 28,
+      "name": "right_forefinger_third_joint",
+      "swap": "left_forefinger_third_joint"
+    },
+    {
+      "index": 29,
+      "name": "right_middle_finger4",
+      "swap": "left_middle_finger4"
+    },
+    {
+      "index": 30,
+      "name": "right_middle_finger3",
+      "swap": "left_middle_finger3"
+    },
+    {
+      "index": 31,
+      "name": "right_middle_finger2",
+      "swap": "left_middle_finger2"
+    },
+    {
+      "index": 32,
+      "name": "right_middle_finger_third_joint",
+      "swap": "left_middle_finger_third_joint"
+    },
+    {
+      "index": 33,
+      "name": "right_ring_finger4",
+      "swap": "left_ring_finger4"
+    },
+    {
+      "index": 34,
+      "name": "right_ring_finger3",
+      "swap": "left_ring_finger3"
+    },
+    {
+      "index": 35,
+      "name": "right_ring_finger2",
+      "swap": "left_ring_finger2"
+    },
+    {
+      "index": 36,
+      "name": "right_ring_finger_third_joint",
+      "swap": "left_ring_finger_third_joint"
+    },
+    {
+      "index": 37,
+      "name": "right_pinky_finger4",
+      "swap": "left_pinky_finger4"
+    },
+    {
+      "index": 38,
+      "name": "right_pinky_finger3",
+      "swap": "left_pinky_finger3"
+    },
+    {
+      "index": 39,
+      "name": "right_pinky_finger2",
+      "swap": "left_pinky_finger2"
+    },
+    {
+      "index": 40,
+      "name": "right_pinky_finger_third_joint",
+      "swap": "left_pinky_finger_third_joint"
+    },
+    {
+      "index": 41,
+      "name": "right_wrist",
+      "swap": "left_wrist"
+    },
+    {
+      "index": 42,
+      "name": "left_thumb4",
+      "swap": "right_thumb4"
+    },
+    {
+      "index": 43,
+      "name": "left_thumb3",
+      "swap": "right_thumb3"
+    },
+    {
+      "index": 44,
+      "name": "left_thumb2",
+      "swap": "right_thumb2"
+    },
+    {
+      "index": 45,
+      "name": "left_thumb_third_joint",
+      "swap": "right_thumb_third_joint"
+    },
+    {
+      "index": 46,
+      "name": "left_forefinger4",
+      "swap": "right_forefinger4"
+    },
+    {
+      "index": 47,
+      "name": "left_forefinger3",
+      "swap": "right_forefinger3"
+    },
+    {
+      "index": 48,
+      "name": "left_forefinger2",
+      "swap": "right_forefinger2"
+    },
+    {
+      "index": 49,
+      "name": "left_forefinger_third_joint",
+      "swap": "right_forefinger_third_joint"
+    },
+    {
+      "index": 50,
+      "name": "left_middle_finger4",
+      "swap": "right_middle_finger4"
+    },
+    {
+      "index": 51,
+      "name": "left_middle_finger3",
+      "swap": "right_middle_finger3"
+    },
+    {
+      "index": 52,
+      "name": "left_middle_finger2",
+      "swap": "right_middle_finger2"
+    },
+    {
+      "index": 53,
+      "name": "left_middle_finger_third_joint",
+      "swap": "right_middle_finger_third_joint"
+    },
+    {
+      "index": 54,
+      "name": "left_ring_finger4",
+      "swap": "right_ring_finger4"
+    },
+    {
+      "index": 55,
+      "name": "left_ring_finger3",
+      "swap": "right_ring_finger3"
+    },
+    {
+      "index": 56,
+      "name": "left_ring_finger2",
+      "swap": "right_ring_finger2"
+    },
+    {
+      "index": 57,
+      "name": "left_ring_finger_third_joint",
+      "swap": "right_ring_finger_third_joint"
+    },
+    {
+      "index": 58,
+      "name": "left_pinky_finger4",
+      "swap": "right_pinky_finger4"
+    },
+    {
+      "index": 59,
+      "name": "left_pinky_finger3",
+      "swap": "right_pinky_finger3"
+    },
+    {
+      "index": 60,
+      "name": "left_pinky_finger2",
+      "swap": "right_pinky_finger2"
+    },
+    {
+      "index": 61,
+      "name": "left_pinky_finger_third_joint",
+      "swap": "right_pinky_finger_third_joint"
+    },
+    {
+      "index": 62,
+      "name": "left_wrist",
+      "swap": "right_wrist"
+    },
+    {
+      "index": 63,
+      "name": "left_olecranon",
+      "swap": "right_olecranon"
+    },
+    {
+      "index": 64,
+      "name": "right_olecranon",
+      "swap": "left_olecranon"
+    },
+    {
+      "index": 65,
+      "name": "left_cubital_fossa",
+      "swap": "right_cubital_fossa"
+    },
+    {
+      "index": 66,
+      "name": "right_cubital_fossa",
+      "swap": "left_cubital_fossa"
+    },
+    {
+      "index": 67,
+      "name": "left_acromion",
+      "swap": "right_acromion"
+    },
+    {
+      "index": 68,
+      "name": "right_acromion",
+      "swap": "left_acromion"
+    },
+    {
+      "index": 69,
+      "name": "neck",
+      "swap": ""
+    },
+    {
+      "index": 70,
+      "name": "center_of_glabella",
+      "swap": ""
+    },
+    {
+      "index": 71,
+      "name": "center_of_nose_root",
+      "swap": ""
+    },
+    {
+      "index": 72,
+      "name": "tip_of_nose_bridge",
+      "swap": ""
+    },
+    {
+      "index": 73,
+      "name": "midpoint_1_of_nose_bridge",
+      "swap": ""
+    },
+    {
+      "index": 74,
+      "name": "midpoint_2_of_nose_bridge",
+      "swap": ""
+    },
+    {
+      "index": 75,
+      "name": "midpoint_3_of_nose_bridge",
+      "swap": ""
+    },
+    {
+      "index": 76,
+      "name": "center_of_labiomental_groove",
+      "swap": ""
+    },
+    {
+      "index": 77,
+      "name": "tip_of_chin",
+      "swap": ""
+    },
+    {
+      "index": 78,
+      "name": "upper_startpoint_of_r_eyebrow",
+      "swap": "upper_startpoint_of_l_eyebrow"
+    },
+    {
+      "index": 79,
+      "name": "lower_startpoint_of_r_eyebrow",
+      "swap": "lower_startpoint_of_l_eyebrow"
+    },
+    {
+      "index": 80,
+      "name": "end_of_r_eyebrow",
+      "swap": "end_of_l_eyebrow"
+    },
+    {
+      "index": 81,
+      "name": "upper_midpoint_1_of_r_eyebrow",
+      "swap": "upper_midpoint_1_of_l_eyebrow"
+    },
+    {
+      "index": 82,
+      "name": "lower_midpoint_1_of_r_eyebrow",
+      "swap": "lower_midpoint_1_of_l_eyebrow"
+    },
+    {
+      "index": 83,
+      "name": "upper_midpoint_2_of_r_eyebrow",
+      "swap": "upper_midpoint_3_of_l_eyebrow"
+    },
+    {
+      "index": 84,
+      "name": "upper_midpoint_3_of_r_eyebrow",
+      "swap": "upper_midpoint_2_of_l_eyebrow"
+    },
+    {
+      "index": 85,
+      "name": "lower_midpoint_2_of_r_eyebrow",
+      "swap": "lower_midpoint_3_of_l_eyebrow"
+    },
+    {
+      "index": 86,
+      "name": "lower_midpoint_3_of_r_eyebrow",
+      "swap": "lower_midpoint_2_of_l_eyebrow"
+    },
+    {
+      "index": 87,
+      "name": "upper_startpoint_of_l_eyebrow",
+      "swap": "upper_startpoint_of_r_eyebrow"
+    },
+    {
+      "index": 88,
+      "name": "lower_startpoint_of_l_eyebrow",
+      "swap": "lower_startpoint_of_r_eyebrow"
+    },
+    {
+      "index": 89,
+      "name": "end_of_l_eyebrow",
+      "swap": "end_of_r_eyebrow"
+    },
+    {
+      "index": 90,
+      "name": "upper_midpoint_1_of_l_eyebrow",
+      "swap": "upper_midpoint_1_of_r_eyebrow"
+    },
+    {
+      "index": 91,
+      "name": "lower_midpoint_1_of_l_eyebrow",
+      "swap": "lower_midpoint_1_of_r_eyebrow"
+    },
+    {
+      "index": 92,
+      "name": "upper_midpoint_2_of_l_eyebrow",
+      "swap": "upper_midpoint_3_of_r_eyebrow"
+    },
+    {
+      "index": 93,
+      "name": "upper_midpoint_3_of_l_eyebrow",
+      "swap": "upper_midpoint_2_of_r_eyebrow"
+    },
+    {
+      "index": 94,
+      "name": "lower_midpoint_2_of_l_eyebrow",
+      "swap": "lower_midpoint_3_of_r_eyebrow"
+    },
+    {
+      "index": 95,
+      "name": "lower_midpoint_3_of_l_eyebrow",
+      "swap": "lower_midpoint_2_of_r_eyebrow"
+    },
+    {
+      "index": 96,
+      "name": "l_inner_end_of_upper_lash_line",
+      "swap": "r_inner_end_of_upper_lash_line"
+    },
+    {
+      "index": 97,
+      "name": "l_outer_end_of_upper_lash_line",
+      "swap": "r_outer_end_of_upper_lash_line"
+    },
+    {
+      "index": 98,
+      "name": "l_centerpoint_of_upper_lash_line",
+      "swap": "r_centerpoint_of_upper_lash_line"
+    },
+    {
+      "index": 99,
+      "name": "l_midpoint_2_of_upper_lash_line",
+      "swap": "r_midpoint_1_of_upper_lash_line"
+    },
+    {
+      "index": 100,
+      "name": "l_midpoint_1_of_upper_lash_line",
+      "swap": "r_midpoint_2_of_upper_lash_line"
+    },
+    {
+      "index": 101,
+      "name": "l_midpoint_6_of_upper_lash_line",
+      "swap": "r_midpoint_3_of_upper_lash_line"
+    },
+    {
+      "index": 102,
+      "name": "l_midpoint_5_of_upper_lash_line",
+      "swap": "r_midpoint_4_of_upper_lash_line"
+    },
+    {
+      "index": 103,
+      "name": "l_midpoint_4_of_upper_lash_line",
+      "swap": "r_midpoint_5_of_upper_lash_line"
+    },
+    {
+      "index": 104,
+      "name": "l_midpoint_3_of_upper_lash_line",
+      "swap": "r_midpoint_6_of_upper_lash_line"
+    },
+    {
+      "index": 105,
+      "name": "l_outer_end_of_upper_eyelid_line",
+      "swap": "r_outer_end_of_upper_eyelid_line"
+    },
+    {
+      "index": 106,
+      "name": "l_midpoint_6_of_upper_eyelid_line",
+      "swap": "r_midpoint_3_of_upper_eyelid_line"
+    },
+    {
+      "index": 107,
+      "name": "l_midpoint_2_of_upper_eyelid_line",
+      "swap": "r_midpoint_1_of_upper_eyelid_line"
+    },
+    {
+      "index": 108,
+      "name": "l_midpoint_5_of_upper_eyelid_line",
+      "swap": "r_midpoint_4_of_upper_eyelid_line"
+    },
+    {
+      "index": 109,
+      "name": "l_centerpoint_of_upper_eyelid_line",
+      "swap": "r_centerpoint_of_upper_eyelid_line"
+    },
+    {
+      "index": 110,
+      "name": "l_midpoint_4_of_upper_eyelid_line",
+      "swap": "r_midpoint_5_of_upper_eyelid_line"
+    },
+    {
+      "index": 111,
+      "name": "l_midpoint_1_of_upper_eyelid_line",
+      "swap": "r_midpoint_2_of_upper_eyelid_line"
+    },
+    {
+      "index": 112,
+      "name": "l_midpoint_3_of_upper_eyelid_line",
+      "swap": "r_midpoint_6_of_upper_eyelid_line"
+    },
+    {
+      "index": 113,
+      "name": "l_midpoint_6_of_upper_crease_line",
+      "swap": "r_midpoint_3_of_upper_crease_line"
+    },
+    {
+      "index": 114,
+      "name": "l_midpoint_2_of_upper_crease_line",
+      "swap": "r_midpoint_1_of_upper_crease_line"
+    },
+    {
+      "index": 115,
+      "name": "l_midpoint_5_of_upper_crease_line",
+      "swap": "r_midpoint_4_of_upper_crease_line"
+    },
+    {
+      "index": 116,
+      "name": "l_centerpoint_of_upper_crease_line",
+      "swap": "r_centerpoint_of_upper_crease_line"
+    },
+    {
+      "index": 117,
+      "name": "l_midpoint_4_of_upper_crease_line",
+      "swap": "r_midpoint_5_of_upper_crease_line"
+    },
+    {
+      "index": 118,
+      "name": "l_midpoint_1_of_upper_crease_line",
+      "swap": "r_midpoint_2_of_upper_crease_line"
+    },
+    {
+      "index": 119,
+      "name": "l_midpoint_3_of_upper_crease_line",
+      "swap": "r_midpoint_6_of_upper_crease_line"
+    },
+    {
+      "index": 120,
+      "name": "r_inner_end_of_upper_lash_line",
+      "swap": "l_inner_end_of_upper_lash_line"
+    },
+    {
+      "index": 121,
+      "name": "r_outer_end_of_upper_lash_line",
+      "swap": "l_outer_end_of_upper_lash_line"
+    },
+    {
+      "index": 122,
+      "name": "r_centerpoint_of_upper_lash_line",
+      "swap": "l_centerpoint_of_upper_lash_line"
+    },
+    {
+      "index": 123,
+      "name": "r_midpoint_1_of_upper_lash_line",
+      "swap": "l_midpoint_2_of_upper_lash_line"
+    },
+    {
+      "index": 124,
+      "name": "r_midpoint_2_of_upper_lash_line",
+      "swap": "l_midpoint_1_of_upper_lash_line"
+    },
+    {
+      "index": 125,
+      "name": "r_midpoint_3_of_upper_lash_line",
+      "swap": "l_midpoint_6_of_upper_lash_line"
+    },
+    {
+      "index": 126,
+      "name": "r_midpoint_4_of_upper_lash_line",
+      "swap": "l_midpoint_5_of_upper_lash_line"
+    },
+    {
+      "index": 127,
+      "name": "r_midpoint_5_of_upper_lash_line",
+      "swap": "l_midpoint_4_of_upper_lash_line"
+    },
+    {
+      "index": 128,
+      "name": "r_midpoint_6_of_upper_lash_line",
+      "swap": "l_midpoint_3_of_upper_lash_line"
+    },
+    {
+      "index": 129,
+      "name": "r_outer_end_of_upper_eyelid_line",
+      "swap": "l_outer_end_of_upper_eyelid_line"
+    },
+    {
+      "index": 130,
+      "name": "r_midpoint_3_of_upper_eyelid_line",
+      "swap": "l_midpoint_6_of_upper_eyelid_line"
+    },
+    {
+      "index": 131,
+      "name": "r_midpoint_1_of_upper_eyelid_line",
+      "swap": "l_midpoint_2_of_upper_eyelid_line"
+    },
+    {
+      "index": 132,
+      "name": "r_midpoint_4_of_upper_eyelid_line",
+      "swap": "l_midpoint_5_of_upper_eyelid_line"
+    },
+    {
+      "index": 133,
+      "name": "r_centerpoint_of_upper_eyelid_line",
+      "swap": "l_centerpoint_of_upper_eyelid_line"
+    },
+    {
+      "index": 134,
+      "name": "r_midpoint_5_of_upper_eyelid_line",
+      "swap": "l_midpoint_4_of_upper_eyelid_line"
+    },
+    {
+      "index": 135,
+      "name": "r_midpoint_2_of_upper_eyelid_line",
+      "swap": "l_midpoint_1_of_upper_eyelid_line"
+    },
+    {
+      "index": 136,
+      "name": "r_midpoint_6_of_upper_eyelid_line",
+      "swap": "l_midpoint_3_of_upper_eyelid_line"
+    },
+    {
+      "index": 137,
+      "name": "r_midpoint_3_of_upper_crease_line",
+      "swap": "l_midpoint_6_of_upper_crease_line"
+    },
+    {
+      "index": 138,
+      "name": "r_midpoint_1_of_upper_crease_line",
+      "swap": "l_midpoint_2_of_upper_crease_line"
+    },
+    {
+      "index": 139,
+      "name": "r_midpoint_4_of_upper_crease_line",
+      "swap": "l_midpoint_5_of_upper_crease_line"
+    },
+    {
+      "index": 140,
+      "name": "r_centerpoint_of_upper_crease_line",
+      "swap": "l_centerpoint_of_upper_crease_line"
+    },
+    {
+      "index": 141,
+      "name": "r_midpoint_5_of_upper_crease_line",
+      "swap": "l_midpoint_4_of_upper_crease_line"
+    },
+    {
+      "index": 142,
+      "name": "r_midpoint_2_of_upper_crease_line",
+      "swap": "l_midpoint_1_of_upper_crease_line"
+    },
+    {
+      "index": 143,
+      "name": "r_midpoint_6_of_upper_crease_line",
+      "swap": "l_midpoint_3_of_upper_crease_line"
+    },
+    {
+      "index": 144,
+      "name": "l_inner_end_of_lower_lash_line",
+      "swap": "r_inner_end_of_lower_lash_line"
+    },
+    {
+      "index": 145,
+      "name": "l_outer_end_of_lower_lash_line",
+      "swap": "r_outer_end_of_lower_lash_line"
+    },
+    {
+      "index": 146,
+      "name": "l_centerpoint_of_lower_lash_line",
+      "swap": "r_centerpoint_of_lower_lash_line"
+    },
+    {
+      "index": 147,
+      "name": "l_midpoint_2_of_lower_lash_line",
+      "swap": "r_midpoint_1_of_lower_lash_line"
+    },
+    {
+      "index": 148,
+      "name": "l_midpoint_1_of_lower_lash_line",
+      "swap": "r_midpoint_2_of_lower_lash_line"
+    },
+    {
+      "index": 149,
+      "name": "l_midpoint_6_of_lower_lash_line",
+      "swap": "r_midpoint_3_of_lower_lash_line"
+    },
+    {
+      "index": 150,
+      "name": "l_midpoint_5_of_lower_lash_line",
+      "swap": "r_midpoint_4_of_lower_lash_line"
+    },
+    {
+      "index": 151,
+      "name": "l_midpoint_4_of_lower_lash_line",
+      "swap": "r_midpoint_5_of_lower_lash_line"
+    },
+    {
+      "index": 152,
+      "name": "l_midpoint_3_of_lower_lash_line",
+      "swap": "r_midpoint_6_of_lower_lash_line"
+    },
+    {
+      "index": 153,
+      "name": "l_outer_end_of_lower_eyelid_line",
+      "swap": "r_outer_end_of_lower_eyelid_line"
+    },
+    {
+      "index": 154,
+      "name": "l_midpoint_6_of_lower_eyelid_line",
+      "swap": "r_midpoint_3_of_lower_eyelid_line"
+    },
+    {
+      "index": 155,
+      "name": "l_midpoint_2_of_lower_eyelid_line",
+      "swap": "r_midpoint_1_of_lower_eyelid_line"
+    },
+    {
+      "index": 156,
+      "name": "l_midpoint_5_of_lower_eyelid_line",
+      "swap": "r_midpoint_4_of_lower_eyelid_line"
+    },
+    {
+      "index": 157,
+      "name": "l_centerpoint_of_lower_eyelid_line",
+      "swap": "r_centerpoint_of_lower_eyelid_line"
+    },
+    {
+      "index": 158,
+      "name": "l_midpoint_4_of_lower_eyelid_line",
+      "swap": "r_midpoint_5_of_lower_eyelid_line"
+    },
+    {
+      "index": 159,
+      "name": "l_midpoint_1_of_lower_eyelid_line",
+      "swap": "r_midpoint_2_of_lower_eyelid_line"
+    },
+    {
+      "index": 160,
+      "name": "l_midpoint_3_of_lower_eyelid_line",
+      "swap": "r_midpoint_6_of_lower_eyelid_line"
+    },
+    {
+      "index": 161,
+      "name": "r_inner_end_of_lower_lash_line",
+      "swap": "l_inner_end_of_lower_lash_line"
+    },
+    {
+      "index": 162,
+      "name": "r_outer_end_of_lower_lash_line",
+      "swap": "l_outer_end_of_lower_lash_line"
+    },
+    {
+      "index": 163,
+      "name": "r_centerpoint_of_lower_lash_line",
+      "swap": "l_centerpoint_of_lower_lash_line"
+    },
+    {
+      "index": 164,
+      "name": "r_midpoint_1_of_lower_lash_line",
+      "swap": "l_midpoint_2_of_lower_lash_line"
+    },
+    {
+      "index": 165,
+      "name": "r_midpoint_2_of_lower_lash_line",
+      "swap": "l_midpoint_1_of_lower_lash_line"
+    },
+    {
+      "index": 166,
+      "name": "r_midpoint_3_of_lower_lash_line",
+      "swap": "l_midpoint_6_of_lower_lash_line"
+    },
+    {
+      "index": 167,
+      "name": "r_midpoint_4_of_lower_lash_line",
+      "swap": "l_midpoint_5_of_lower_lash_line"
+    },
+    {
+      "index": 168,
+      "name": "r_midpoint_5_of_lower_lash_line",
+      "swap": "l_midpoint_4_of_lower_lash_line"
+    },
+    {
+      "index": 169,
+      "name": "r_midpoint_6_of_lower_lash_line",
+      "swap": "l_midpoint_3_of_lower_lash_line"
+    },
+    {
+      "index": 170,
+      "name": "r_outer_end_of_lower_eyelid_line",
+      "swap": "l_outer_end_of_lower_eyelid_line"
+    },
+    {
+      "index": 171,
+      "name": "r_midpoint_3_of_lower_eyelid_line",
+      "swap": "l_midpoint_6_of_lower_eyelid_line"
+    },
+    {
+      "index": 172,
+      "name": "r_midpoint_1_of_lower_eyelid_line",
+      "swap": "l_midpoint_2_of_lower_eyelid_line"
+    },
+    {
+      "index": 173,
+      "name": "r_midpoint_4_of_lower_eyelid_line",
+      "swap": "l_midpoint_5_of_lower_eyelid_line"
+    },
+    {
+      "index": 174,
+      "name": "r_centerpoint_of_lower_eyelid_line",
+      "swap": "l_centerpoint_of_lower_eyelid_line"
+    },
+    {
+      "index": 175,
+      "name": "r_midpoint_5_of_lower_eyelid_line",
+      "swap": "l_midpoint_4_of_lower_eyelid_line"
+    },
+    {
+      "index": 176,
+      "name": "r_midpoint_2_of_lower_eyelid_line",
+      "swap": "l_midpoint_1_of_lower_eyelid_line"
+    },
+    {
+      "index": 177,
+      "name": "r_midpoint_6_of_lower_eyelid_line",
+      "swap": "l_midpoint_3_of_lower_eyelid_line"
+    },
+    {
+      "index": 178,
+      "name": "tip_of_nose",
+      "swap": ""
+    },
+    {
+      "index": 179,
+      "name": "bottom_center_of_nose",
+      "swap": ""
+    },
+    {
+      "index": 180,
+      "name": "r_outer_corner_of_nose",
+      "swap": "l_outer_corner_of_nose"
+    },
+    {
+      "index": 181,
+      "name": "l_outer_corner_of_nose",
+      "swap": "r_outer_corner_of_nose"
+    },
+    {
+      "index": 182,
+      "name": "inner_corner_of_r_nostril",
+      "swap": "inner_corner_of_l_nostril"
+    },
+    {
+      "index": 183,
+      "name": "outer_corner_of_r_nostril",
+      "swap": "outer_corner_of_l_nostril"
+    },
+    {
+      "index": 184,
+      "name": "upper_corner_of_r_nostril",
+      "swap": "upper_corner_of_l_nostril"
+    },
+    {
+      "index": 185,
+      "name": "inner_corner_of_l_nostril",
+      "swap": "inner_corner_of_r_nostril"
+    },
+    {
+      "index": 186,
+      "name": "outer_corner_of_l_nostril",
+      "swap": "outer_corner_of_r_nostril"
+    },
+    {
+      "index": 187,
+      "name": "upper_corner_of_l_nostril",
+      "swap": "upper_corner_of_r_nostril"
+    },
+    {
+      "index": 188,
+      "name": "r_outer_corner_of_mouth",
+      "swap": "l_outer_corner_of_mouth"
+    },
+    {
+      "index": 189,
+      "name": "l_outer_corner_of_mouth",
+      "swap": "r_outer_corner_of_mouth"
+    },
+    {
+      "index": 190,
+      "name": "center_of_cupid_bow",
+      "swap": ""
+    },
+    {
+      "index": 191,
+      "name": "center_of_lower_outer_lip",
+      "swap": ""
+    },
+    {
+      "index": 192,
+      "name": "midpoint_1_of_upper_outer_lip",
+      "swap": "midpoint_2_of_upper_outer_lip"
+    },
+    {
+      "index": 193,
+      "name": "midpoint_2_of_upper_outer_lip",
+      "swap": "midpoint_1_of_upper_outer_lip"
+    },
+    {
+      "index": 194,
+      "name": "midpoint_1_of_lower_outer_lip",
+      "swap": "midpoint_2_of_lower_outer_lip"
+    },
+    {
+      "index": 195,
+      "name": "midpoint_2_of_lower_outer_lip",
+      "swap": "midpoint_1_of_lower_outer_lip"
+    },
+    {
+      "index": 196,
+      "name": "midpoint_3_of_upper_outer_lip",
+      "swap": "midpoint_6_of_upper_outer_lip"
+    },
+    {
+      "index": 197,
+      "name": "midpoint_4_of_upper_outer_lip",
+      "swap": "midpoint_5_of_upper_outer_lip"
+    },
+    {
+      "index": 198,
+      "name": "midpoint_5_of_upper_outer_lip",
+      "swap": "midpoint_4_of_upper_outer_lip"
+    },
+    {
+      "index": 199,
+      "name": "midpoint_6_of_upper_outer_lip",
+      "swap": "midpoint_3_of_upper_outer_lip"
+    },
+    {
+      "index": 200,
+      "name": "midpoint_3_of_lower_outer_lip",
+      "swap": "midpoint_6_of_lower_outer_lip"
+    },
+    {
+      "index": 201,
+      "name": "midpoint_4_of_lower_outer_lip",
+      "swap": "midpoint_5_of_lower_outer_lip"
+    },
+    {
+      "index": 202,
+      "name": "midpoint_5_of_lower_outer_lip",
+      "swap": "midpoint_4_of_lower_outer_lip"
+    },
+    {
+      "index": 203,
+      "name": "midpoint_6_of_lower_outer_lip",
+      "swap": "midpoint_3_of_lower_outer_lip"
+    },
+    {
+      "index": 204,
+      "name": "r_inner_corner_of_mouth",
+      "swap": "l_inner_corner_of_mouth"
+    },
+    {
+      "index": 205,
+      "name": "l_inner_corner_of_mouth",
+      "swap": "r_inner_corner_of_mouth"
+    },
+    {
+      "index": 206,
+      "name": "center_of_upper_inner_lip",
+      "swap": ""
+    },
+    {
+      "index": 207,
+      "name": "center_of_lower_inner_lip",
+      "swap": ""
+    },
+    {
+      "index": 208,
+      "name": "midpoint_1_of_upper_inner_lip",
+      "swap": "midpoint_2_of_upper_inner_lip"
+    },
+    {
+      "index": 209,
+      "name": "midpoint_2_of_upper_inner_lip",
+      "swap": "midpoint_1_of_upper_inner_lip"
+    },
+    {
+      "index": 210,
+      "name": "midpoint_1_of_lower_inner_lip",
+      "swap": "midpoint_2_of_lower_inner_lip"
+    },
+    {
+      "index": 211,
+      "name": "midpoint_2_of_lower_inner_lip",
+      "swap": "midpoint_1_of_lower_inner_lip"
+    },
+    {
+      "index": 212,
+      "name": "midpoint_3_of_upper_inner_lip",
+      "swap": "midpoint_6_of_upper_inner_lip"
+    },
+    {
+      "index": 213,
+      "name": "midpoint_4_of_upper_inner_lip",
+      "swap": "midpoint_5_of_upper_inner_lip"
+    },
+    {
+      "index": 214,
+      "name": "midpoint_5_of_upper_inner_lip",
+      "swap": "midpoint_4_of_upper_inner_lip"
+    },
+    {
+      "index": 215,
+      "name": "midpoint_6_of_upper_inner_lip",
+      "swap": "midpoint_3_of_upper_inner_lip"
+    },
+    {
+      "index": 216,
+      "name": "midpoint_3_of_lower_inner_lip",
+      "swap": "midpoint_6_of_lower_inner_lip"
+    },
+    {
+      "index": 217,
+      "name": "midpoint_4_of_lower_inner_lip",
+      "swap": "midpoint_5_of_lower_inner_lip"
+    },
+    {
+      "index": 218,
+      "name": "midpoint_5_of_lower_inner_lip",
+      "swap": "midpoint_4_of_lower_inner_lip"
+    },
+    {
+      "index": 219,
+      "name": "midpoint_6_of_lower_inner_lip",
+      "swap": "midpoint_3_of_lower_inner_lip"
+    },
+    {
+      "index": 220,
+      "name": "l_top_end_of_inferior_crus",
+      "swap": "r_top_end_of_inferior_crus"
+    },
+    {
+      "index": 221,
+      "name": "l_top_end_of_superior_crus",
+      "swap": "r_top_end_of_superior_crus"
+    },
+    {
+      "index": 222,
+      "name": "l_start_of_antihelix",
+      "swap": "r_start_of_antihelix"
+    },
+    {
+      "index": 223,
+      "name": "l_end_of_antihelix",
+      "swap": "r_end_of_antihelix"
+    },
+    {
+      "index": 224,
+      "name": "l_midpoint_1_of_antihelix",
+      "swap": "r_midpoint_1_of_antihelix"
+    },
+    {
+      "index": 225,
+      "name": "l_midpoint_1_of_inferior_crus",
+      "swap": "r_midpoint_1_of_inferior_crus"
+    },
+    {
+      "index": 226,
+      "name": "l_midpoint_2_of_antihelix",
+      "swap": "r_midpoint_2_of_antihelix"
+    },
+    {
+      "index": 227,
+      "name": "l_midpoint_3_of_antihelix",
+      "swap": "r_midpoint_3_of_antihelix"
+    },
+    {
+      "index": 228,
+      "name": "l_point_1_of_inner_helix",
+      "swap": "r_point_1_of_inner_helix"
+    },
+    {
+      "index": 229,
+      "name": "l_point_2_of_inner_helix",
+      "swap": "r_point_8_of_inner_helix"
+    },
+    {
+      "index": 230,
+      "name": "l_point_3_of_inner_helix",
+      "swap": "r_point_3_of_inner_helix"
+    },
+    {
+      "index": 231,
+      "name": "l_point_4_of_inner_helix",
+      "swap": "r_point_4_of_inner_helix"
+    },
+    {
+      "index": 232,
+      "name": "l_point_5_of_inner_helix",
+      "swap": "r_point_5_of_inner_helix"
+    },
+    {
+      "index": 233,
+      "name": "l_point_6_of_inner_helix",
+      "swap": "r_point_6_of_inner_helix"
+    },
+    {
+      "index": 234,
+      "name": "l_point_7_of_inner_helix",
+      "swap": "r_point_7_of_inner_helix"
+    },
+    {
+      "index": 235,
+      "name": "l_highest_point_of_antitragus",
+      "swap": "r_highest_point_of_antitragus"
+    },
+    {
+      "index": 236,
+      "name": "l_bottom_point_of_tragus",
+      "swap": "r_bottom_point_of_tragus"
+    },
+    {
+      "index": 237,
+      "name": "l_protruding_point_of_tragus",
+      "swap": "r_protruding_point_of_tragus"
+    },
+    {
+      "index": 238,
+      "name": "l_top_point_of_tragus",
+      "swap": "r_top_point_of_tragus"
+    },
+    {
+      "index": 239,
+      "name": "l_start_point_of_crus_of_helix",
+      "swap": "r_start_point_of_crus_of_helix"
+    },
+    {
+      "index": 240,
+      "name": "l_deepest_point_of_concha",
+      "swap": "r_deepest_point_of_concha"
+    },
+    {
+      "index": 241,
+      "name": "l_tip_of_ear_lobe",
+      "swap": "r_tip_of_ear_lobe"
+    },
+    {
+      "index": 242,
+      "name": "l_midpoint_between_22_15",
+      "swap": "r_midpoint_between_22_15"
+    },
+    {
+      "index": 243,
+      "name": "l_bottom_connecting_point_of_ear_lobe",
+      "swap": "r_bottom_connecting_point_of_ear_lobe"
+    },
+    {
+      "index": 244,
+      "name": "l_top_connecting_point_of_helix",
+      "swap": "r_top_connecting_point_of_helix"
+    },
+    {
+      "index": 245,
+      "name": "l_point_8_of_inner_helix",
+      "swap": "r_point_2_of_inner_helix"
+    },
+    {
+      "index": 246,
+      "name": "r_top_end_of_inferior_crus",
+      "swap": "l_top_end_of_inferior_crus"
+    },
+    {
+      "index": 247,
+      "name": "r_top_end_of_superior_crus",
+      "swap": "l_top_end_of_superior_crus"
+    },
+    {
+      "index": 248,
+      "name": "r_start_of_antihelix",
+      "swap": "l_start_of_antihelix"
+    },
+    {
+      "index": 249,
+      "name": "r_end_of_antihelix",
+      "swap": "l_end_of_antihelix"
+    },
+    {
+      "index": 250,
+      "name": "r_midpoint_1_of_antihelix",
+      "swap": "l_midpoint_1_of_antihelix"
+    },
+    {
+      "index": 251,
+      "name": "r_midpoint_1_of_inferior_crus",
+      "swap": "l_midpoint_1_of_inferior_crus"
+    },
+    {
+      "index": 252,
+      "name": "r_midpoint_2_of_antihelix",
+      "swap": "l_midpoint_2_of_antihelix"
+    },
+    {
+      "index": 253,
+      "name": "r_midpoint_3_of_antihelix",
+      "swap": "l_midpoint_3_of_antihelix"
+    },
+    {
+      "index": 254,
+      "name": "r_point_1_of_inner_helix",
+      "swap": "l_point_1_of_inner_helix"
+    },
+    {
+      "index": 255,
+      "name": "r_point_8_of_inner_helix",
+      "swap": "l_point_2_of_inner_helix"
+    },
+    {
+      "index": 256,
+      "name": "r_point_3_of_inner_helix",
+      "swap": "l_point_3_of_inner_helix"
+    },
+    {
+      "index": 257,
+      "name": "r_point_4_of_inner_helix",
+      "swap": "l_point_4_of_inner_helix"
+    },
+    {
+      "index": 258,
+      "name": "r_point_5_of_inner_helix",
+      "swap": "l_point_5_of_inner_helix"
+    },
+    {
+      "index": 259,
+      "name": "r_point_6_of_inner_helix",
+      "swap": "l_point_6_of_inner_helix"
+    },
+    {
+      "index": 260,
+      "name": "r_point_7_of_inner_helix",
+      "swap": "l_point_7_of_inner_helix"
+    },
+    {
+      "index": 261,
+      "name": "r_highest_point_of_antitragus",
+      "swap": "l_highest_point_of_antitragus"
+    },
+    {
+      "index": 262,
+      "name": "r_bottom_point_of_tragus",
+      "swap": "l_bottom_point_of_tragus"
+    },
+    {
+      "index": 263,
+      "name": "r_protruding_point_of_tragus",
+      "swap": "l_protruding_point_of_tragus"
+    },
+    {
+      "index": 264,
+      "name": "r_top_point_of_tragus",
+      "swap": "l_top_point_of_tragus"
+    },
+    {
+      "index": 265,
+      "name": "r_start_point_of_crus_of_helix",
+      "swap": "l_start_point_of_crus_of_helix"
+    },
+    {
+      "index": 266,
+      "name": "r_deepest_point_of_concha",
+      "swap": "l_deepest_point_of_concha"
+    },
+    {
+      "index": 267,
+      "name": "r_tip_of_ear_lobe",
+      "swap": "l_tip_of_ear_lobe"
+    },
+    {
+      "index": 268,
+      "name": "r_midpoint_between_22_15",
+      "swap": "l_midpoint_between_22_15"
+    },
+    {
+      "index": 269,
+      "name": "r_bottom_connecting_point_of_ear_lobe",
+      "swap": "l_bottom_connecting_point_of_ear_lobe"
+    },
+    {
+      "index": 270,
+      "name": "r_top_connecting_point_of_helix",
+      "swap": "l_top_connecting_point_of_helix"
+    },
+    {
+      "index": 271,
+      "name": "r_point_2_of_inner_helix",
+      "swap": "l_point_8_of_inner_helix"
+    },
+    {
+      "index": 272,
+      "name": "l_center_of_iris",
+      "swap": "r_center_of_iris"
+    },
+    {
+      "index": 273,
+      "name": "l_border_of_iris_3",
+      "swap": "r_border_of_iris_9"
+    },
+    {
+      "index": 274,
+      "name": "l_border_of_iris_midpoint_1",
+      "swap": "r_border_of_iris_midpoint_4"
+    },
+    {
+      "index": 275,
+      "name": "l_border_of_iris_12",
+      "swap": "r_border_of_iris_12"
+    },
+    {
+      "index": 276,
+      "name": "l_border_of_iris_midpoint_4",
+      "swap": "r_border_of_iris_midpoint_1"
+    },
+    {
+      "index": 277,
+      "name": "l_border_of_iris_9",
+      "swap": "r_border_of_iris_3"
+    },
+    {
+      "index": 278,
+      "name": "l_border_of_iris_midpoint_3",
+      "swap": "r_border_of_iris_midpoint_2"
+    },
+    {
+      "index": 279,
+      "name": "l_border_of_iris_6",
+      "swap": "r_border_of_iris_6"
+    },
+    {
+      "index": 280,
+      "name": "l_border_of_iris_midpoint_2",
+      "swap": "r_border_of_iris_midpoint_3"
+    },
+    {
+      "index": 281,
+      "name": "r_center_of_iris",
+      "swap": "l_center_of_iris"
+    },
+    {
+      "index": 282,
+      "name": "r_border_of_iris_3",
+      "swap": "l_border_of_iris_9"
+    },
+    {
+      "index": 283,
+      "name": "r_border_of_iris_midpoint_1",
+      "swap": "l_border_of_iris_midpoint_4"
+    },
+    {
+      "index": 284,
+      "name": "r_border_of_iris_12",
+      "swap": "l_border_of_iris_12"
+    },
+    {
+      "index": 285,
+      "name": "r_border_of_iris_midpoint_4",
+      "swap": "l_border_of_iris_midpoint_1"
+    },
+    {
+      "index": 286,
+      "name": "r_border_of_iris_9",
+      "swap": "l_border_of_iris_3"
+    },
+    {
+      "index": 287,
+      "name": "r_border_of_iris_midpoint_3",
+      "swap": "l_border_of_iris_midpoint_2"
+    },
+    {
+      "index": 288,
+      "name": "r_border_of_iris_6",
+      "swap": "l_border_of_iris_6"
+    },
+    {
+      "index": 289,
+      "name": "r_border_of_iris_midpoint_2",
+      "swap": "l_border_of_iris_midpoint_3"
+    },
+    {
+      "index": 290,
+      "name": "l_center_of_pupil",
+      "swap": "r_center_of_pupil"
+    },
+    {
+      "index": 291,
+      "name": "l_border_of_pupil_3",
+      "swap": "r_border_of_pupil_9"
+    },
+    {
+      "index": 292,
+      "name": "l_border_of_pupil_midpoint_1",
+      "swap": "r_border_of_pupil_midpoint_4"
+    },
+    {
+      "index": 293,
+      "name": "l_border_of_pupil_12",
+      "swap": "r_border_of_pupil_12"
+    },
+    {
+      "index": 294,
+      "name": "l_border_of_pupil_midpoint_4",
+      "swap": "r_border_of_pupil_midpoint_1"
+    },
+    {
+      "index": 295,
+      "name": "l_border_of_pupil_9",
+      "swap": "r_border_of_pupil_3"
+    },
+    {
+      "index": 296,
+      "name": "l_border_of_pupil_midpoint_3",
+      "swap": "r_border_of_pupil_midpoint_2"
+    },
+    {
+      "index": 297,
+      "name": "l_border_of_pupil_6",
+      "swap": "r_border_of_pupil_6"
+    },
+    {
+      "index": 298,
+      "name": "l_border_of_pupil_midpoint_2",
+      "swap": "r_border_of_pupil_midpoint_3"
+    },
+    {
+      "index": 299,
+      "name": "r_center_of_pupil",
+      "swap": "l_center_of_pupil"
+    },
+    {
+      "index": 300,
+      "name": "r_border_of_pupil_3",
+      "swap": "l_border_of_pupil_9"
+    },
+    {
+      "index": 301,
+      "name": "r_border_of_pupil_midpoint_1",
+      "swap": "l_border_of_pupil_midpoint_4"
+    },
+    {
+      "index": 302,
+      "name": "r_border_of_pupil_12",
+      "swap": "l_border_of_pupil_12"
+    },
+    {
+      "index": 303,
+      "name": "r_border_of_pupil_midpoint_4",
+      "swap": "l_border_of_pupil_midpoint_1"
+    },
+    {
+      "index": 304,
+      "name": "r_border_of_pupil_9",
+      "swap": "l_border_of_pupil_3"
+    },
+    {
+      "index": 305,
+      "name": "r_border_of_pupil_midpoint_3",
+      "swap": "l_border_of_pupil_midpoint_2"
+    },
+    {
+      "index": 306,
+      "name": "r_border_of_pupil_6",
+      "swap": "l_border_of_pupil_6"
+    },
+    {
+      "index": 307,
+      "name": "r_border_of_pupil_midpoint_2",
+      "swap": "l_border_of_pupil_midpoint_3"
+    }
+  ]
+}

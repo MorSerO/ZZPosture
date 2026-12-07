@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-09",
+  "runtime": {
+    "url": "https://github.com/jin-s13/xtcocoapi/blob/master/xtcocotools/cocoeval.py",
+    "blob_sha": "ee56f288c750f8b82cb93a42ca97771bab039675",
+    "changes": [
+      "pycocotools mask backend; keypoint math unchanged",
+      "optional annotation filename for standard pycocotools in-memory COCO objects",
+      "date-only evaluation metadata"
+    ]
+  },
+  "references": [
+    {
+      "url": "https://github.com/jin-s13/COCO-WholeBody/blob/master/evaluation/myeval_wholebody.py",
+      "blob_sha": "9f993d5fa8c15ebada3ec1183f551694e1694a1b",
+      "changes": [
+        "np.float alias replaced by np.float64",
+        "date-only evaluation metadata"
+      ]
+    },
+    {
+      "url": "https://github.com/jin-s13/COCO-WholeBody/blob/master/evaluation/myeval_face.py",
+      "blob_sha": "36bb856d1c5bf5709f4f1140143925ff0dfe7294",
+      "changes": [
+        "np.float alias replaced by np.float64",
+        "date-only evaluation metadata"
+      ]
+    },
+    {
+      "url": "https://github.com/jin-s13/COCO-WholeBody/blob/master/evaluation/myeval_foot.py",
+      "blob_sha": "0bd6d1f696cbab3294faac068ad86ee06ab08f7d",
+      "changes": [
+        "np.float alias replaced by np.float64",
+        "date-only evaluation metadata"
+      ]
+    },
+    {
+      "url": "https://github.com/jin-s13/COCO-WholeBody/blob/master/evaluation/myeval_lefthand.py",
+      "blob_sha": "3f04a837aee0f11d575c016063564bffb6948170",
+      "changes": [
+        "np.float alias replaced by np.float64",
+        "date-only evaluation metadata"
+      ]
+    }
+  ]
+}

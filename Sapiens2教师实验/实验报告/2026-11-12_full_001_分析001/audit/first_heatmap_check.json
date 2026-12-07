@@ -1,0 +1,12 @@
+{
+  "original": {
+    "shape": [
+      1,
+      308,
+      256,
+      192
+    ],
+    "dtype": "float32",
+    "finite": true
+  }
+}

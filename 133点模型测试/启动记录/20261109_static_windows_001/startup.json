@@ -1,0 +1,8 @@
+{
+    "date":  "2026-11-09",
+    "state":  "complete",
+    "stage":  "static",
+    "backend":  "windows_onnx_cuda",
+    "elapsed_seconds":  6.4569179,
+    "exit_code":  0
+}

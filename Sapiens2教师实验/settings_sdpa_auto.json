@@ -1,0 +1,10 @@
+{
+  "model_id": "sapiens2-5b",
+  "model_dir": "assets/models/sapiens2-5b",
+  "data_dir": "data/cohort",
+  "dtype": "bfloat16",
+  "flip": false,
+  "sdpa_fused_only": false,
+  "cpu_threads": 4,
+  "log_every_images": 5
+}

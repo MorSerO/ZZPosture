@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-14",
+  "teachers": [
+    {
+      "teacher": "dwpose-l-384",
+      "local_start": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action run -Teacher dwpose-l-384",
+      "cloud_start": "if cd ~/pose69-training; then\n  touch launch_dwpose-l-384.log\n  nohup bash -c '\nset -e\n.venv/bin/python -u -B cloud/download_teacher.py --teacher dwpose-l-384 --hf-endpoint https://hf-mirror.com\n.venv/bin/python -u -B teacher_coop.py run --teacher dwpose-l-384\n' >> launch_dwpose-l-384.log 2>&1 &\n  tail -n 40 -f launch_dwpose-l-384.log\nfi",
+      "local_export": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action export -Teacher dwpose-l-384",
+      "cloud_export": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py export --teacher dwpose-l-384 --producer worker-b\nfi",
+      "local_import": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action import -InputFile 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\work\\exchange\\incoming\\dwpose-l-384.pose69.sqlite'",
+      "cloud_import": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py import --input work/exchange/incoming/dwpose-l-384.pose69.sqlite\nfi"
+    },
+    {
+      "teacher": "rtmw-l-384",
+      "local_start": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action run -Teacher rtmw-l-384",
+      "cloud_start": "if cd ~/pose69-training; then\n  touch launch_rtmw-l-384.log\n  nohup bash -c '\nset -e\n.venv/bin/python -u -B cloud/download_teacher.py --teacher rtmw-l-384 --hf-endpoint https://hf-mirror.com\n.venv/bin/python -u -B teacher_coop.py run --teacher rtmw-l-384\n' >> launch_rtmw-l-384.log 2>&1 &\n  tail -n 40 -f launch_rtmw-l-384.log\nfi",
+      "local_export": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action export -Teacher rtmw-l-384",
+      "cloud_export": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py export --teacher rtmw-l-384 --producer worker-b\nfi",
+      "local_import": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action import -InputFile 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\work\\exchange\\incoming\\rtmw-l-384.pose69.sqlite'",
+      "cloud_import": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py import --input work/exchange/incoming/rtmw-l-384.pose69.sqlite\nfi"
+    },
+    {
+      "teacher": "vitpose-plus-h-133",
+      "local_start": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action run -Teacher vitpose-plus-h-133",
+      "cloud_start": "if cd ~/pose69-training; then\n  touch launch_vitpose-plus-h-133.log\n  nohup bash -c '\nset -e\n.venv/bin/python -u -B cloud/download_teacher.py --teacher vitpose-plus-h-133 --hf-endpoint https://hf-mirror.com\n.venv/bin/python -u -B teacher_coop.py run --teacher vitpose-plus-h-133\n' >> launch_vitpose-plus-h-133.log 2>&1 &\n  tail -n 40 -f launch_vitpose-plus-h-133.log\nfi",
+      "local_export": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action export -Teacher vitpose-plus-h-133",
+      "cloud_export": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py export --teacher vitpose-plus-h-133 --producer worker-b\nfi",
+      "local_import": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action import -InputFile 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\work\\exchange\\incoming\\vitpose-plus-h-133.pose69.sqlite'",
+      "cloud_import": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py import --input work/exchange/incoming/vitpose-plus-h-133.pose69.sqlite\nfi"
+    },
+    {
+      "teacher": "metrabs-xl-384",
+      "local_start": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action run -Teacher metrabs-xl-384",
+      "cloud_start": "if cd ~/pose69-training; then\n  touch launch_metrabs-xl-384.log\n  nohup bash -c '\nset -e\n.venv/bin/python -u -B cloud/download_teacher.py --teacher metrabs-xl-384 --hf-endpoint https://hf-mirror.com\n.venv/bin/python -u -B teacher_coop.py run --teacher metrabs-xl-384\n' >> launch_metrabs-xl-384.log 2>&1 &\n  tail -n 40 -f launch_metrabs-xl-384.log\nfi",
+      "local_export": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action export -Teacher metrabs-xl-384",
+      "cloud_export": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py export --teacher metrabs-xl-384 --producer worker-b\nfi",
+      "local_import": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action import -InputFile 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\work\\exchange\\incoming\\metrabs-xl-384.pose69.sqlite'",
+      "cloud_import": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py import --input work/exchange/incoming/metrabs-xl-384.pose69.sqlite\nfi"
+    },
+    {
+      "teacher": "sapiens2-5b",
+      "local_start": null,
+      "cloud_start": "if cd ~/pose69-training; then\n  touch launch_sapiens2-5b.log\n  nohup bash -c '\nset -e\n.venv/bin/python -u -B cloud/download_teacher.py --teacher sapiens2-5b --hf-endpoint https://hf-mirror.com\n.venv/bin/python -u -B teacher_coop.py run --teacher sapiens2-5b\n' >> launch_sapiens2-5b.log 2>&1 &\n  tail -n 40 -f launch_sapiens2-5b.log\nfi",
+      "local_export": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action export -Teacher sapiens2-5b",
+      "cloud_export": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py export --teacher sapiens2-5b --producer worker-b\nfi",
+      "local_import": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\local_teacher.ps1' -Action import -InputFile 'D:\\Personal Documents\\2026个人项目\\本地教师标注\\work\\exchange\\incoming\\sapiens2-5b.pose69.sqlite'",
+      "cloud_import": "if cd ~/pose69-training; then\n  .venv/bin/python -B teacher_coop.py import --input work/exchange/incoming/sapiens2-5b.pose69.sqlite\nfi"
+    }
+  ]
+}

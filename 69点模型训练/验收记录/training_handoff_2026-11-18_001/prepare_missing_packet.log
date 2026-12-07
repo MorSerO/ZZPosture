@@ -1,0 +1,35 @@
+Checking dataset identity and saved teacher coordinates...
+{
+  "teachers": {
+    "dwpose-l-384": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "metrabs-xl-384": {
+      "saved": 0,
+      "expected": 331506,
+      "state": "needs_packet"
+    },
+    "rtmw-l-384": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "sapiens2-5b": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "vitpose-plus-h-133": {
+      "saved": 32,
+      "expected": 331506,
+      "state": "needs_packet"
+    }
+  },
+  "incomplete_teachers": [
+    "metrabs-xl-384",
+    "vitpose-plus-h-133"
+  ]
+}
+STUDENT HANDOFF FAILED: FileNotFoundError Place metrabs-xl-384.pose69.sqlite and metrabs-xl-384.pose69.sqlite.json in work/exchange/incoming or keep the original in work/exchange/outgoing.

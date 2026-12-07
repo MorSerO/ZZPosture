@@ -1,0 +1,33 @@
+Checking dataset identity and saved teacher coordinates...
+{
+  "teachers": {
+    "dwpose-l-384": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "metrabs-xl-384": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "rtmw-l-384": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "sapiens2-5b": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "vitpose-plus-h-133": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    }
+  },
+  "incomplete_teachers": []
+}
+STUDENT DATA READY | 5 teachers | 331506 coordinate records per teacher
+Handoff receipt: exchange\student_handoff\2026-11-18_002.json

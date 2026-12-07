@@ -1,0 +1,9 @@
+{
+  "state": "complete",
+  "date": "2026-11-09",
+  "kind": "static_models_and_random_subset",
+  "models": 8,
+  "images": 1000,
+  "subset": "数据/COCO-WholeBody/subsets/coco_wholebody_val1000_seed20261109_001",
+  "inference_run": false
+}

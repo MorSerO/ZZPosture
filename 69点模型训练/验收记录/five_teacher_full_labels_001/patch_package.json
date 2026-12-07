@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-15",
+  "file_count": 18,
+  "patch_bytes": 66969,
+  "patch_sha256": "0b7197cfbf638e7adc1d47b07c2521d0a20f29771c3ecbf53937706b958f49aa",
+  "payload": [
+    {
+      "path": "code/pose69train/teachers.py",
+      "bytes": 17638,
+      "sha256": "a6c8f530ec22618871e9630d571892511ae7897ce3ba5504d9f18908d45dcd85",
+      "accepted_before_sha256": [
+        "c86e9fa69f14a72eb348346defd0b24e191563dde37f818b9110cd7e59dd7b64",
+        "8deec06fb85d3066ff8cf6d1f1210c7a2ded564c288a97b0303f4567be98ef29"
+      ]
+    },
+    {
+      "path": "code/pose69train/teacher_io.py",
+      "bytes": 20331,
+      "sha256": "2fb81a877d982d1098e9ade62b8fff66b6a28abfc2bee723c24689ad679b5b49",
+      "accepted_before_sha256": [
+        "e603d9d6c12751f849437e37b251c422b1a0e9952b26cbf89a2bfeb86a6521fd",
+        "3d22b0e7cfbb6208a56def3d97512be7c07102dd80fd277c36522347eba8edbd"
+      ]
+    },
+    {
+      "path": "code/pose69train/cli.py",
+      "bytes": 16212,
+      "sha256": "a8c23dcc1c5ee0100cbc26d814553b39f97615714866dfcd75b87c80477e6b0f",
+      "accepted_before_sha256": [
+        "61ee2f5ed2f593badabe88c1c76404eb1ce526542608c3cb9729c680ae670002",
+        "0f2d4c0cba5cb0040b25d6cc5dac97beec29722db27081132fbf6b0e066c41dc"
+      ]
+    },
+    {
+      "path": "code/pose69train/cooperation.py",
+      "bytes": 21712,
+      "sha256": "ad7e3d08b4120e594990ae1da7633b823b0442b170d5dddb795f998d161deb44",
+      "accepted_before_sha256": [
+        "eace33c135d730be1a3d912308b67d71f2f8a8d54171b3dcef7a445d21279cae",
+        null
+      ]
+    },
+    {
+      "path": "code/pose69train/storage.py",
+      "bytes": 10696,
+      "sha256": "5f902b716cb3a6bee7e8d1f5292a9db8802fd56044964c84ae2e9354cf2c2ee3",
+      "accepted_before_sha256": [
+        "5f902b716cb3a6bee7e8d1f5292a9db8802fd56044964c84ae2e9354cf2c2ee3",
+        "c8c86e84735d9b64321835973a4a054a96b3aef4d93e9ec34cd80a8db6ecd80c"
+      ]
+    },
+    {
+      "path": "code/pose69train/image_cache.py",
+      "bytes": 1925,
+      "sha256": "91e6b239c56184573f87caaca624be6de000ec06001c399d47f644af97846233",
+      "accepted_before_sha256": [
+        "91e6b239c56184573f87caaca624be6de000ec06001c399d47f644af97846233",
+        "4fd8e78f602bc19e99d06f585d4d3796001bd15dcc1e0db8cfb569af210a8c5f"
+      ]
+    },
+    {
+      "path": "code/pose69train/teacher_protocol.py",
+      "bytes": 6993,
+      "sha256": "8f33742fab85d094d54b7954cc555d48c70b99cc65cac38212a1697e8b4b409e",
+      "accepted_before_sha256": [
+        null
+      ]
+    },
+    {
+      "path": "teacher_coop.py",
+      "bytes": 2880,
+      "sha256": "d6a4ec3f51399097b46c0f6407c5eca4f3c6099d4b531fd2128d16f5722c0cb7",
+      "accepted_before_sha256": [
+        "7e7058bcc9ce5a1f81f5905fc11ee379a34ce80ccc6ac80b6253fc4395cd9ae5",
+        null
+      ]
+    },
+    {
+      "path": "label_full_teachers.sh",
+      "bytes": 776,
+      "sha256": "65c4ac9fb2d68985664c348b4d9f18bfb369036dd777cd32779e129c3c652f1b",
+      "accepted_before_sha256": [
+        "75ce709e4bee72594d1f92b142c5970b23109c4d13e95d9f3d786d20789aceed"
+      ]
+    },
+    {
+      "path": "cloud/full_training_check.py",
+      "bytes": 10997,
+      "sha256": "731f8d8962150c8c34e189417e337010a69ff09228392b83d0a2d3f032f32c73",
+      "accepted_before_sha256": [
+        "0cebe340bbe07d040c1ee1245badea1bd9e0b01a806541893c0ef19ae19545d0"
+      ]
+    },
+    {
+      "path": "cloud/download_teacher.py",
+      "bytes": 9502,
+      "sha256": "c221f716ebf28cefb8129e3def726a3c0cba35c73fa04816eb09fc25a35d8b84",
+      "accepted_before_sha256": [
+        "b245518c55af15072e811eccda75bf9c7009c36e1ccbbe2162824ce41a5473ed"
+      ]
+    },
+    {
+      "path": "label_common_teachers.sh",
+      "bytes": 470,
+      "sha256": "c6c44a7f424b0d8d095aca4e1eeab0030c49f5e37c4a582d8c573a815b3a35cc",
+      "accepted_before_sha256": [
+        "1b9e883ebff5f39e9374948e0f7aeb709a6647ec398569d96110bd73d59911f1",
+        null
+      ]
+    },
+    {
+      "path": "schemas/teacher_plan.json",
+      "bytes": 85053,
+      "sha256": "f8624d160472beeaf8aa708f689435747f1884cac207c4597022cb0c29ed9cb2",
+      "accepted_before_sha256": [
+        "9cbcd7b8ff9698556dc5f7dd6129c5ce98265bfa8423b5caf65adaebad83e6ab"
+      ]
+    },
+    {
+      "path": "schemas/teacher_plan_v0_2_legacy.json",
+      "bytes": 70950,
+      "sha256": "0070f4695a8a38b639d79acdb7a0b406eeee69793b6198a11e2542e2fc3378ea",
+      "accepted_before_sha256": [
+        null
+      ]
+    }
+  ]
+}

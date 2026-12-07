@@ -1,0 +1,77 @@
+{
+  "packages": [
+    {
+      "package": "numpy",
+      "module": "numpy",
+      "expected": "1.26.4",
+      "installed": null,
+      "module_found": false,
+      "state": "missing"
+    },
+    {
+      "package": "Pillow",
+      "module": "PIL",
+      "expected": "13.0.0",
+      "installed": null,
+      "module_found": false,
+      "state": "missing"
+    },
+    {
+      "package": "matplotlib",
+      "module": "matplotlib",
+      "expected": "3.10.3",
+      "installed": null,
+      "module_found": false,
+      "state": "missing"
+    },
+    {
+      "package": "tensorflow",
+      "module": "tensorflow",
+      "expected": "2.21.0",
+      "installed": null,
+      "module_found": false,
+      "state": "missing"
+    }
+  ],
+  "issues": [
+    {
+      "package": "numpy",
+      "module": "numpy",
+      "expected": "1.26.4",
+      "installed": null,
+      "module_found": false,
+      "state": "missing"
+    },
+    {
+      "package": "Pillow",
+      "module": "PIL",
+      "expected": "13.0.0",
+      "installed": null,
+      "module_found": false,
+      "state": "missing"
+    },
+    {
+      "package": "matplotlib",
+      "module": "matplotlib",
+      "expected": "3.10.3",
+      "installed": null,
+      "module_found": false,
+      "state": "missing"
+    },
+    {
+      "package": "tensorflow",
+      "module": "tensorflow",
+      "expected": "2.21.0",
+      "installed": null,
+      "module_found": false,
+      "state": "missing"
+    }
+  ],
+  "cuda_dependency_check": "pending_tensorflow_installation",
+  "tensorflow_imported": false,
+  "python": "/mnt/d/conda_envs/metrabs-gpu/bin/python",
+  "python_version": "3.11.18",
+  "requirements": "/mnt/d/Personal Documents/2026个人项目/34点模型测试/实验程序/requirements-gpu.txt",
+  "gpu_execution_tested": false,
+  "state": "failed"
+}

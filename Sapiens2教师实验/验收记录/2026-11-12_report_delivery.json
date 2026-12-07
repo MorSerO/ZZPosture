@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-12",
+  "analysis_id": "2026-11-12_full_001_分析001",
+  "state": "complete",
+  "pdf_pages": 26,
+  "figures": 11,
+  "csv_tables": 10,
+  "packaged_files": 50,
+  "package_bytes": 8652598,
+  "package_sha256": "71ab923633e345c14fe3d460414f2f2fcf8e778fcd3ed433d8db1ed3038de479",
+  "report_files_sha256": {
+    "Sapiens2-5B_COCO1000实验报告.pdf": "b2ec950eb410d52b7336862eb3e88dbf6e27ff3dc549053c56345afec05f38d0",
+    "Sapiens2-5B_COCO1000实验报告.md": "4aece4992893bb167f485f2dcf6ccb7546b5003384cb72d7a2bff1143b404f39",
+    "交付说明.md": "c334b5ce304f066cf9d5b58b21cbd83c7c53ed673133c661bc9f25855a998fe8"
+  },
+  "zip_crc_passed": true,
+  "zip_all_payload_hashes_passed": true,
+  "raw_inputs_unchanged": true,
+  "new_pose_model_inference": false
+}

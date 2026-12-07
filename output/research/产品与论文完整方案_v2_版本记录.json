@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "record_date": "2026-11-07",
+  "version": "2.1",
+  "previous_document": {
+    "path": "output/research/产品与论文切入点建议.md",
+    "bytes": 18503,
+    "sha256": "27df1fb10fcd405f3f54818de9ac0bf369f54dfee8d0e8fb4d19ef7d1c2b72ba"
+  },
+  "previous_document_preserved": true,
+  "current_document": {
+    "path": "output/research/产品与论文完整方案_v2_含自定义模型训练.md",
+    "bytes": 24798,
+    "sha256": "89c33cb5191a0e12230ed1629e503133453fdae3ab8cc8b9f7e53ce30f88aea8"
+  },
+  "activity": "integrated paper and product planning; no training implementation",
+  "user_request": "Consider training a custom model after existing-model experiments and incorporate it with all prior paper directions.",
+  "changes": [
+    "Promote task-driven custom training to a candidate methodological core, with prior evaluation and reliability directions integrated.",
+    "Describe conventional fine-tuning, single/multiple teachers, task point heads, differentiable geometric supervision and their limitations.",
+    "Add matched training baselines, component ablations and model-versus-gating crossed evaluation.",
+    "Retain independent-reference, participant-level splits, change assessment, product and constrained-report evaluation.",
+    "Preserve earlier proposal, existing benchmarks and privacy requirements."
+  ],
+  "final_architecture_selected": false,
+  "final_teacher_set_selected": false,
+  "new_training_run": false,
+  "new_model_inference_run": false,
+  "new_data_collection": false,
+  "new_checkpoint_download": false,
+  "new_dependency_installation": false,
+  "notes": [
+    "Proposed training and new experiments remain unexecuted.",
+    "Prior topic proposal is retained; final architecture and teacher set remain undecided."
+  ],
+  "revised_on": "2026-11-08",
+  "revision_history": [
+    {
+      "revision": "2.1",
+      "date": "2026-11-08",
+      "previous_version": "2.0",
+      "previous_document_sha256": "c51200eeec56f4795fff4ac6f115dab9134744ff2c213f6c095e849b8ea7d15b",
+      "current_document_sha256": "89c33cb5191a0e12230ed1629e503133453fdae3ab8cc8b9f7e53ce30f88aea8",
+      "changes": [
+        "Clarified T0 as the original student checkpoint; added individual teacher and applicable inference-fusion references.",
+        "Separated training,offline teacher generation and deployment costs.",
+        "Completed technical and document consistency review."
+      ]
+    }
+  ]
+}

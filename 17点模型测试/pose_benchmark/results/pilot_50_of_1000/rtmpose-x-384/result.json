@@ -1,0 +1,182 @@
+{
+  "status": "complete",
+  "signature": "ce5dcea1226e723ce6a3fcf861a8a6d7a85a509d381387d2a761b00ead71b1d7",
+  "timestamp": "2026-10-30T10:22:17.846270Z",
+  "summary": {
+    "model_id": "rtmpose-x-384",
+    "model": "RTMPose-x 384x288",
+    "family": "rtmpose",
+    "device": "cuda",
+    "images": 50,
+    "persons": 127,
+    "labelled_keypoints": 1413,
+    "pck_bboxdiag_005_pct": 93.70134465675866,
+    "pck_bboxdiag_010_pct": 97.73531493276715,
+    "mean_error_px": 5.005381172216814,
+    "normalized_mean_error": 0.02144705265235959,
+    "mean_person_oks": 0.9138436556083156,
+    "coco_AP_pct": 85.73463888085313,
+    "coco_AP50_pct": 98.86957199656973,
+    "coco_AP75_pct": 91.19408261008954,
+    "coco_AP_medium_pct": 85.0986973692733,
+    "coco_AP_large_pct": 87.14275649073198,
+    "coco_AR_pct": 88.11023622047244,
+    "coco_AR50_pct": 99.21259842519686,
+    "coco_AR75_pct": 92.91338582677166,
+    "coco_AR_medium_pct": 86.44736842105264,
+    "coco_AR_large_pct": 90.58823529411765,
+    "mean_inference_ms": 30.68025433068809,
+    "p95_inference_ms": 31.797189990174957,
+    "mean_pose_pipeline_ms": 33.282614960225196,
+    "p95_pose_pipeline_ms": 34.601439980906434,
+    "pose_pipeline_persons_per_second": 30.04571609517649,
+    "mean_image_processing_ms": 87.03940199920908,
+    "image_read_seconds": 0.08943279989762232,
+    "loop_seconds": 4.367334700014908,
+    "visualization_seconds": 0.020869099971605465,
+    "session_load_seconds": 0.20060729997931048,
+    "warmup_seconds": 1.592045400000643,
+    "coco_eval_seconds": 0.025308500014944002,
+    "provider_probe_seconds": 0.13244659997872077,
+    "weight_MiB": 188.50357627868652,
+    "estimated_full_sample_seconds": 99.40912300591953,
+    "measured_model_wall_seconds": 6.335205399984261
+  },
+  "protocol": {
+    "image_ids": [
+      361506,
+      82715,
+      80340,
+      245026,
+      411530,
+      541773,
+      293794,
+      554156,
+      205105,
+      530820,
+      190637,
+      161875,
+      69224,
+      163057,
+      334483,
+      186042,
+      373353,
+      409211,
+      18770,
+      4765,
+      350405,
+      355817,
+      426203,
+      286523,
+      326128,
+      245448,
+      391722,
+      171382,
+      515077,
+      6460,
+      303713,
+      465836,
+      257084,
+      97924,
+      438862,
+      569972,
+      230983,
+      230819,
+      341469,
+      392722,
+      465129,
+      369541,
+      378454,
+      51610,
+      73533,
+      493286,
+      488673,
+      291619,
+      380706,
+      52507
+    ],
+    "annotation_sha256": "788e2dae83c86bd547be7fab269d6399df5671063d29a61360cdb2cc370d2b14",
+    "weight_sha256": "df0c0fa91e9870b1515dcaff741fd76cc753dcfb12786862f61b243bae81cd52",
+    "spec": {
+      "id": "rtmpose-x-384",
+      "family": "rtmpose",
+      "label": "RTMPose-x 384x288",
+      "input_size": [
+        288,
+        384
+      ],
+      "training": "Body7, 700 epochs",
+      "color": "rgb",
+      "url": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-x_simcc-body7_pt-body7_700e-384x288-71d7b7e9_20230629.zip"
+    },
+    "device": "cuda",
+    "threads": 4,
+    "warmup": 50,
+    "source_sha256": "738f40a6832500cb3bae3ec8c584c350fdeffe644c8f028aad54313b6d626c16",
+    "bbox": "GT xywh, aspect correction, padding 1.25",
+    "batch_size": 1,
+    "flip_test": false,
+    "precision": "FP32, TF32 disabled",
+    "pck": "Euclidean error <= threshold * original GT bbox diagonal; GT v>0",
+    "scoring": "mean nonnegative keypoint response, GT bbox score=1; no NMS"
+  },
+  "weight": {
+    "model": {
+      "id": "rtmpose-x-384",
+      "family": "rtmpose",
+      "label": "RTMPose-x 384x288",
+      "input_size": [
+        288,
+        384
+      ],
+      "training": "Body7, 700 epochs",
+      "color": "bgr",
+      "url": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-x_simcc-body7_pt-body7_700e-384x288-71d7b7e9_20230629.zip"
+    },
+    "source_url": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-x_simcc-body7_pt-body7_700e-384x288-71d7b7e9_20230629.zip",
+    "sha256": "df0c0fa91e9870b1515dcaff741fd76cc753dcfb12786862f61b243bae81cd52",
+    "bytes": 197660326,
+    "downloaded_at_unix": 1793355269.8848648
+  },
+  "provider_check": {
+    "profile_file": "pose_benchmark\\results\\pilot_50_of_1000\\rtmpose-x-384\\profile\\provider_2026-10-30_18-22-11_516.json",
+    "node_execution_counts": {
+      "CUDAExecutionProvider": 267,
+      "CPUExecutionProvider": 2
+    },
+    "heavy_cpu_nodes": [],
+    "color": "rgb"
+  },
+  "session_inputs": [
+    {
+      "name": "input",
+      "shape": [
+        "batch",
+        3,
+        384,
+        288
+      ],
+      "type": "tensor(float)"
+    }
+  ],
+  "session_outputs": [
+    {
+      "name": "simcc_x",
+      "shape": [
+        "batch",
+        "MatMulsimcc_x_dim_1",
+        576
+      ],
+      "type": "tensor(float)"
+    },
+    {
+      "name": "simcc_y",
+      "shape": [
+        "batch",
+        "MatMulsimcc_x_dim_1",
+        768
+      ],
+      "type": "tensor(float)"
+    }
+  ]
+}

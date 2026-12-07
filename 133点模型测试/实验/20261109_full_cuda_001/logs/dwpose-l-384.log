@@ -1,0 +1,47 @@
+{"event": "stage", "model": "dwpose-l-384", "name": "validating_dataset"}
+{"event": "stage", "model": "dwpose-l-384", "name": "loading_model"}
+{"event": "stage", "model": "dwpose-l-384", "name": "gpu_model_probe"}
+{"event": "stage", "model": "dwpose-l-384", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "dwpose-l-384", "name": "evaluating", "images": 1000, "persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 25, "total_images": 1000, "persons": 43, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 50, "total_images": 1000, "persons": 120, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 75, "total_images": 1000, "persons": 183, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 100, "total_images": 1000, "persons": 261, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 125, "total_images": 1000, "persons": 326, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 150, "total_images": 1000, "persons": 396, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 175, "total_images": 1000, "persons": 468, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 200, "total_images": 1000, "persons": 542, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 225, "total_images": 1000, "persons": 634, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 250, "total_images": 1000, "persons": 713, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 275, "total_images": 1000, "persons": 763, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 300, "total_images": 1000, "persons": 852, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 325, "total_images": 1000, "persons": 928, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 350, "total_images": 1000, "persons": 988, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 375, "total_images": 1000, "persons": 1063, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 400, "total_images": 1000, "persons": 1140, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 425, "total_images": 1000, "persons": 1208, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 450, "total_images": 1000, "persons": 1270, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 475, "total_images": 1000, "persons": 1341, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 500, "total_images": 1000, "persons": 1427, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 525, "total_images": 1000, "persons": 1472, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 550, "total_images": 1000, "persons": 1531, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 575, "total_images": 1000, "persons": 1596, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 600, "total_images": 1000, "persons": 1651, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 625, "total_images": 1000, "persons": 1710, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 650, "total_images": 1000, "persons": 1774, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 675, "total_images": 1000, "persons": 1849, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 700, "total_images": 1000, "persons": 1920, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 725, "total_images": 1000, "persons": 1996, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 750, "total_images": 1000, "persons": 2070, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 775, "total_images": 1000, "persons": 2121, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 800, "total_images": 1000, "persons": 2189, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 825, "total_images": 1000, "persons": 2262, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 850, "total_images": 1000, "persons": 2331, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 875, "total_images": 1000, "persons": 2399, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 900, "total_images": 1000, "persons": 2467, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 925, "total_images": 1000, "persons": 2544, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 950, "total_images": 1000, "persons": 2623, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 975, "total_images": 1000, "persons": 2715, "total_persons": 2803}
+{"event": "progress", "model": "dwpose-l-384", "images": 1000, "total_images": 1000, "persons": 2803, "total_persons": 2803}
+{"event": "stage", "model": "dwpose-l-384", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "dwpose-l-384"}

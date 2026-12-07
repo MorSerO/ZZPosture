@@ -1,0 +1,27 @@
+{
+  "scope": "pre-download preparation material files only",
+  "files": {
+    "README.md": "d75b0e7e1b95802b163924ca6ff137f120bfec30aeb02fe7dc644911271ec393",
+    "实验/20261108_assets_001/asset_intake.json": "719c26837c3476e4e64786eaa18f48c66f0008c83ccde9fc97931b5c4c7c7e4a",
+    "实验/20261108_assets_001/checksums.json": "8c77b23deecfd393635498ac65ea9ab779eb46285dcea369c62b3836d0d0f8e0",
+    "实验/20261108_assets_001/status.json": "016980fd9c2f0fcaf6677d57bddb3cd5f819dc7ce7cb9c05629ee8dbf39f955d",
+    "实验/20261108_assets_001/code/check_downloads.py": "c8499364f17224cbd9ed453bfbf102af82ad0f5884bb1f756c7467b24f957b68",
+    "实验/20261108_assets_001/inputs/coco_wholebody133_点位定义.json": "8886c5d3a7c8d33c396463a0444f89495affc313f35515f06f1b4d28a6e08949",
+    "实验/20261108_assets_001/inputs/下载清单.json": "61ad143cf4a93711086b5116f7de676013b9a5ec581f9d0ff6fe986b3c254cad",
+    "实验/20261108_assets_001/inputs/候选1000张图片清单.json": "4d0c88e41d497828836e87deb42241361bb021f7ad64e148fb1ec9509ad9a53b",
+    "实验/20261108_assets_001/inputs/本地数据引用.json": "f93da854e9adf037d494f94669b86f97ee28df5755092ebf55dc5da64137f6a4",
+    "工具/check_downloads.py": "c8499364f17224cbd9ed453bfbf102af82ad0f5884bb1f756c7467b24f957b68",
+    "工具/fetch_download_metadata.py": "39a0da8b0882d66e82526f3d947b47af328113e14b76484c866eb5f97f89a692",
+    "数据/COCO-WholeBody/候选1000张图片清单.json": "4d0c88e41d497828836e87deb42241361bb021f7ad64e148fb1ec9509ad9a53b",
+    "数据/COCO-WholeBody/本地数据引用.json": "f93da854e9adf037d494f94669b86f97ee28df5755092ebf55dc5da64137f6a4",
+    "文档/coco_wholebody133_点位定义.json": "8886c5d3a7c8d33c396463a0444f89495affc313f35515f06f1b4d28a6e08949",
+    "文档/下载与准备指南.md": "4043e16acd02cdc15ccbce73a5edb5a5b87c3cfed7a562fdee87d311d2aa7a13",
+    "文档/下载清单.json": "61ad143cf4a93711086b5116f7de676013b9a5ec581f9d0ff6fe986b3c254cad",
+    "文档/准备核验.json": "46d85022da0c5de9a29713a64435a19b80a09df9b419b8d09f4d10732ff5cdcd",
+    "文档/实验归档规范与记录模板.md": "cce627e96449bca5bb61a17b59daafc83c2344a95dbaa062e07e49cef05d5b11",
+    "文档/实验索引.md": "ea8887a0c39a5cf53037003fa1c65f3c9f8be89b18702a11fdb689a8e14d4d2b",
+    "文档/来源核对记录.json": "9d235d88653ce68005ad6a7c5f5a59f11529ebd17c89a840cbefaea8c2c79fdf",
+    "文档/模型调研与评测方案.md": "0d215bae79f9477773daee02408090843e822cf4378dcbe8f5d5a94d3319ffe8",
+    "文档/许可与标注入口核对.json": "558271e3f9d005e31a805c6d53fe81b28714a660532822b4c26bc0e347ddc159"
+  }
+}

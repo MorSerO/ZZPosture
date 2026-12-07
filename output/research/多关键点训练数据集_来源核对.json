@@ -1,0 +1,205 @@
+{
+  "record_id": "dense_keypoint_datasets_20261108_001",
+  "checked_date": "2026-11-08",
+  "status": "research_and_proposal_only",
+  "report": "多关键点训练数据集与自定义点集选型.md",
+  "local_dataset_downloaded": false,
+  "new_model_run": false,
+  "training_started": false,
+  "counts_independently_audited": false,
+  "notes": [
+    "规模来自作者资料；图像数、帧数、人体实例数与参与者数分开使用。",
+    "未下载完整标注统计实际可用样本；可访问的说明不等于所有数据文件均已下载验收。",
+    "当前COCO1000和GPA1000继续作为既有评测；本次不改变其角色。",
+    "不保存外部页面的作者单位、账号背景或环境推断。",
+    "部分论文PDF直接访问失败，相关事实使用已读取的作者仓库、论文HTML或摘要核对；不声称已保存并逐页阅读全部PDF。"
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "COCO-WholeBody official README",
+      "url": "https://github.com/jin-s13/COCO-WholeBody",
+      "access": "official_repository_read",
+      "findings": [
+        "COCO2017扩展，同训练/验证划分；133=17+6+68+42。",
+        "概览表约250K人体实例；该概览的200K图不作为train2017可用训练图数。",
+        "下载分训练/验证扩展标注与COCO图像。"
+      ],
+      "limits": [
+        "逐点有效标注量未统计。",
+        "使用条件按仓库说明保留，图像条件另核对。"
+      ]
+    },
+    {
+      "id": "S02",
+      "title": "Halpe FullBody official README",
+      "url": "https://github.com/Fang-Haoshu/Halpe-FullBody",
+      "access": "official_repository_read",
+      "findings": [
+        "136=26身体/足+68脸+42手；包含Head、Neck、Hip中心。",
+        "训练图像来自HICO-DET，验证图像来自COCO。"
+      ],
+      "limits": [
+        "约43K图/50K人体的概览规模还参照S01对比表；非本地计数。",
+        "Head/Neck/Hip中心不等同本项目未验证的骨性标志。"
+      ]
+    },
+    {
+      "id": "S03",
+      "title": "DWPose paper, section 4.1",
+      "url": "https://arxiv.org/html/2307.15880v2",
+      "access": "primary_paper_html_read",
+      "findings": [
+        "COCO使用约118K训练图、5K验证图。",
+        "UBody超过1M帧、15场景；133二维点及SMPL-X参数。",
+        "原始UBody主要面向3D，二维标注有效性需审查；DWPose按每10帧选帧。"
+      ],
+      "limits": [
+        "百万帧不代表百万独立人物；最终需按人物/视频划分。"
+      ]
+    },
+    {
+      "id": "S04",
+      "title": "OSX official README and UBody access",
+      "url": "https://github.com/IDEA-Research/OSX",
+      "access": "official_repository_read",
+      "findings": [
+        "提供UBody申请及视频转换操作入口。",
+        "模型派生投影点表与COCO133表示需要明确转换，不按下标猜测。"
+      ],
+      "limits": [
+        "未申请访问；未核对具体下载包的字段和版本。",
+        "SMPL-X拟合不当独立实测3D真值。"
+      ]
+    },
+    {
+      "id": "S05",
+      "title": "H3WB official repository",
+      "url": "https://github.com/wholebody3d/wholebody3d",
+      "access": "official_repository_read",
+      "findings": [
+        "100K图像、COCO-WholeBody133布局；任务训练文件80K样本。",
+        "标注和Human3.6M图像分别取得；有数据准备脚本。",
+        "仓库列出用于构建扩展标注的模型。"
+      ],
+      "limits": [
+        "原始图像需按Human3.6M条件取得；任务和测试版本有区别。"
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "H3WB primary paper",
+      "url": "https://arxiv.org/abs/2211.15692",
+      "access": "primary_abstract_read",
+      "findings": [
+        "133点、100K图像；扩展参考通过多视角流程获得。"
+      ],
+      "limits": [
+        "不将133点全部称直接动捕测得。"
+      ]
+    },
+    {
+      "id": "S07",
+      "title": "MoVi primary paper",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0253157",
+      "access": "primary_paper_html_read",
+      "findings": [
+        "90名参与者，20预定动作+1自选动作；约17小时视频、9小时光学动捕。",
+        "F轮67标记，S1/S2为12光学标记；五轮采集方式不同。"
+      ],
+      "limits": [
+        "全库时长不等于完整67点已配对视频时长；相机标定和同步需逐源核对。"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "PosePile BML-MoVi processing",
+      "url": "https://github.com/isarandi/posepile/blob/main/src/posepile/ds/bml_movi/main.py",
+      "access": "previous_project_verified_source_reused",
+      "findings": [
+        "87点表示含67标记与20虚拟关节，存在骨盆和躯干候选点名。"
+      ],
+      "limits": [
+        "复用既有调研核对，不视为本次下载或运行该处理程序。",
+        "backneck与C7定义仍未确认。"
+      ]
+    },
+    {
+      "id": "S09",
+      "title": "MoVi official toolbox",
+      "url": "https://github.com/saeed1262/MoVi-Toolbox",
+      "access": "official_entry_reference",
+      "findings": [
+        "数据说明、配套处理与原始获取入口。"
+      ],
+      "limits": [
+        "本次未获取全库。"
+      ]
+    },
+    {
+      "id": "S10",
+      "title": "TRB author repository",
+      "url": "https://github.com/kennymckormick/Triplet-Representation-of-human-Body",
+      "access": "official_repository_read",
+      "findings": [
+        "公开MPII训练/验证轮廓补充JSON。",
+        "按图片名与人体中心对齐原MPII。",
+        "骨架与轮廓是不同参考类型。"
+      ],
+      "limits": [
+        "实际有效配对量未统计；不将MPII整库计数当TRB有效训练量。"
+      ]
+    },
+    {
+      "id": "S11",
+      "title": "MMPose MPII-TRB layout",
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/configs/_base_/datasets/mpii_trb.py",
+      "access": "official_implementation_read",
+      "findings": [
+        "用于核对MPII-TRB的40点表示；最终训练仍需锁定具体配置。"
+      ],
+      "limits": [
+        "本轮未安装或运行MMPose训练。"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "BEDLAM official website",
+      "url": "https://bedlam.is.tue.mpg.de/",
+      "access": "official_website_read",
+      "findings": [
+        "10450序列，30帧/秒，1280x720；有6帧/秒论文版本。",
+        "合成RGB及SMPL-X身体参考；图像、相机与模型参考须配套。",
+        "数据访问需注册并遵守作者条件。"
+      ],
+      "limits": [
+        "未下载；不估算未核对的总容量或总帧数。",
+        "模型网格点不等于解剖关节真值。"
+      ]
+    },
+    {
+      "id": "S13",
+      "title": "Sapiens official repository",
+      "url": "https://github.com/facebookresearch/sapiens",
+      "access": "official_repository_read",
+      "findings": [
+        "存在308点姿态模型相关资产。"
+      ],
+      "limits": [
+        "本轮未核实完整308点训练集公开下载入口；模型发布不能作为原始训练集开放的证据。"
+      ]
+    },
+    {
+      "id": "S14",
+      "title": "DWPose official repository",
+      "url": "https://github.com/IDEA-Research/DWPose",
+      "access": "official_repository_read",
+      "findings": [
+        "提供COCO与UBody训练准备流程，可参考蒸馏与二维标注转换。"
+      ],
+      "limits": [
+        "既有论文结果不视为本项目自定义点模型的实测性能。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-09",
+  "state": "static_assets_and_random_subset_verified",
+  "images": 1000,
+  "evaluable_persons": 2803,
+  "retained_annotations": 4250,
+  "valid_reference_points": 139400,
+  "valid_points_by_part": {
+    "body": 31240,
+    "foot": 6185,
+    "face": 63205,
+    "lefthand": 17968,
+    "righthand": 20802
+  },
+  "sampling_reproduced": true,
+  "image_and_subset_hashes_verified": true,
+  "source_images_unchanged": true,
+  "all_subset_annotation_records_match_full_source": true,
+  "subset_manifest_sha256": "fab5730ec75e75e2517b3351c00e90afceed931f08cac859d6d8bf80ad91e540",
+  "subset_annotation_sha256": "c1df7360dbab5e580b6a477916bbd93d0e760ed9edcf7adbafb5bffe8ab3ddca",
+  "full_annotation_sha256": "bbeef51dd24d15165e71677c0094b139d7a155e3f2e2792c72d6af9ca8987442",
+  "model_index_sha256": "ba9def1c0919ce67cbffae1ad827eb5f9ab06b36bf3756470f7911889c864715",
+  "models": 8,
+  "prepared_model_files_verified": 413,
+  "h_external_files": 393,
+  "metadata_reader_crosschecked": true,
+  "inference_run": false,
+  "gpu_execution_verified": false
+}

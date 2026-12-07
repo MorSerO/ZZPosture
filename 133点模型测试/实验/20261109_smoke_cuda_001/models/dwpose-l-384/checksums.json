@@ -1,0 +1,21 @@
+{
+  "acceptance.json": "873903e9658e8dafa608c67725fcf38b2684fb1a0405fab96c935d504f3096c5",
+  "first_sample_responses.npz": "e44625e1677f24f8218518ca3687d7cd18754937434c183da4ea5adc017aabe5",
+  "interface.json": "e2905c55b555ada740c3e80bf820be3570bfc42730bb32733ce4c1abbee28a88",
+  "official_ap.csv": "6921db4fa92dc9235bed0fdca256f4584610d65de1fc44346fddf557d528c1e3",
+  "official_eval.txt": "6b5e826f7b754c3a47d6a4a397b10caf9a24b0ab19a4f469051bc8816d5d70b2",
+  "per_body_part.csv": "95ee41e431135d7b89c00529ce30b809056f7b152b9605f2148ff397a20d50a3",
+  "per_instance.csv": "21e8586759302f8a905ac090dd77ccd023ff83f6f84709fe86ed040cfc08f9a1",
+  "per_joint.csv": "87ced946202ea5a26bdc186bf63965a560274472512a3e787be5a5696c973d48",
+  "predictions.jsonl": "4e175a6844fa4bee510d46d40127d49e6caed72d230a0cd4425592290d0cec3b",
+  "predictions.npz": "50f204af8c17f426601af90d82f8c35c0217ce8db0d05555b4c1ba1cd7e6dd21",
+  "predictions.wholebody.json": "2f2d82323747795ed6bab1b7c45103515d25d960cce6d523db995152d804839f",
+  "result.json": "f8e58f2f32a2d1893ffc58530c5dc0785805e815ba489eeae8c9fe77684215d5",
+  "status.json": "a7979a7a0efe1a4258892ce84b83fd4bc7d43c8b6390bcf6dba79670b5fac4f9",
+  "profile/acceptance.json": "2e3f122968d9948d9aa2e55bbd7a1500ab1483af56b9316084ff3739dd2e7c24",
+  "profile/trace.json": "34fc6b73a15b03ab6eaf164552d78b912797a6a7b4a990bda64e4e9cd5b1266c",
+  "visualizations/000000050326.jpg": "85faa2e8b1b2918b8166cda660fda3ae12f428d5053e5bd89fdf694c91cb743a",
+  "visualizations/000000210789.jpg": "40eb629891e6c564906b889c8bdf12c312e4f582cbdab1c2ae6ccfc75ab42b7e",
+  "visualizations/000000339823.jpg": "6c5b30a3556bed9d4ca691ade71103b4b2ebd98ee8c477c779ea9783c9808834",
+  "visualizations/000000562229.jpg": "6f066ebb6835be13360130ca17278157cf4c75fc16f1d1d60aec3fb0676ab7ae"
+}

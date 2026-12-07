@@ -1,0 +1,19 @@
+{
+  "path": "数据/COCO-WholeBody/annotations/coco_wholebody_val_v1.0.json",
+  "mode": "downloaded_metadata_minimized",
+  "source_bytes": 132970317,
+  "source_sha256": "f8272e9c12f3a42457033ebc75da1167546edf1be5e2ffaf586d6ee97541ff6e",
+  "bytes": 89650652,
+  "retained_sha256": "ab3d564dff69b8349afef56cfd739ce3eb8f55c1d03483506e5ce68b3e0c9117",
+  "image_metadata_fields_retained": [
+    "file_name",
+    "height",
+    "id",
+    "license",
+    "width"
+  ],
+  "pose_annotation_records_unchanged": true,
+  "images": 5000,
+  "annotations": 11004,
+  "date": "2026-11-09"
+}

@@ -1,0 +1,9 @@
+{"event": "stage", "model": "dwpose-l-384", "name": "validating_dataset"}
+{"event": "stage", "model": "dwpose-l-384", "name": "loading_model"}
+{"event": "stage", "model": "dwpose-l-384", "name": "gpu_model_probe"}
+{"event": "stage", "model": "dwpose-l-384", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "dwpose-l-384", "name": "evaluating", "images": 50, "persons": 120}
+{"event": "progress", "model": "dwpose-l-384", "images": 25, "total_images": 50, "persons": 43, "total_persons": 120}
+{"event": "progress", "model": "dwpose-l-384", "images": 50, "total_images": 50, "persons": 120, "total_persons": 120}
+{"event": "stage", "model": "dwpose-l-384", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "dwpose-l-384"}

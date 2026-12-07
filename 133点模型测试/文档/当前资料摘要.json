@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-09",
+  "scope": "current documentation and metadata only",
+  "files": {
+    "文档/coco_wholebody133_点位定义.json": "8886c5d3a7c8d33c396463a0444f89495affc313f35515f06f1b4d28a6e08949",
+    "文档/下载与准备指南.md": "38c15251437a94bedc7fa3ef601d279662a671722e25204e3ccab647744d8cdb",
+    "文档/下载与子集验收.json": "26fc4cfb0a13f58f0a7d6f67e3a7980896ecca463ab81fdfa72dd04819a481f5",
+    "文档/下载清单.json": "f3e8b7acba083f53cd5e563cd093fcf2ead154e6a141d0a801ea383559465772",
+    "文档/准备文件摘要.json": "89d1adc104cc1ead23b231b2de44fcfb5ebc1ac6e28b0d72f7f96835cfbb2d86",
+    "文档/准备核验.json": "fc4918f8c257f0f22685720792ccaed5c2f2ebbdff86a6abb87e58074c7825bf",
+    "文档/实验归档规范与记录模板.md": "cce627e96449bca5bb61a17b59daafc83c2344a95dbaa062e07e49cef05d5b11",
+    "文档/实验索引.md": "4925358a9f7358a0abb1be841cfcddfa24f83b17d5edf71bfcdbd48bfbdaa82d",
+    "文档/来源核对记录.json": "9d235d88653ce68005ad6a7c5f5a59f11529ebd17c89a840cbefaea8c2c79fdf",
+    "文档/模型调研与评测方案.md": "0c2013534d075c6926ad36d3b212936b37dc2e5ae070387b2c0ec10304256627",
+    "文档/许可与标注入口核对.json": "558271e3f9d005e31a805c6d53fe81b28714a660532822b4c26bc0e347ddc159",
+    "文档/资源交付清单.json": "f4cc50d7b98ac96a696a5002af2544d5afc0fb73c1d16426444cf86972724667"
+  }
+}

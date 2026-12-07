@@ -1,0 +1,10 @@
+{
+  "state": "complete",
+  "date": "2026-11-09",
+  "kind": "asset_acquisition",
+  "verified_files": 401,
+  "expected_files": 401,
+  "failures": [],
+  "elapsed_seconds": 202.12595409999994,
+  "model_inference_run": false
+}

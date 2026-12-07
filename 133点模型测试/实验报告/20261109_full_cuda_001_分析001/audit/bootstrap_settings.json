@@ -1,0 +1,13 @@
+{
+  "unit": "image cluster with all its persons and GT-valid points",
+  "repetitions": 2000,
+  "seed": 20261109,
+  "method": "multinomial image counts; paired resamples across models; percentile 95% intervals",
+  "scope": [
+    "wholebody PCK05",
+    "body17 PCK05",
+    "no_face65 PCK05"
+  ],
+  "ap_or_speed_ci": false,
+  "multiple_comparison_adjustment": false
+}

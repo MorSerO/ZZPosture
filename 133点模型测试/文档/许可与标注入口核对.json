@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-08",
+  "licenses": [
+    {
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/LICENSE",
+      "sha": "b712427afe4978c6084580f113cdc87f77564fd9",
+      "license": "Apache-2.0"
+    },
+    {
+      "url": "https://github.com/IDEA-Research/DWPose/blob/onnx/LICENSE",
+      "sha": "0e17d022a3705dac823b1ec6d05349b0d7405202",
+      "license": "Apache-2.0"
+    },
+    {
+      "url": "https://github.com/ViTAE-Transformer/ViTPose/blob/main/LICENSE",
+      "sha": "b712427afe4978c6084580f113cdc87f77564fd9",
+      "license": "Apache-2.0"
+    },
+    {
+      "url": "https://github.com/JunkyByte/easy_ViTPose/blob/main/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "license": "Apache-2.0"
+    }
+  ],
+  "annotations": {
+    "url": "https://drive.google.com/file/d/1N6VgwKnj8DeyGXCvp1eYgNbRmw6jdfrb/view",
+    "observed_http_status": 200,
+    "observed_title": "coco_wholebody_val_v1.0.json - Google Drive",
+    "scope": "browser HTML title only; JSON not downloaded"
+  }
+}

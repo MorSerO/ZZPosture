@@ -1,0 +1,66 @@
+[
+  {
+    "model_id": "dwpose-m-256",
+    "predictions": 2803,
+    "all_numeric_checks": "passed",
+    "ap_groups_recomputed": 6,
+    "weight_files_verified": 4,
+    "gpu_verified": true
+  },
+  {
+    "model_id": "dwpose-l-384",
+    "predictions": 2803,
+    "all_numeric_checks": "passed",
+    "ap_groups_recomputed": 6,
+    "weight_files_verified": 4,
+    "gpu_verified": true
+  },
+  {
+    "model_id": "rtmw-l-256",
+    "predictions": 2803,
+    "all_numeric_checks": "passed",
+    "ap_groups_recomputed": 6,
+    "weight_files_verified": 4,
+    "gpu_verified": true
+  },
+  {
+    "model_id": "rtmw-l-384",
+    "predictions": 2803,
+    "all_numeric_checks": "passed",
+    "ap_groups_recomputed": 6,
+    "weight_files_verified": 4,
+    "gpu_verified": true
+  },
+  {
+    "model_id": "vitpose-plus-s-133",
+    "predictions": 2803,
+    "all_numeric_checks": "passed",
+    "ap_groups_recomputed": 6,
+    "weight_files_verified": 1,
+    "gpu_verified": true
+  },
+  {
+    "model_id": "vitpose-plus-b-133",
+    "predictions": 2803,
+    "all_numeric_checks": "passed",
+    "ap_groups_recomputed": 6,
+    "weight_files_verified": 1,
+    "gpu_verified": true
+  },
+  {
+    "model_id": "vitpose-plus-l-133",
+    "predictions": 2803,
+    "all_numeric_checks": "passed",
+    "ap_groups_recomputed": 6,
+    "weight_files_verified": 1,
+    "gpu_verified": true
+  },
+  {
+    "model_id": "vitpose-plus-h-133",
+    "predictions": 2803,
+    "all_numeric_checks": "passed",
+    "ap_groups_recomputed": 6,
+    "weight_files_verified": 394,
+    "gpu_verified": true
+  }
+]

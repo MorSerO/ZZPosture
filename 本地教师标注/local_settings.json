@@ -1,0 +1,4 @@
+{
+  "wsl_python": "/mnt/d/conda_envs/metrabs-gpu/bin/python",
+  "worker_id": "worker-a"
+}

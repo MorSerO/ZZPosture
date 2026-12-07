@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-08",
+  "state": "passed",
+  "pdf_pages": 21,
+  "custom_fonts_embedded": {
+    "/AAAAAA+MicrosoftYaHei-0": true,
+    "/AAAAAB+MicrosoftYaHei-0": true,
+    "/AAAAAC+MicrosoftYaHei-0": true,
+    "/AAAAAA+MicrosoftYaHei-Bold-0": true,
+    "/AAAAAB+MicrosoftYaHei-Bold-0": true
+  },
+  "text_outside_bounds": 0,
+  "markdown_images_checked": 9,
+  "tables": {
+    "models_accuracy_speed.csv": 4,
+    "body_parts_all_metrics.csv": 40,
+    "joints_all_metrics.csv": 136,
+    "camera_groups.csv": 20,
+    "paired_comparisons.csv": 6,
+    "pck_curves.csv": 1208,
+    "body_parts_pck05_wide.csv": 10,
+    "joints_pck05_wide.csv": 34
+  },
+  "rendered_pages": 21,
+  "visual_review_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "focused_review_pages": [
+    1,
+    14,
+    16,
+    18,
+    20
+  ],
+  "layout_defects_found": 0,
+  "original_run_unchanged": true,
+  "model_inference_rerun": false
+}

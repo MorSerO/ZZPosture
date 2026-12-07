@@ -1,0 +1,55 @@
+"""Verify known source upgrades and the explicit full-to-quick validation transition."""
+from pathlib import Path
+import re
+
+from .common import ROOT, digest, read, save, sha, workspace
+from .val_profile import quick_validation
+
+
+def snapshot_hashes(run):
+    code = run / 'code'
+    return {p.relative_to(code).as_posix(): sha(p) for p in sorted(code.rglob('*.py')) if '__pycache__' not in p.parts}
+
+
+def resume_input_upgrade(restored, signature_values, config, run_dir):
+    old_source = restored.get('source_signature')
+    variant, stage = signature_values['variant'], signature_values['stage']
+    old_run = restored.get('run_id', '')
+    if not isinstance(old_run, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}_' + re.escape(variant + '_' + stage) + r'_\d+', old_run):
+        return False
+    if not old_source:
+        return False
+    try:
+        epoch_manifest = ROOT / 'cloud/epoch_validation_sources.json'
+        quick_manifest = ROOT / 'cloud/quick_validation_sources.json'
+        if quick_manifest.is_file():
+            protocol = read(quick_manifest)
+        else:
+            protocol = read(epoch_manifest) if epoch_manifest.is_file() else read(ROOT / 'cloud/student_speed_sources.json')
+        accepted = protocol.get('accepted_from', [protocol.get('old_source')])
+        if old_source not in (*accepted, protocol['new_source']) or signature_values['source'] != protocol['new_source']:
+            return False
+        if digest(snapshot_hashes(run_dir)) != protocol['new_source']:
+            return False
+        previous = workspace(config, 'runs', '_test' if signature_values['tiny'] else variant, old_run)
+        request = read(previous / 'request.json')
+        if request['source_signature'] != old_source or digest(snapshot_hashes(previous)) != old_source:
+            return False
+        prior_config = request['config']
+        previous_limit = prior_config.get('validation_samples',1024)
+        changed = previous_limit != signature_values['validation_samples'] or quick_validation(prior_config) != quick_validation(config)
+        if changed and (not quick_manifest.is_file() or not quick_validation(config) or previous_limit is not None):
+            return False
+        original = {**signature_values,'source':old_source,'validation_samples':previous_limit}
+        if not quick_validation(prior_config):original.pop('epoch_validation_profile',None)
+        if digest(original) != restored['signature']:
+            return False
+    except (ValueError, OSError, KeyError, TypeError):
+        return False
+    proof = {'previous_run': old_run, 'previous_source': old_source,
+         'current_source': signature_values['source'], 'checkpoint_step': restored['global_step'],
+         'training_settings_matched': True, 'previous_source_snapshot_verified': True,
+         'validation_profile_changed': changed, 'previous_validation_samples': previous_limit,
+         'validation_samples': signature_values['validation_samples']}
+    save(run_dir / 'input_upgrade_resume.json', proof)
+    return proof

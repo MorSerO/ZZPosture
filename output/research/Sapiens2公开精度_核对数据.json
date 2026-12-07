@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-12",
+  "status": "published_results_only_not_local_inference",
+  "paper_source": "https://arxiv.org/html/2604.21681v1",
+  "paper_table": "Table 3; Appendix A.2 and Table 8 checked",
+  "paper_results": [
+    {
+      "model": "ViTPose+-L",
+      "input_hw": [
+        256,
+        192
+      ],
+      "mAP": 47.8,
+      "mAR": 53.6
+    },
+    {
+      "model": "ViTPose+-H",
+      "input_hw": [
+        256,
+        192
+      ],
+      "mAP": 48.3,
+      "mAR": 54.1
+    },
+    {
+      "model": "DWPose-M",
+      "input_hw": [
+        256,
+        192
+      ],
+      "mAP": 60.6,
+      "mAR": 67.4
+    },
+    {
+      "model": "DWPose-L",
+      "input_hw": [
+        384,
+        288
+      ],
+      "mAP": 66.5,
+      "mAR": 72.8
+    },
+    {
+      "model": "RTMW-L",
+      "input_hw": [
+        384,
+        288
+      ],
+      "mAP": 70.1,
+      "mAR": 75.9
+    },
+    {
+      "model": "RTMW-X",
+      "input_hw": [
+        384,
+        288
+      ],
+      "mAP": 70.2,
+      "mAR": 76.1
+    },
+    {
+      "model": "Sapiens2-0.4B",
+      "input_hw": [
+        1024,
+        768
+      ],
+      "mAP": 76.9,
+      "mAR": 81.3
+    },
+    {
+      "model": "Sapiens2-0.8B",
+      "input_hw": [
+        1024,
+        768
+      ],
+      "mAP": 79.4,
+      "mAR": 83.1
+    },
+    {
+      "model": "Sapiens2-1B",
+      "input_hw": [
+        1024,
+        768
+      ],
+      "mAP": 80.4,
+      "mAR": 84.0
+    },
+    {
+      "model": "Sapiens2-5B",
+      "input_hw": [
+        1024,
+        768
+      ],
+      "mAP": 82.3,
+      "mAR": 85.3
+    }
+  ],
+  "within_paper_ap_differences_vs_rtmw_l": {
+    "Sapiens2-0.4B": 6.8,
+    "Sapiens2-0.8B": 9.3,
+    "Sapiens2-1B": 10.3,
+    "Sapiens2-5B": 12.2
+  },
+  "paper_protocol": {
+    "keypoints": 308,
+    "main_text_images": 11000,
+    "appendix_caption_images": 10000,
+    "image_count_wording_consistent": false,
+    "flip_test": true,
+    "appendix_box_type": "ground truth",
+    "baselines_retrained_on_new_keypoints": "authors statement"
+  },
+  "local_source": "133点模型测试/实验报告/20261109_full_cuda_001_分析001/tables/models_accuracy_speed.csv",
+  "local_source_sha256": "043fad79bb58661c52ff3d10be9bc0cebac4ef8e801bec4ed966655bce669ab4",
+  "local_results": [
+    {
+      "model_id": "dwpose-m-256",
+      "pck_bboxdiag_005_pct": "93.74748923959828",
+      "wholebody_AP_pct": "62.886498767021294",
+      "body_AP_pct": "73.84077607477431",
+      "foot_AP_pct": "72.09519714795721",
+      "face_AP_pct": "85.74961573045414",
+      "lefthand_AP_pct": "56.9252483857986",
+      "righthand_AP_pct": "53.46536900040286"
+    },
+    {
+      "model_id": "dwpose-l-384",
+      "pck_bboxdiag_005_pct": "94.88737446197992",
+      "wholebody_AP_pct": "69.49126111261744",
+      "body_AP_pct": "77.41723222706666",
+      "foot_AP_pct": "77.60731256130713",
+      "face_AP_pct": "91.69336141192662",
+      "lefthand_AP_pct": "66.82675762218007",
+      "righthand_AP_pct": "62.31004379978147"
+    },
+    {
+      "model_id": "rtmw-l-256",
+      "pck_bboxdiag_005_pct": "95.18292682926828",
+      "wholebody_AP_pct": "68.88972994363634",
+      "body_AP_pct": "79.03652772021171",
+      "foot_AP_pct": "82.5908744909595",
+      "face_AP_pct": "87.02107040507835",
+      "lefthand_AP_pct": "65.2360649722341",
+      "righthand_AP_pct": "61.12145839343639"
+    },
+    {
+      "model_id": "rtmw-l-384",
+      "pck_bboxdiag_005_pct": "95.7403156384505",
+      "wholebody_AP_pct": "73.64983057266944",
+      "body_AP_pct": "81.27812815452648",
+      "foot_AP_pct": "85.81593614522491",
+      "face_AP_pct": "91.36117605235964",
+      "lefthand_AP_pct": "72.40033153897681",
+      "righthand_AP_pct": "67.32333536617534"
+    },
+    {
+      "model_id": "vitpose-plus-s-133",
+      "pck_bboxdiag_005_pct": "94.56025824964132",
+      "wholebody_AP_pct": "56.121783979707395",
+      "body_AP_pct": "76.60233802013549",
+      "foot_AP_pct": "78.53386333515124",
+      "face_AP_pct": "60.38476267424745",
+      "lefthand_AP_pct": "47.77224740261774",
+      "righthand_AP_pct": "45.32711597408336"
+    },
+    {
+      "model_id": "vitpose-plus-b-133",
+      "pck_bboxdiag_005_pct": "95.3271162123386",
+      "wholebody_AP_pct": "59.94125739588178",
+      "body_AP_pct": "78.38926012981516",
+      "foot_AP_pct": "80.74684037417612",
+      "face_AP_pct": "64.75430793023372",
+      "lefthand_AP_pct": "52.612013482992126",
+      "righthand_AP_pct": "50.17263443962817"
+    },
+    {
+      "model_id": "vitpose-plus-l-133",
+      "pck_bboxdiag_005_pct": "95.88952654232425",
+      "wholebody_AP_pct": "63.94095588365052",
+      "body_AP_pct": "80.82088742766962",
+      "foot_AP_pct": "83.36142295220732",
+      "face_AP_pct": "69.07526734149083",
+      "lefthand_AP_pct": "58.39794959609299",
+      "righthand_AP_pct": "55.312956629951906"
+    },
+    {
+      "model_id": "vitpose-plus-h-133",
+      "pck_bboxdiag_005_pct": "96.01219512195122",
+      "wholebody_AP_pct": "63.999313172591044",
+      "body_AP_pct": "80.89896219862123",
+      "foot_AP_pct": "84.73507264293308",
+      "face_AP_pct": "67.34725322443579",
+      "lefthand_AP_pct": "57.771724146965134",
+      "righthand_AP_pct": "55.23288590372093"
+    }
+  ],
+  "local_protocol": {
+    "images": 1000,
+    "persons": 2803,
+    "keypoints": 133,
+    "dataset": "COCO-WholeBody v1.0 validation subset",
+    "flip_test": false,
+    "box_type": "ground truth",
+    "backend": "ONNX Runtime",
+    "precision": "FP32"
+  },
+  "direct_cross_benchmark_ranking_valid": false,
+  "local_sapiens2_results_found": false,
+  "known_source_wording_differences": [
+    "Main table 11K vs appendix table 10K",
+    "Paper face count 243 vs repository grouping after tooth removal 238"
+  ],
+  "pdf_visual_check_performed": false,
+  "new_model_inference_run": false,
+  "new_weights_downloaded": false,
+  "training_run": false,
+  "sealed_experiments_modified": false,
+  "document_sha256": "bfc2320d2a42d0aaeddb3d11856660c7f3a31423ede7c0ba05489d4c2084a0b3"
+}

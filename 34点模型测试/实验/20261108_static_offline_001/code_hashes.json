@@ -1,0 +1,17 @@
+{
+  "l_static_quick.json": "80c42676e4389d516af5e231ae4ba67b3a7fe78a7301a33a7da77404c46fec14",
+  "models.json": "a9b660610d1009eda480c99c1039eef84b03fa1871e01a4bafcb367f71e43308",
+  "model_inventory.json": "02b7128dc6dd6529bb06802657cda7512fa95bd4eeb8ca8f0adb5480410d47a5",
+  "requirements-base.txt": "766a6ca5cfe176c448f2da725bbf4950d3ca6f5d7ca741d0d6f605e9c396174c",
+  "requirements-cpu.txt": "f8f147162d9ff5cad914197ceb80f7baa4b8ccc79a404784a6f9e24ee6a53aa4",
+  "requirements-gpu.txt": "b572562a111a98e122c0a37d9f5a8eb126474463c098c1bfcb0f588fb31d51e6",
+  "metrabs_bench/benchmark.py": "bd97a9ce9f38684bafeb04ee899940637efa427057c80997593c521901ec35ba",
+  "metrabs_bench/check_runtime.py": "84e12215b85b262748311670f95b9dcc86cc926d2d938b396d5a975caab8c9bd",
+  "metrabs_bench/data_metrics.py": "0971962fb7de7e7c26ac43d04b19765f21e31fd04c11e9eb39c2035c8407fe35",
+  "metrabs_bench/io_utils.py": "b9fc61017dc8dd7eba2828971569c2c7c85ce9223b90c96fc59145f98e0efbd1",
+  "metrabs_bench/runtime.py": "d4474f4b60b1dea5132ef3813557acc61f2f2e1115e372ebfc6e9d5d56f9c4b6",
+  "metrabs_bench/worker.py": "3cf0ad53593a4147edc51e6c6fbc7dbbea03279ce86e1816ca0fdf4028b10ec8",
+  "metrabs_bench/__init__.py": "eb4b718b455825f7e73639ba2848acb4630a38a0490f5f35b87d22cb659fd06b",
+  "tests/test_data_metrics.py": "b14fedc51cfdf57cb83634b303faf805854dd1284034e919b7f8704c27087324",
+  "tests/test_io_runtime.py": "d72748d787f7e9dbb4b207bbb638e2a920d7e8329828a999c234cb9ef1ad4198"
+}

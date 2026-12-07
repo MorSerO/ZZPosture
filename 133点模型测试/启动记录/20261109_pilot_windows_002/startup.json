@@ -1,0 +1,8 @@
+{
+    "date":  "2026-11-09",
+    "state":  "complete",
+    "stage":  "pilot",
+    "backend":  "windows_onnx_cuda",
+    "elapsed_seconds":  73.8028317,
+    "exit_code":  0
+}

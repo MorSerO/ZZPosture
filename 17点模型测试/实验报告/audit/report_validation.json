@@ -1,0 +1,37 @@
+{
+  "pages": 16,
+  "pdf_page_images_visually_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "figure_count": 6,
+  "markdown_figure_paths_valid": true,
+  "chinese_fonts": {
+    "/Helvetica": false,
+    "/AAAAAA+MicrosoftYaHei-0": true,
+    "/AAAAAB+MicrosoftYaHei-0": true,
+    "/AAAAAC+MicrosoftYaHei-0": true,
+    "/AAAAAA+MicrosoftYaHei-Bold-0": true,
+    "/AAAAAB+MicrosoftYaHei-Bold-0": true
+  },
+  "original_summary_sha256_unchanged": true,
+  "model_count": 11,
+  "all_full_run_audits_passed": true,
+  "pdf_bytes": 2324193,
+  "markdown_bytes": 25181,
+  "pdf_sha256": "657838f0b77244c06b69aa89322f84c0f152d690fbd0c2eef6afb1a3d038c253"
+}

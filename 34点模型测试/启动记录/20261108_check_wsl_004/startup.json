@@ -1,0 +1,9 @@
+{
+    "date":  "2026-11-08",
+    "state":  "complete",
+    "stage":  "check",
+    "backend":  "wsl",
+    "device":  "gpu",
+    "elapsed_seconds":  78.2448615,
+    "exit_code":  0
+}

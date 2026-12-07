@@ -1,0 +1,19 @@
+{
+  "cleanup_plan.json": "38d75158be7bcf3aec5565bc9cd94464d923deee2e92669d684ac6b0fe5a6bf5",
+  "cleanup_result.json": "990c52ea6af0962bb3f7ffa0a77d80dcc2908144a3a2e731465502b67579093a",
+  "previous_delivery_verification.json": "9973ea275c098fe54034c887491906689a76989a9dc88e25a8a40448f6f530cc",
+  "retired_tool_packages.json": "a742b2ceecacf9ddf228d0aa3deab51a40793c53f438f5840e8c32f8d374c364",
+  "status.json": "d52b04d8111bc05f11d16c8325949e8dfb13e1ab614af53979dcb1fffefb899f",
+  "current_route/launch.ps1": "95cc3198fe3d772bb805755d11cfafd013dfe8f7ef95254d5406579d36936261",
+  "current_route/运行设置.json": "6bfefb618472c7bd769b393c0759d411498012a992f631ed34f74d5a29463557",
+  "current_route/实验程序/README.md": "15d84b92e26e9cb6fb01a633cbcb86c7542d5f4745404d660e132aed72920ccc",
+  "current_route/文档/MeTRAbs环境安装说明.md": "2e11b2e90cceccd64a714f1289033642336b1046a7bec05c7cf9c6966f88236c",
+  "retired_sources/CPU预检5张.cmd": "fa4c62a3d638813de74921273096cbf9acca4f3a540bfac9e9993cbe07141cfd",
+  "retired_sources/launch.ps1": "5d1bb5ad210a68a14aef842242d4aa045ea30b6e2e98c873b1d215a7aa1c6bc6",
+  "retired_sources/启动CPU实验.cmd": "53f75bacf24cea27e5cf52e6a6b15ef802e4a03478d32579c567f9a6b09640ee",
+  "retired_sources/检查CPU环境.cmd": "81422ea43341123e238b8edbaf36751bca996a0c5e87c518fbe6e125acdd0f94",
+  "retired_sources/运行设置.json": "76e68feec1c83762b38789ba2fd62cfe12f950d31eb8bb519b3fee9aa6cedf4c",
+  "retired_sources/实验程序/requirements-cpu.txt": "f8f147162d9ff5cad914197ceb80f7baa4b8ccc79a404784a6f9e24ee6a53aa4",
+  "retired_sources/实验程序/metrabs_bench/native_geometry.py": "0f012cfbc4b40d9971cb692ea48f485306145c72e689887e7d93238eb8f8342a",
+  "retired_sources/工具/probe_native_conversion.py": "36f9c5e76c685910de57630d0ae30df348123fcc30d862fe81d60ec5426464ba"
+}

@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-13",
+  "version": "0.2",
+  "status": "custom_architecture_prototype_not_full_trainer",
+  "keypoints": 69,
+  "target_schema": "target69_training_schema.json",
+  "teacher_plan": "teacher_plan_v0.1.json",
+  "initialization_strategy": "see training_curriculum_v0.1.json; policy selected, actual weights or self-supervised stage pending",
+  "checkpoint_loaded": false,
+  "full_scale_training_started": false,
+  "training_data_prepared": false,
+  "native_coordinate_decoder_completed": false,
+  "calibrated_confidence_available": false,
+  "reliability_mechanism_design": "point_reliability_设计.json",
+  "reliability_mechanism_implemented": false,
+  "prototype_file": "结构原型/custom_pose69.py",
+  "parameter_count_method": "Actual custom PyTorch modules constructed on meta device",
+  "groups": {
+    "body_and_feet": 23,
+    "face": 38,
+    "gpa": 8
+  },
+  "model_name": "flash",
+  "class_name": "Flash69",
+  "input_hw": [
+    384,
+    288
+  ],
+  "parameters": 60427784,
+  "initialization_policy": "compatible pretrained visual feature transfer; no weights loaded",
+  "backbone": {
+    "type": "four-stage depthwise-residual CNN",
+    "widths": [
+      96,
+      192,
+      384,
+      768
+    ],
+    "depths": [
+      3,
+      3,
+      27,
+      3
+    ]
+  },
+  "neck": {
+    "type": "four-level top-down fusion and fine-feature pooling",
+    "channels": 320
+  },
+  "point_head": {
+    "points": 69,
+    "tokens_dim": 384,
+    "refine_layers": 2,
+    "attention_heads": 6,
+    "simcc_split_ratio": 2
+  },
+  "quality_head": {
+    "input_features": 384,
+    "point_id_dim": 32,
+    "hidden": 128,
+    "outputs": 3
+  },
+  "output_shapes": {
+    "simcc_x": [
+      1,
+      69,
+      576
+    ],
+    "simcc_y": [
+      1,
+      69,
+      768
+    ],
+    "raw_scales": [
+      1,
+      69,
+      2
+    ],
+    "quality_logits": [
+      1,
+      69
+    ]
+  },
+  "source_model_name": null
+}

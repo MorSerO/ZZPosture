@@ -1,0 +1,1 @@
+["D:\\Personal Documents\\2026个人项目\\133点模型测试\\实验程序\\wholebody_bench\\benchmark.py", "run", "--stage", "pilot", "--warmup", "50", "--threads", "4", "--visualizations", "4", "--date", "2026-11-09", "--models", "dwpose-m-256", "dwpose-l-384", "rtmw-l-256", "rtmw-l-384", "vitpose-plus-s-133", "vitpose-plus-b-133", "vitpose-plus-l-133", "vitpose-plus-h-133"]

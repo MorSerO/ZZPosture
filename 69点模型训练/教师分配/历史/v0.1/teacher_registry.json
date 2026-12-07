@@ -1,0 +1,153 @@
+{
+  "date": "2026-11-13",
+  "primary_models": 8,
+  "primary_and_review_models": 10,
+  "generation_policy": "separate frozen teacher workers; shared original-image coordinate cache for both students",
+  "teachers": [
+    {
+      "model_id": "dwpose-l-384",
+      "primary_point_count": 38,
+      "review_point_count": 0,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        384,
+        288
+      ],
+      "backend": "ONNX Runtime",
+      "output_schema": "COCO-WholeBody133",
+      "checkpoint_digest": "8cfecfc2226d8e14b510c2fd28442226c518b4d60690535753187877411d4005",
+      "hash_role": "sealed prior graph digest"
+    },
+    {
+      "model_id": "metrabs-l-384",
+      "primary_point_count": 1,
+      "review_point_count": 6,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        384,
+        384
+      ],
+      "backend": "TensorFlow SavedModel",
+      "output_schema": "GPA34 mapping; select 2D output",
+      "checkpoint_digest": "fa31b5b043f227588c3d224e56db89307d021bfbbb52e36028919f90e1f96c89",
+      "hash_role": "sealed prior package digest",
+      "prior_heavy_gpu_trace_verified": false
+    },
+    {
+      "model_id": "metrabs-s-256",
+      "primary_point_count": 0,
+      "review_point_count": 1,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        256,
+        256
+      ],
+      "backend": "TensorFlow SavedModel",
+      "output_schema": "GPA34 mapping; select 2D output",
+      "checkpoint_digest": "9b0fed64d1e121962ebce97ef55a53d8a29567ac7ae3ec3f475f0432763e3164",
+      "hash_role": "sealed prior package digest",
+      "prior_heavy_gpu_trace_verified": false
+    },
+    {
+      "model_id": "metrabs-s-384",
+      "primary_point_count": 1,
+      "review_point_count": 1,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        384,
+        384
+      ],
+      "backend": "TensorFlow SavedModel",
+      "output_schema": "GPA34 mapping; select 2D output",
+      "checkpoint_digest": "a1c5d020911b62598131a42c6a550aaa96abb346b43b4a341d9977942525dc4e",
+      "hash_role": "sealed prior package digest",
+      "prior_heavy_gpu_trace_verified": false
+    },
+    {
+      "model_id": "metrabs-xl-384",
+      "primary_point_count": 6,
+      "review_point_count": 0,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        384,
+        384
+      ],
+      "backend": "TensorFlow SavedModel",
+      "output_schema": "GPA34 mapping; select 2D output",
+      "checkpoint_digest": "6777372ced557de4c0cbf2075cbd5047b01e2547338a763aea5d99e38e7823f6",
+      "hash_role": "sealed prior package digest",
+      "prior_heavy_gpu_trace_verified": false
+    },
+    {
+      "model_id": "rtmw-l-256",
+      "primary_point_count": 1,
+      "review_point_count": 0,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        256,
+        192
+      ],
+      "backend": "ONNX Runtime",
+      "output_schema": "COCO-WholeBody133",
+      "checkpoint_digest": "9a9bc17c13ff0a1e37507f45a037a21bc410cd08374b0e664c57d0080843aa58",
+      "hash_role": "sealed prior graph digest"
+    },
+    {
+      "model_id": "rtmw-l-384",
+      "primary_point_count": 0,
+      "review_point_count": 43,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        384,
+        288
+      ],
+      "backend": "ONNX Runtime",
+      "output_schema": "COCO-WholeBody133",
+      "checkpoint_digest": "bd033156e5104c4f5d2edfe0453e02661e30a2f3da453ec93c8764d561b83054",
+      "hash_role": "sealed prior graph digest"
+    },
+    {
+      "model_id": "sapiens2-5b",
+      "primary_point_count": 9,
+      "review_point_count": 4,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        1024,
+        768
+      ],
+      "backend": "PyTorch / Transformers",
+      "output_schema": "Sapiens2-308",
+      "checkpoint_digest": "b4848da8691c72e14d3ff71319f077363107129bf4128019eb39d072129b2a52",
+      "hash_role": "cloud pinned checkpoint digest; full file not returned",
+      "revision": "ada1f29aa1fd454ca28665c700923a0101b6b24f"
+    },
+    {
+      "model_id": "vitpose-plus-h-133",
+      "primary_point_count": 8,
+      "review_point_count": 6,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        256,
+        192
+      ],
+      "backend": "ONNX Runtime",
+      "output_schema": "COCO-WholeBody133",
+      "checkpoint_digest": "e5dab9693f9fb437516955c42040ebb13664e66ca49ee7b619dde4a9972fa3e4",
+      "hash_role": "sealed prior graph digest"
+    },
+    {
+      "model_id": "vitpose-plus-l-133",
+      "primary_point_count": 5,
+      "review_point_count": 8,
+      "coordinate_cache": "original_image_xy_float32",
+      "input_hw": [
+        256,
+        192
+      ],
+      "backend": "ONNX Runtime",
+      "output_schema": "COCO-WholeBody133",
+      "checkpoint_digest": "89bdf6692d9224dbd5004dcef23a9ba2d54c5776212b359d5a5b5068ac14fd08",
+      "hash_role": "sealed prior graph digest"
+    }
+  ]
+}

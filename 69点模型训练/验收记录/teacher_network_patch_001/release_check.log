@@ -1,0 +1,28 @@
+E2E index  0
+E2E import-labels  0
+E2E pretrain flash 0
+E2E warmup flash 0
+E2E predict flash 0
+E2E distill flash 0
+E2E finetune flash 0
+E2E finetune flash 0
+E2E quality flash 0
+E2E calibrate flash 0
+E2E evaluate flash 0
+E2E predict flash 0
+E2E export flash 0
+E2E finetune flash 1
+E2E pretrain max 0
+E2E warmup max 0
+E2E predict max 0
+E2E distill max 0
+E2E finetune max 0
+E2E finetune max 0
+E2E quality max 0
+E2E calibrate max 0
+E2E evaluate max 0
+E2E predict max 0
+E2E export max 0
+E2E finetune max 1
+ALL TINY E2E COMMANDS PASSED
+{"date": "2026-11-13", "state": "passed", "release_sha256": "bc1d831088af9dad5db773f39c8e2e3268d2ceb9fd7fc7a0d1d6d0f4e3ed8990", "source_files_verified": 62, "syntax_compile": "passed", "shell_line_endings": "LF", "fresh_archive_extraction": "passed", "tiny_commands": 26, "isolated_fixture_only": true, "full_gpu_training_verified": false, "flash_only_before_max_assertion": "passed", "no_production_training_artifacts": true, "e2e_result_path": ".cache\\training_release_008\\.cache\\trainer_e2e_001\\e2e_result.json"}

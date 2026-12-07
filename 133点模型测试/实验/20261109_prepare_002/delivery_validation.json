@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-09",
+  "state": "static_assets_and_random_subset_verified",
+  "images": 1000,
+  "evaluable_persons": 2803,
+  "retained_annotations": 4250,
+  "valid_reference_points": 139400,
+  "valid_points_by_part": {
+    "body": 31240,
+    "foot": 6185,
+    "face": 63205,
+    "lefthand": 17968,
+    "righthand": 20802
+  },
+  "sampling_reproduced": true,
+  "image_and_subset_hashes_verified": true,
+  "source_images_unchanged": true,
+  "all_subset_annotation_records_match_full_source": true,
+  "models": 8,
+  "prepared_model_files_verified": 413,
+  "h_external_files": 393,
+  "metadata_reader_crosschecked": true,
+  "inference_run": false,
+  "gpu_execution_verified": false
+}

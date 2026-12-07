@@ -1,0 +1,21 @@
+test_actual_cmd_viewer_in_chinese_space_path (test_launchers.EntryTests.test_actual_cmd_viewer_in_chinese_space_path) ... ok
+test_all_cmd_entries_use_ascii_and_crlf (test_launchers.EntryTests.test_all_cmd_entries_use_ascii_and_crlf) ... ok
+test_native_runtime_stderr_is_readable_and_neutral (test_launchers.NativeLogTests.test_native_runtime_stderr_is_readable_and_neutral) ... ok
+test_empty_or_cpu_heavy_evidence_cannot_pass (test_protocol.GPUAcceptanceTests.test_empty_or_cpu_heavy_evidence_cannot_pass) ... ok
+test_normal_and_udp_affine_centers_and_inverse (test_protocol.GeometryTests.test_normal_and_udp_affine_centers_and_inverse) ... ok
+test_rgb_and_normalization_follow_export (test_protocol.GeometryTests.test_rgb_and_normalization_follow_export) ... ok
+test_simcc133_known_peak_to_original_coordinate (test_protocol.GeometryTests.test_simcc133_known_peak_to_original_coordinate) ... ok
+test_udp_dark_subpixel_gaussian_to_original_coordinate (test_protocol.GeometryTests.test_udp_dark_subpixel_gaussian_to_original_coordinate) ... ok
+test_wholebody_standard_decoder_matches_mmpose_reference (test_protocol.GeometryTests.test_wholebody_standard_decoder_matches_mmpose_reference) ... ok
+test_author_reference_precision_with_ignore_ranking_and_area (test_protocol.OfficialAPTests.test_author_reference_precision_with_ignore_ranking_and_area) ... ok
+test_common_body17_equals_standard_coco_evaluator (test_protocol.OfficialAPTests.test_common_body17_equals_standard_coco_evaluator) ... ok
+test_perfect_predictions_all_six_ap_equal_100 (test_protocol.OfficialAPTests.test_perfect_predictions_all_six_ap_equal_100) ... ok
+test_low_prediction_response_does_not_mask_hard_points (test_protocol.ScoringTests.test_low_prediction_response_does_not_mask_hard_points) ... ok
+test_missing_duplicate_or_nonfinite_prediction_fails (test_protocol.ScoringTests.test_missing_duplicate_or_nonfinite_prediction_fails) ... ok
+test_reference_mask_and_point_micro_average (test_protocol.ScoringTests.test_reference_mask_and_point_micro_average) ... ok
+test_sealed_dataset_counts_and_float_visibility (test_protocol.ScoringTests.test_sealed_dataset_counts_and_float_visibility) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.734s
+
+OK

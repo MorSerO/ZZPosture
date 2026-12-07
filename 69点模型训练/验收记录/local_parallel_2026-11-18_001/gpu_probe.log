@@ -1,0 +1,5 @@
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+{"pretrain": {"parameters": 59925491, "optimizer_updates": 2, "peak_allocated_mib": 1505.6, "peak_reserved_mib": 1588.0, "seconds": 28.448}}
+{"pose": {"parameters": 59925491, "optimizer_updates": 2, "peak_allocated_mib": 2898.3, "peak_reserved_mib": 3092.0, "seconds": 3.816}}
+{"quality": {"parameters": 59925491, "optimizer_updates": 2, "peak_allocated_mib": 281.5, "peak_reserved_mib": 312.0, "seconds": 0.33}}
+{"date": "2026-11-18", "state": "passed", "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU", "vram_mib": 8123, "input_hw": [384, 288], "batch_size": 8, "grad_accum": 8, "quality_batch": 128, "synthetic_checks": {"pretrain": {"parameters": 59925491, "optimizer_updates": 2, "peak_allocated_mib": 1505.6, "peak_reserved_mib": 1588.0, "seconds": 28.448}, "pose": {"parameters": 59925491, "optimizer_updates": 2, "peak_allocated_mib": 2898.3, "peak_reserved_mib": 3092.0, "seconds": 3.816}, "quality": {"parameters": 59925491, "optimizer_updates": 2, "peak_allocated_mib": 281.5, "peak_reserved_mib": 312.0, "seconds": 0.33}}}

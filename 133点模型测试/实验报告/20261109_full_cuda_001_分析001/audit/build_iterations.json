@@ -1,0 +1,7 @@
+{
+  "initial_pdf_attempt": "builder accidentally imported the evaluation-only package from the shared audit module",
+  "resolution": "PDF authoring reads audited JSON directly; no additional evaluation dependency installed",
+  "successful_pdf_pages": 32,
+  "auditor_portability_fix": "resolve project root through ancestor markers; audited numerical logic unchanged",
+  "executed_auditor_snapshot": "code/audit_wholebody_report_executed.py"
+}

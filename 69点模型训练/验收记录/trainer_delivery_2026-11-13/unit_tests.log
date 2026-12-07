@@ -1,0 +1,30 @@
+test_affine_center_flip_and_inverse (test_core.Tests.test_affine_center_flip_and_inverse) ... ok
+test_atomic_quota_failure_keeps_previous_checkpoint (test_core.Tests.test_atomic_quota_failure_keeps_previous_checkpoint) ... ok
+test_common_family_full_meta_and_parameter_count (test_core.Tests.test_common_family_full_meta_and_parameter_count) ... ok
+test_cpu_adam_matches_native_update_and_resume (test_core.Tests.test_cpu_adam_matches_native_update_and_resume) ... ok
+test_disk_cap_evicts_only_cache_preserves_artifact (test_core.Tests.test_disk_cap_evicts_only_cache_preserves_artifact) ... ok
+test_finite_sample_radius_insufficient_and_order_statistic (test_core.Tests.test_finite_sample_radius_insufficient_and_order_statistic) ... ok
+test_group_role_leakage_rejected (test_core.Tests.test_group_role_leakage_rejected) ... ok
+test_heldout_coco_id_rejected (test_core.Tests.test_heldout_coco_id_rejected) ... ok
+test_manual_heatmap_offset_decoder (test_core.Tests.test_manual_heatmap_offset_decoder) ... ok
+test_metadata_scrubbing_keeps_decoded_pixels (test_core.Tests.test_metadata_scrubbing_keeps_decoded_pixels) ... ok
+test_missing_reference_has_zero_loss_gradient (test_core.Tests.test_missing_reference_has_zero_loss_gradient) ... ok
+test_probability_temperature_fitting_is_finite (test_core.Tests.test_probability_temperature_fitting_is_finite) ... ok
+test_quality_reference_mask_and_quantile_order (test_core.Tests.test_quality_reference_mask_and_quantile_order) ... ok
+test_rectangular_mae_visible_tokens_and_backward (test_core.Tests.test_rectangular_mae_visible_tokens_and_backward) ... ok
+test_changed_local_source_is_rejected_and_metadata_removed (test_streaming.StreamingTests.test_changed_local_source_is_rejected_and_metadata_removed) ... ok
+test_changed_remote_source_is_rejected_after_eviction (test_streaming.StreamingTests.test_changed_remote_source_is_rejected_after_eviction) ... ok
+test_gt_precedes_teacher_and_pseudo_fills_only_missing (test_streaming.StreamingTests.test_gt_precedes_teacher_and_pseudo_fills_only_missing) ... ok
+test_real_http_images_cache_eviction_and_refetch (test_streaming.StreamingTests.test_real_http_images_cache_eviction_and_refetch) ... ok
+test_streaming_coco_metadata_mapper (test_streaming.StreamingTests.test_streaming_coco_metadata_mapper) ... ok
+test_streaming_gpa_training_archive_not_saved (test_streaming.StreamingTests.test_streaming_gpa_training_archive_not_saved) ... ok
+[      0.0s] Teacher cache file verified {"file": "tiny.bin"}
+[      0.0s] Teacher is configured in bounded cache {"teacher": "fixture"}
+[      0.0s] Teacher cache file verified {"file": "tiny.bin"}
+[      0.0s] Teacher is configured in bounded cache {"teacher": "fixture"}
+test_teacher_cache_integrity_and_partial_restart (test_streaming.StreamingTests.test_teacher_cache_integrity_and_partial_restart) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 4.115s
+
+OK

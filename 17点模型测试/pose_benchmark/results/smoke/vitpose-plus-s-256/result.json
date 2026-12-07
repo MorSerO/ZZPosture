@@ -1,0 +1,128 @@
+{
+  "status": "complete",
+  "signature": "c8af5144721adeb6c0e9cb9714ace4999b4426941a624c4406310974e177d038",
+  "timestamp": "2026-10-30T10:19:17.210676Z",
+  "summary": {
+    "model_id": "vitpose-plus-s-256",
+    "model": "ViTPose++-S 256x192",
+    "family": "vitpose",
+    "device": "cuda",
+    "images": 5,
+    "persons": 14,
+    "labelled_keypoints": 149,
+    "pck_bboxdiag_005_pct": 84.56375838926175,
+    "pck_bboxdiag_010_pct": 93.28859060402685,
+    "mean_error_px": 6.561073665417577,
+    "normalized_mean_error": 0.0331563251298752,
+    "mean_person_oks": 0.851232964529608,
+    "coco_AP_pct": 73.44879872602647,
+    "coco_AP50_pct": 90.5940594059406,
+    "coco_AP75_pct": 76.08530083777609,
+    "coco_AP_medium_pct": 74.09240924092408,
+    "coco_AP_large_pct": 71.36492220650635,
+    "coco_AR_pct": 77.85714285714286,
+    "coco_AR50_pct": 92.85714285714286,
+    "coco_AR75_pct": 78.57142857142857,
+    "coco_AR_medium_pct": 75.0,
+    "coco_AR_large_pct": 81.66666666666667,
+    "mean_inference_ms": 4.861207140493207,
+    "p95_inference_ms": 6.262149999383837,
+    "mean_pose_pipeline_ms": 6.481285710054051,
+    "p95_pose_pipeline_ms": 8.188004994008224,
+    "pose_pipeline_persons_per_second": 154.2903745855173,
+    "mean_image_processing_ms": 20.916500000748783,
+    "image_read_seconds": 0.008718900004168972,
+    "loop_seconds": 0.1162756999838166,
+    "visualization_seconds": 0.014729699993040413,
+    "session_load_seconds": 0.16315179999219254,
+    "warmup_seconds": 0.030390200001420453,
+    "coco_eval_seconds": 0.007072299980791286,
+    "weight_MiB": 92.79996299743652,
+    "estimated_full_sample_seconds": 22.171290122849832,
+    "measured_model_wall_seconds": 3.4618456999887712
+  },
+  "protocol": {
+    "image_ids": [
+      361506,
+      82715,
+      80340,
+      245026,
+      411530
+    ],
+    "annotation_sha256": "788e2dae83c86bd547be7fab269d6399df5671063d29a61360cdb2cc370d2b14",
+    "weight_sha256": "4fa1d994578f76eb96e95f3cebecb6ebecd7021a85d16b4f4de8eb4441006da5",
+    "spec": {
+      "id": "vitpose-plus-s-256",
+      "family": "vitpose",
+      "label": "ViTPose++-S 256x192",
+      "input_size": [
+        192,
+        256
+      ],
+      "training": "ViTPose++, 6 datasets; easy_ViTPose ONNX export",
+      "color": "rgb",
+      "url": "https://huggingface.co/JunkyByte/easy_ViTPose/resolve/main/onnx/coco/vitpose-s-coco.onnx"
+    },
+    "device": "cuda",
+    "threads": 4,
+    "warmup": 5,
+    "source_sha256": "46b226debfe0148a81afeef7ec2218110ab21d87cd9378601671b93d07c15692",
+    "bbox": "GT xywh, aspect correction, padding 1.25",
+    "batch_size": 1,
+    "flip_test": false,
+    "precision": "FP32, TF32 disabled",
+    "pck": "Euclidean error <= threshold * original GT bbox diagonal; GT v>0",
+    "scoring": "mean nonnegative keypoint response, GT bbox score=1; no NMS"
+  },
+  "weight": {
+    "model": {
+      "id": "vitpose-plus-s-256",
+      "family": "vitpose",
+      "label": "ViTPose++-S 256x192",
+      "input_size": [
+        192,
+        256
+      ],
+      "training": "ViTPose++, 6 datasets; easy_ViTPose ONNX export",
+      "color": "rgb",
+      "url": "https://huggingface.co/JunkyByte/easy_ViTPose/resolve/main/onnx/coco/vitpose-s-coco.onnx"
+    },
+    "source_url": "https://huggingface.co/JunkyByte/easy_ViTPose/resolve/main/onnx/coco/vitpose-s-coco.onnx",
+    "sha256": "4fa1d994578f76eb96e95f3cebecb6ebecd7021a85d16b4f4de8eb4441006da5",
+    "bytes": 97307814,
+    "downloaded_at_unix": 1793355138.6888995
+  },
+  "provider_check": {
+    "profile_file": "pose_benchmark\\results\\smoke\\vitpose-plus-s-256\\profile\\provider_2026-10-30_18-19-13_756.json",
+    "node_execution_counts": {
+      "CUDAExecutionProvider": 317,
+      "CPUExecutionProvider": 81
+    },
+    "heavy_cpu_nodes": [],
+    "color": "rgb"
+  },
+  "session_inputs": [
+    {
+      "name": "input_0",
+      "shape": [
+        "batch_size",
+        3,
+        256,
+        192
+      ],
+      "type": "tensor(float)"
+    }
+  ],
+  "session_outputs": [
+    {
+      "name": "output_0",
+      "shape": [
+        "batch_size",
+        17,
+        "Convoutput_0_dim_2",
+        "Convoutput_0_dim_3"
+      ],
+      "type": "tensor(float)"
+    }
+  ]
+}

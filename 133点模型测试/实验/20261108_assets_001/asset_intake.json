@@ -1,0 +1,1724 @@
+{
+  "date": "2026-11-08",
+  "kind": "offline_asset_intake",
+  "model_inference_tested": false,
+  "point_alignment_tested": false,
+  "manifest_sha256": "61ad143cf4a93711086b5116f7de676013b9a5ec581f9d0ff6fe986b3c254cad",
+  "models": [
+    {
+      "model_id": "dwpose-m-256",
+      "files": [
+        {
+          "path": "下载原件/DWPose/rtmpose-m_simcc-ucoco_dw-ucoco_270e-256x192-c8b76419_20230728.zip",
+          "state": "missing"
+        }
+      ],
+      "state": "incomplete",
+      "expected_files": 1,
+      "problem_files": 1
+    },
+    {
+      "model_id": "dwpose-l-384",
+      "files": [
+        {
+          "path": "下载原件/DWPose/rtmpose-l_simcc-ucoco_dw-ucoco_270e-384x288-2438fd99_20230728.zip",
+          "state": "missing"
+        }
+      ],
+      "state": "incomplete",
+      "expected_files": 1,
+      "problem_files": 1
+    },
+    {
+      "model_id": "rtmw-l-256",
+      "files": [
+        {
+          "path": "下载原件/RTMW/rtmw-dw-x-l_simcc-cocktail14_270e-256x192_20231122.zip",
+          "state": "missing"
+        }
+      ],
+      "state": "incomplete",
+      "expected_files": 1,
+      "problem_files": 1
+    },
+    {
+      "model_id": "rtmw-l-384",
+      "files": [
+        {
+          "path": "下载原件/RTMW/rtmw-dw-x-l_simcc-cocktail14_270e-384x288_20231122.zip",
+          "state": "missing"
+        }
+      ],
+      "state": "incomplete",
+      "expected_files": 1,
+      "problem_files": 1
+    },
+    {
+      "model_id": "vitpose-plus-s-133",
+      "files": [
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-s-wholebody.onnx",
+          "state": "missing"
+        }
+      ],
+      "state": "incomplete",
+      "expected_files": 1,
+      "problem_files": 1
+    },
+    {
+      "model_id": "vitpose-plus-b-133",
+      "files": [
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-b-wholebody.onnx",
+          "state": "missing"
+        }
+      ],
+      "state": "incomplete",
+      "expected_files": 1,
+      "problem_files": 1
+    },
+    {
+      "model_id": "vitpose-plus-l-133",
+      "files": [
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-l-wholebody.onnx",
+          "state": "missing"
+        }
+      ],
+      "state": "incomplete",
+      "expected_files": 1,
+      "problem_files": 1
+    },
+    {
+      "model_id": "vitpose-plus-h-133",
+      "files": [
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody.onnx",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.0.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.0.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.0.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.0.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.0.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.0.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.0.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.0.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.1.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.1.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.1.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.1.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.1.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.1.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.1.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.1.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.10.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.10.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.10.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.10.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.10.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.10.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.10.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.10.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.11.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.11.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.11.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.11.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.11.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.11.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.11.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.11.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.12.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.12.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.12.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.12.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.12.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.12.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.12.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.12.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.13.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.13.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.13.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.13.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.13.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.13.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.13.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.13.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.14.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.14.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.14.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.14.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.14.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.14.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.14.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.14.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.15.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.15.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.15.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.15.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.15.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.15.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.15.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.15.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.16.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.16.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.16.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.16.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.16.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.16.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.16.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.16.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.17.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.17.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.17.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.17.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.17.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.17.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.17.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.17.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.18.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.18.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.18.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.18.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.18.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.18.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.18.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.18.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.19.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.19.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.19.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.19.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.19.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.19.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.19.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.19.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.2.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.2.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.2.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.2.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.2.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.2.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.2.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.2.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.20.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.20.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.20.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.20.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.20.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.20.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.20.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.20.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.21.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.21.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.21.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.21.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.21.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.21.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.21.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.21.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.22.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.22.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.22.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.22.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.22.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.22.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.22.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.22.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.23.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.23.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.23.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.23.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.23.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.23.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.23.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.23.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.24.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.24.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.24.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.24.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.24.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.24.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.24.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.24.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.25.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.25.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.25.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.25.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.25.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.25.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.25.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.25.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.26.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.26.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.26.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.26.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.26.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.26.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.26.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.26.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.27.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.27.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.27.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.27.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.27.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.27.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.27.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.27.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.28.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.28.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.28.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.28.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.28.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.28.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.28.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.28.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.29.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.29.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.29.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.29.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.29.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.29.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.29.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.29.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.3.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.3.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.3.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.3.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.3.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.3.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.3.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.3.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.30.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.30.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.30.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.30.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.30.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.30.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.30.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.30.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.31.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.31.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.31.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.31.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.31.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.31.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.31.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.31.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.4.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.4.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.4.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.4.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.4.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.4.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.4.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.4.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.5.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.5.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.5.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.5.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.5.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.5.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.5.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.5.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.6.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.6.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.6.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.6.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.6.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.6.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.6.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.6.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.7.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.7.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.7.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.7.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.7.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.7.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.7.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.7.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.8.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.8.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.8.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.8.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.8.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.8.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.8.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.8.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.9.attn.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.9.attn.qkv.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.9.mlp.fc1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.9.mlp.fc2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.9.norm1.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.9.norm1.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.9.norm2.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.blocks.9.norm2.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.last_norm.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.last_norm.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.patch_embed.proj.bias",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/backbone.patch_embed.proj.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/keypoint_head.deconv_layers.0.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/keypoint_head.deconv_layers.3.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/keypoint_head.final_layer.weight",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__Add_2802",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__Add_2803",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2804",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2809",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2810",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2811",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2812",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2817",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2818",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2819",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2820",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2825",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2826",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2827",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2828",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2833",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2834",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2835",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2836",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2841",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2842",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2843",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2844",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2849",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2850",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2851",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2852",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2857",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2858",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2859",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2860",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2865",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2866",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2867",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2868",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2873",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2874",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2875",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2876",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2881",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2882",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2883",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2884",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2889",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2890",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2891",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2892",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2897",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2898",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2899",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2900",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2905",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2906",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2907",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2908",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2913",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2914",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2915",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2916",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2921",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2922",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2923",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2924",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2929",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2930",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2931",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2932",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2937",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2938",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2939",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2940",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2945",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2946",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2947",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2948",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2953",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2954",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2955",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2956",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2961",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2962",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2963",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2964",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2969",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2970",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2971",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2972",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2977",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2978",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2979",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2980",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2985",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2986",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2987",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2988",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2993",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2994",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2995",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_2996",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3001",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3002",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3003",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3004",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3009",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3010",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3011",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3012",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3017",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3018",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3019",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3020",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3025",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3026",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3027",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3028",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3033",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3034",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3035",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3036",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3041",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3042",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3043",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3044",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3049",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3050",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3051",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3052",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3057",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3058",
+          "state": "missing"
+        },
+        {
+          "path": "下载原件/ViTPose++/onnx/wholebody/vitpose-h-wholebody_onnx/onnx__MatMul_3059",
+          "state": "missing"
+        }
+      ],
+      "state": "incomplete",
+      "expected_files": 394,
+      "problem_files": 394
+    }
+  ],
+  "issues": [
+    {
+      "model_id": "dwpose-m-256",
+      "problem_files": 1
+    },
+    {
+      "model_id": "dwpose-l-384",
+      "problem_files": 1
+    },
+    {
+      "model_id": "rtmw-l-256",
+      "problem_files": 1
+    },
+    {
+      "model_id": "rtmw-l-384",
+      "problem_files": 1
+    },
+    {
+      "model_id": "vitpose-plus-s-133",
+      "problem_files": 1
+    },
+    {
+      "model_id": "vitpose-plus-b-133",
+      "problem_files": 1
+    },
+    {
+      "model_id": "vitpose-plus-l-133",
+      "problem_files": 1
+    },
+    {
+      "model_id": "vitpose-plus-h-133",
+      "problem_files": 394
+    },
+    {
+      "asset": "wholebody_validation_annotation",
+      "state": "missing"
+    }
+  ],
+  "shared_images": {
+    "path": "17点模型测试/COCO2017/val2017/val2017",
+    "jpg_count": 5000
+  },
+  "annotation": {
+    "path": "数据/COCO-WholeBody/annotations/coco_wholebody_val_v1.0.json",
+    "state": "missing"
+  },
+  "state": "incomplete"
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-18",
+  "state": "passed",
+  "verified_images": {
+    "openimages:c07ae56825a1504e:1": [
+      6016,
+      4000
+    ],
+    "openimages:e274e42c5f8d1120:1": [
+      1024,
+      684
+    ]
+  },
+  "requests": 0,
+  "formal_training_started": false
+}

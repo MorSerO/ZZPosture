@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-16",
+  "sample_id": "openimages:44650549b90f48e8:0",
+  "image_key": "openimages:44650549b90f48e8",
+  "uri_sha256": "89f1f426429b48f28bd7f0e296aad260005daa9d890faefeb7667f015e1fa54b",
+  "expected_raw_sha256": "5ba6a542a44454bbe220623c7ddcb53bcc4c0582007f6ffdc8416727a9606d85",
+  "saved_label_counts_before_repair": {
+    "dwpose-l-384": 331506,
+    "metrabs-xl-384": 331506,
+    "vitpose-plus-h-133": 50902
+  },
+  "refetch_cases": [
+    {
+      "attempt": 1,
+      "received_bytes": 802979,
+      "actual_sha256": "5ba6a542a44454bbe220623c7ddcb53bcc4c0582007f6ffdc8416727a9606d85",
+      "matches_expected": true,
+      "http_requests": 1,
+      "http_connections": 1,
+      "source_bytes": 802979,
+      "width": 1024,
+      "height": 658,
+      "rgb_sha256": "680fad9e4fd2d2d30f97890299c55ecfb62735028a55af1e2b6354bc4e3ed7ce"
+    },
+    {
+      "attempt": 2,
+      "received_bytes": 802979,
+      "actual_sha256": "5ba6a542a44454bbe220623c7ddcb53bcc4c0582007f6ffdc8416727a9606d85",
+      "matches_expected": true,
+      "http_requests": 1,
+      "http_connections": 1,
+      "source_bytes": 802979,
+      "width": 1024,
+      "height": 658,
+      "rgb_sha256": "680fad9e4fd2d2d30f97890299c55ecfb62735028a55af1e2b6354bc4e3ed7ce"
+    }
+  ],
+  "raw_image_bodies_saved": false,
+  "production_database_modified": false
+}

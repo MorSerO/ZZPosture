@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-18",
+  "state": "passed",
+  "legacy_tail_stayed_on_old_step": true,
+  "follow_before_run_exists": true,
+  "new_process_log_before_history": true,
+  "new_step_seen_before_checkpoint_changes": true,
+  "ignored_duplicate_and_check_pointer": true,
+  "partial_line_buffered": true,
+  "reported_actual_run_failure": true,
+  "viewer_sigint_left_worker_alive": true,
+  "script_sha256": "5d3b2fd4fd4d59d9431ef7d8b2f92eacce20d293a7eb044528d2098f2b327b64",
+  "cloud_connected": false
+}

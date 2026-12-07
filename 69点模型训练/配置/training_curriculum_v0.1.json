@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-13",
+  "status": "planning_budget_not_training_configuration",
+  "user_delegated_initialization_choice": true,
+  "initialization_decision": {
+    "flash": "same-family MAE-style self-supervised pretraining; external initializer not selected",
+    "max": "same-family MAE-style self-supervised pretraining; external initializer not selected",
+    "archived_cnn_transfer_not_applicable": true,
+    "weights_downloaded": false
+  },
+  "count_unit": "filtered and deduplicated person ROI instances, not raw files, unique subjects, augmented views or near-duplicate video frames",
+  "phases": [
+    "initialization_and_resource_smoke",
+    "small_labeled_anchor",
+    "distillation_mixed_with_gt",
+    "gt_localization_finetune",
+    "freeze_locator_and_fit_quality",
+    "independent_calibration",
+    "independent_test"
+  ],
+  "budgets": {
+    "flash": {
+      "smoke_instances": [
+        5000,
+        10000
+      ],
+      "distillation_instances": [
+        200000,
+        500000
+      ],
+      "labeled_pose_instances": [
+        100000,
+        200000
+      ],
+      "quality_fit_instances": [
+        5000,
+        10000
+      ],
+      "calibration_instances": [
+        3000,
+        5000
+      ],
+      "test_instances": [
+        3000,
+        5000
+      ]
+    },
+    "max": {
+      "initial_distillation_target": 1000000,
+      "expanded_distillation_instances": [
+        2000000,
+        3000000
+      ],
+      "labeled_pose_instances": [
+        200000,
+        400000
+      ],
+      "quality_fit_instances": [
+        10000,
+        20000
+      ],
+      "calibration_instances": [
+        3000,
+        5000
+      ],
+      "test_instances": [
+        5000,
+        10000
+      ]
+    }
+  },
+  "budget_is_accuracy_guarantee_or_proven_minimum": false,
+  "max_ssl_and_distillation_reuse_same_image_pool": true,
+  "anchor_is_subset_of_pose_training_pool": true,
+  "quality_fit_excluded_from_locator_training": true,
+  "calibration_and_test_excluded_from_ssl_and_distillation": true,
+  "partial_69_supervision_required": true,
+  "wholebody_or_halpe_max_target_overlap": 61,
+  "gpa_same_definition_target_overlap": 8,
+  "full_same_definition_69_reference_dataset_verified": false,
+  "teacher_pseudo_labels_are_quality_ground_truth": false,
+  "existing_coco1000_or_gpa1000_used_for_training": false,
+  "new_training_started": false,
+  "new_dataset_downloaded": false,
+  "architecture_version": "0.3",
+  "same_training_protocol_for_controlled_comparison": true,
+  "shared_training_manifest_for_controlled_comparison": true,
+  "same_target_encoder_decoder_family": true,
+  "model_specific_calibration_required": true,
+  "budget_interpretation": "Earlier per-model ranges are pilot/resource guidance. Controlled comparisons use the same image manifest; extra-data runs are separate."
+}

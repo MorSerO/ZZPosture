@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-14",
+  "kind": "saved_baseline_and_user_log_comparison",
+  "model_id": "dwpose-l-384",
+  "input_hw": [
+    384,
+    288
+  ],
+  "cloud_log_run_id": "2026-11-14_shared_label_003",
+  "cloud_log_version": "teacher-network-001",
+  "large_image_patch_speed_verified": false,
+  "local_baseline": {
+    "source": "133点模型测试/实验报告/20261109_full_cuda_001_分析001/tables/models_accuracy_speed.csv",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "images": 1000,
+    "persons": 2803,
+    "mean_pose_pipeline_ms": 21.71314484481842,
+    "mean_session_ms": 18.977486086299667,
+    "worker_wall_seconds": 76.72950900000433,
+    "image_read_seconds": 2.1521426999825053
+  },
+  "user_log": {
+    "elapsed_seconds": 2996.4,
+    "completed": 60100,
+    "total": 331506,
+    "new_labels": 17029,
+    "cached_labels": 43071,
+    "recent_new_people_per_second": 4.741520133327875,
+    "image_wait_ms": 147.3435341091826,
+    "pose_pipeline_ms": 19.839167716212945,
+    "label_write_ms": 6.298872885974115,
+    "downloads": 12726,
+    "source_bytes": 3292458763,
+    "cache_bytes_written": 10934316008,
+    "cache_evictions": 12828
+  },
+  "calculation": {
+    "total_people": 331506,
+    "session_new_labels": 17029,
+    "session_elapsed_s": 2996.4,
+    "session_mean_new_people_per_second": 5.683153117073822,
+    "mean_end_to_end_ms": 175.95865875858829,
+    "projected_full_hours_from_session": 16.203153091784603,
+    "projected_full_hours_from_recent_window": 19.420986816599125,
+    "prior_window_projected_full_hours": 15.553578918993193,
+    "cloud_pose_only_hours": 1.826889759147469,
+    "local_pose_only_hours": 1.9994549430351043,
+    "local_pose_people_per_second": 46.05505131324346,
+    "cloud_pose_people_per_second": 50.40534029977382,
+    "main_thread_parts": {
+      "image_wait": {
+        "ms_per_new_person": 147.3435341091826,
+        "seconds": 2509.1130423452705,
+        "minutes": 41.81855070575451,
+        "wall_share_pct": 83.73758651532741
+      },
+      "pose_pipeline": {
+        "ms_per_new_person": 19.839167716212945,
+        "seconds": 337.84118703939026,
+        "minutes": 5.630686450656504,
+        "wall_share_pct": 11.274902784654595
+      },
+      "label_write": {
+        "ms_per_new_person": 6.298872885974115,
+        "seconds": 107.2635063752532,
+        "minutes": 1.78772510625422,
+        "wall_share_pct": 3.579745907597557
+      }
+    },
+    "other_wall_seconds": 42.18226424008617,
+    "relative_cloud_pose_change_pct": -8.630611281776979,
+    "throughput_gap_session_vs_cloud_pose": 8.86925607341842,
+    "source_average_kib": 252.65533244870247,
+    "cache_average_kib": 839.0729983154565,
+    "cache_to_source_ratio": 3.321018361984569,
+    "sapiens_pose_only_hours": 35.2740801,
+    "remaining_after_60100_hours_from_session": 13.265621038620393,
+    "remaining_after_60100_hours_from_recent": 15.900081289466563
+  },
+  "limits": [
+    "Cloud GPU session-only latency has not been supplied.",
+    "The two pose-pipeline means use different input pools and hardware; no controlled hardware speed ranking is claimed.",
+    "Timing shares apply to this supplied log interval; worker download/decode times can overlap.",
+    "Whole-pool projections assume a constant rate and exclude additional outages and source repair.",
+    "331506 counts person records, not distinct image files.",
+    "No new inference, remote access, environment changes or patch deployment was performed."
+  ]
+}

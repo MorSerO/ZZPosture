@@ -1,0 +1,12 @@
+{"event": "stage", "model": "rtmw-l-384", "name": "validating_dataset"}
+{"event": "stage", "model": "rtmw-l-384", "name": "loading_model"}
+[runtime] [W:onnxruntime:, graph.cc:5337 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer '1709'. It is not used by any node and should be removed from the model.
+[runtime] [W:onnxruntime:, graph.cc:5337 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer '1701'. It is not used by any node and should be removed from the model.
+[runtime] [W:onnxruntime:, graph.cc:5337 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer '1706'. It is not used by any node and should be removed from the model.
+{"event": "stage", "model": "rtmw-l-384", "name": "gpu_model_probe"}
+{"event": "stage", "model": "rtmw-l-384", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "rtmw-l-384", "name": "evaluating", "images": 50, "persons": 120}
+{"event": "progress", "model": "rtmw-l-384", "images": 25, "total_images": 50, "persons": 43, "total_persons": 120}
+{"event": "progress", "model": "rtmw-l-384", "images": 50, "total_images": 50, "persons": 120, "total_persons": 120}
+{"event": "stage", "model": "rtmw-l-384", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "rtmw-l-384"}

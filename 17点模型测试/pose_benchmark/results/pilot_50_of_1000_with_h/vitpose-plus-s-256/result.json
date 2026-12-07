@@ -1,0 +1,174 @@
+{
+  "status": "complete",
+  "signature": "042de78dcaf1aa9e9d5209d538a760a906b9e2079a13d705c8dcbe7ac059b229",
+  "timestamp": "2026-10-30T10:51:59.497717Z",
+  "summary": {
+    "model_id": "vitpose-plus-s-256",
+    "model": "ViTPose++-S 256x192",
+    "family": "vitpose",
+    "device": "cuda",
+    "images": 50,
+    "persons": 127,
+    "labelled_keypoints": 1413,
+    "pck_bboxdiag_005_pct": 90.87048832271762,
+    "pck_bboxdiag_010_pct": 96.17834394904459,
+    "mean_error_px": 5.782518938875874,
+    "normalized_mean_error": 0.025198388692984172,
+    "mean_person_oks": 0.8784467173699441,
+    "coco_AP_pct": 80.8307901763187,
+    "coco_AP50_pct": 94.58376085387876,
+    "coco_AP75_pct": 86.89644196181541,
+    "coco_AP_medium_pct": 78.92336766855423,
+    "coco_AP_large_pct": 83.80931188479292,
+    "coco_AR_pct": 83.14960629921259,
+    "coco_AR50_pct": 95.2755905511811,
+    "coco_AR75_pct": 88.18897637795276,
+    "coco_AR_medium_pct": 80.65789473684211,
+    "coco_AR_large_pct": 86.86274509803921,
+    "mean_inference_ms": 4.052587400060367,
+    "p95_inference_ms": 5.862120006349868,
+    "mean_pose_pipeline_ms": 5.642545667080957,
+    "p95_pose_pipeline_ms": 7.504349993541832,
+    "pose_pipeline_persons_per_second": 177.22497237976762,
+    "mean_image_processing_ms": 16.461706000263803,
+    "image_read_seconds": 0.08952970008249395,
+    "loop_seconds": 0.8398667000001296,
+    "visualization_seconds": 0.02092920005088672,
+    "session_load_seconds": 0.13202959997579455,
+    "warmup_seconds": 0.20626889998675324,
+    "coco_eval_seconds": 0.02459300000919029,
+    "provider_probe_seconds": 0.5516551999899093,
+    "weight_MiB": 92.79996299743652,
+    "estimated_full_sample_seconds": 19.670852643149395,
+    "measured_model_wall_seconds": 1.7705469000211451
+  },
+  "protocol": {
+    "image_ids": [
+      361506,
+      82715,
+      80340,
+      245026,
+      411530,
+      541773,
+      293794,
+      554156,
+      205105,
+      530820,
+      190637,
+      161875,
+      69224,
+      163057,
+      334483,
+      186042,
+      373353,
+      409211,
+      18770,
+      4765,
+      350405,
+      355817,
+      426203,
+      286523,
+      326128,
+      245448,
+      391722,
+      171382,
+      515077,
+      6460,
+      303713,
+      465836,
+      257084,
+      97924,
+      438862,
+      569972,
+      230983,
+      230819,
+      341469,
+      392722,
+      465129,
+      369541,
+      378454,
+      51610,
+      73533,
+      493286,
+      488673,
+      291619,
+      380706,
+      52507
+    ],
+    "annotation_sha256": "788e2dae83c86bd547be7fab269d6399df5671063d29a61360cdb2cc370d2b14",
+    "weight_sha256": "4fa1d994578f76eb96e95f3cebecb6ebecd7021a85d16b4f4de8eb4441006da5",
+    "spec": {
+      "id": "vitpose-plus-s-256",
+      "family": "vitpose",
+      "label": "ViTPose++-S 256x192",
+      "input_size": [
+        192,
+        256
+      ],
+      "training": "ViTPose++, 6 datasets; easy_ViTPose ONNX export",
+      "color": "rgb",
+      "url": "https://huggingface.co/JunkyByte/easy_ViTPose/resolve/main/onnx/coco/vitpose-s-coco.onnx"
+    },
+    "device": "cuda",
+    "threads": 4,
+    "warmup": 50,
+    "source_sha256": "14b0b79bcc8478ab1940b80ce76ba4ee6602ef1e5679ef237cf7c6dc894fbf31",
+    "bbox": "GT xywh, aspect correction, padding 1.25",
+    "batch_size": 1,
+    "flip_test": false,
+    "precision": "FP32, TF32 disabled",
+    "pck": "Euclidean error <= threshold * original GT bbox diagonal; GT v>0",
+    "scoring": "mean nonnegative keypoint response, GT bbox score=1; no NMS"
+  },
+  "weight": {
+    "model": {
+      "id": "vitpose-plus-s-256",
+      "family": "vitpose",
+      "label": "ViTPose++-S 256x192",
+      "input_size": [
+        192,
+        256
+      ],
+      "training": "ViTPose++, 6 datasets; easy_ViTPose ONNX export",
+      "color": "rgb",
+      "url": "https://huggingface.co/JunkyByte/easy_ViTPose/resolve/main/onnx/coco/vitpose-s-coco.onnx"
+    },
+    "source_url": "https://huggingface.co/JunkyByte/easy_ViTPose/resolve/main/onnx/coco/vitpose-s-coco.onnx",
+    "sha256": "4fa1d994578f76eb96e95f3cebecb6ebecd7021a85d16b4f4de8eb4441006da5",
+    "bytes": 97307814,
+    "downloaded_at_unix": 1793355138.6888995
+  },
+  "provider_check": {
+    "profile_file": "pose_benchmark\\results\\pilot_50_of_1000_with_h\\vitpose-plus-s-256\\profile\\provider_2026-10-30_18-51-57_730.json",
+    "node_execution_counts": {
+      "CUDAExecutionProvider": 317,
+      "CPUExecutionProvider": 81
+    },
+    "heavy_cpu_nodes": [],
+    "color": "rgb"
+  },
+  "session_inputs": [
+    {
+      "name": "input_0",
+      "shape": [
+        "batch_size",
+        3,
+        256,
+        192
+      ],
+      "type": "tensor(float)"
+    }
+  ],
+  "session_outputs": [
+    {
+      "name": "output_0",
+      "shape": [
+        "batch_size",
+        17,
+        "Convoutput_0_dim_2",
+        "Convoutput_0_dim_3"
+      ],
+      "type": "tensor(float)"
+    }
+  ]
+}

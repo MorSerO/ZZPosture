@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-12",
+  "state": "passed",
+  "prediction_signature_reconstructed": true,
+  "teacher_all_AP_columns_match": true,
+  "first_saved_heatmap_cpu_decode_max_coordinate_delta_px": 6.103515625e-05,
+  "real_5b_network_executed": false,
+  "markdown_image_links": 11,
+  "csv_tables": 10,
+  "original_archive_and_extracted_files_unchanged": true
+}

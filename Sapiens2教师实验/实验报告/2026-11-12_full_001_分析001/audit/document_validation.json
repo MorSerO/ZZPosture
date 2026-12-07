@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-12",
+  "state": "passed",
+  "pages": 26,
+  "all_pages_within_bounds": true,
+  "embedded_chinese_fonts": {
+    "/AAAAAA+MicrosoftYaHei-0": true,
+    "/AAAAAB+MicrosoftYaHei-0": true,
+    "/AAAAAC+MicrosoftYaHei-0": true,
+    "/AAAAAA+MicrosoftYaHei-Bold-0": true,
+    "/AAAAAB+MicrosoftYaHei-Bold-0": true
+  },
+  "page_checks": [
+    {
+      "page": 1,
+      "chars": 594,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 2,
+      "chars": 684,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 3,
+      "chars": 549,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 4,
+      "chars": 742,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 5,
+      "chars": 924,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 6,
+      "chars": 756,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 7,
+      "chars": 960,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 8,
+      "chars": 207,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 9,
+      "chars": 199,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 10,
+      "chars": 634,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 11,
+      "chars": 117,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 12,
+      "chars": 176,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 13,
+      "chars": 159,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 14,
+      "chars": 619,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 15,
+      "chars": 101,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 16,
+      "chars": 602,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 17,
+      "chars": 234,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 18,
+      "chars": 689,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 19,
+      "chars": 388,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 20,
+      "chars": 670,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 21,
+      "chars": 104,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 22,
+      "chars": 227,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 23,
+      "chars": 112,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 24,
+      "chars": 467,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 25,
+      "chars": 875,
+      "text_outside_bounds": 0
+    },
+    {
+      "page": 26,
+      "chars": 899,
+      "text_outside_bounds": 0
+    }
+  ],
+  "document_date_metadata_removed": true
+}

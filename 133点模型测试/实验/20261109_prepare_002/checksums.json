@@ -1,0 +1,14 @@
+{
+  "dataset_receipt.json": "d09742d3a644fdb6a0cebadf16a4b6ee4d68ccea0c02b401eb85391698df0ddf",
+  "delivery_validation.json": "9a85b7510d36304011db59ed202f199c9e6ce9536b0b9868d4e37290e7e6ad3f",
+  "model_preparation.json": "67c4b94dd808c26fbdc3df2cee5b5bf5f9b2141d605d892d493c5930175f59c0",
+  "status.json": "0e8b9bc80e4582238211cbcdbd3788b09ce836bb97186287b46a0353ce75b9f4",
+  "code/check_downloads.py": "2a7f18b0a2482bf2c82d7c58e6ac65e1cb59f13a8d53f5c3e6d3fd00ce1e0ddf",
+  "code/onnx_metadata.py": "d682646956e7baff8b395f425f641cd79f93e45dbb695f4010792b60a2c8ed11",
+  "code/prepare_local_assets.py": "501321c7159b1968c22af7546243a01fd3693d8cdea87ec48b4b341e4ef24ebb",
+  "code/validate_prepared_assets.py": "ce16fcc10888ef6eb727ae443b727eb50b2f226cb2df269344b1970921d51053",
+  "inputs/download_manifest.json": "61ad143cf4a93711086b5116f7de676013b9a5ec581f9d0ff6fe986b3c254cad",
+  "provenance/first_preparation_diagnosis.json": "f373debbe541f0ad04f7c11125164e148366d22bf4006c78ea68afaef4e1ec5c",
+  "provenance/initial_subset_checksums.json": "250489f28ce2264cb5fa0c606605479bf3866693f6987d2284e3f1022508ca37",
+  "provenance/initial_subset_README.md": "f0a82ae84cf83d09166b5832eab229c62e63138735220a4433f51cb04daf1fa9"
+}

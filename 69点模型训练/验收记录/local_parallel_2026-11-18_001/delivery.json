@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-18",
+  "state": "ready",
+  "labels": {
+    "date": "2026-11-18",
+    "state": "ready",
+    "snapshot_method": "checkpointed_sqlite_copy",
+    "index_bytes": 1822941184,
+    "dataset_fingerprint": "d29f95cd26b5140d36a8245d89145d93dfbf82e3685b48c00a7d3d689ea42e32",
+    "records_by_role": {
+      "train": 331506,
+      "val": 13937,
+      "quality_train": 14040,
+      "quality_val": 3562,
+      "calibration_prob": 4976,
+      "calibration_set": 4946,
+      "test": 6846
+    },
+    "teacher_records": {
+      "dwpose-l-384": 331506,
+      "metrabs-xl-384": 331506,
+      "rtmw-l-384": 331506,
+      "sapiens2-5b": 331506,
+      "vitpose-plus-h-133": 331506
+    },
+    "bound_training_images": 120814
+  },
+  "index_sha256": "f5e79b411867ad1ecdbafc85cfd5b77641feaceabb594245380687ca64f97bd2",
+  "gpu": {
+    "date": "2026-11-18",
+    "state": "passed",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_mib": 8123,
+    "input_hw": [
+      384,
+      288
+    ],
+    "batch_size": 8,
+    "grad_accum": 8,
+    "quality_batch": 128,
+    "synthetic_checks": {
+      "pretrain": {
+        "parameters": 59925491,
+        "optimizer_updates": 2,
+        "peak_allocated_mib": 1505.6,
+        "peak_reserved_mib": 1588.0,
+        "seconds": 20.965
+      },
+      "pose": {
+        "parameters": 59925491,
+        "optimizer_updates": 2,
+        "peak_allocated_mib": 2889.9,
+        "peak_reserved_mib": 3090.0,
+        "seconds": 9.299
+      },
+      "quality": {
+        "parameters": 59925491,
+        "optimizer_updates": 2,
+        "peak_allocated_mib": 281.5,
+        "peak_reserved_mib": 312.0,
+        "seconds": 0.329
+      }
+    }
+  },
+  "real_input_probe": {
+    "date": "2026-11-18",
+    "state": "passed",
+    "real_sources": {
+      "coco2017": {
+        "image_shape": [
+          3,
+          384,
+          288
+        ],
+        "valid_weighted_points": 67
+      },
+      "gpa": {
+        "image_shape": [
+          3,
+          384,
+          288
+        ],
+        "valid_weighted_points": 69
+      },
+      "openimages": {
+        "image_shape": [
+          3,
+          384,
+          288
+        ],
+        "valid_weighted_points": 60
+      }
+    },
+    "used_existing_image_bytes": true,
+    "formal_training_started": false
+  },
+  "commands_verified": true,
+  "windows_entrypoint_verified": true,
+  "runtime_matches_cloud_release": true,
+  "configurable_local_image_cache_gib": 2,
+  "source_release_sha256": "0c84ebda40f1726f242b5df0574a42baf99b57943fe970dbf83628c42901b953",
+  "formal_training_started": false,
+  "cloud_connected": false
+}

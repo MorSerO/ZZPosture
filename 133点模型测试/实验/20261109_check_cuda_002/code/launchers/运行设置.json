@@ -1,0 +1,16 @@
+{
+  "python": "D:/conda_envs/pose-bench/python.exe",
+  "models": [
+    "dwpose-m-256",
+    "dwpose-l-384",
+    "rtmw-l-256",
+    "rtmw-l-384",
+    "vitpose-plus-s-133",
+    "vitpose-plus-b-133",
+    "vitpose-plus-l-133",
+    "vitpose-plus-h-133"
+  ],
+  "warmup": 50,
+  "threads": 4,
+  "visualizations": 4
+}

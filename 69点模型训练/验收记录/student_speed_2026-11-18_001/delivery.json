@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-18",
+  "state": "passed",
+  "patch_bytes": 55408,
+  "patch_sha256": "457814968347c723e099e95de2d43b4fc2b6e644660bba91e2661409198fc2bf",
+  "source_zip_sha256": "1243680d71de74e43ab8f67eedaf6d609bfc4dbbae3c914209acb91fe4211371",
+  "unit_tests": 99,
+  "isolated_workflow_commands": 28,
+  "linux_and_windows_resume_equivalence": true,
+  "input_replay_pixels_and_order_equal": true,
+  "directory_scans_old": 48,
+  "directory_scans_new": 1,
+  "actual_cloud_training_speed_measured": false
+}

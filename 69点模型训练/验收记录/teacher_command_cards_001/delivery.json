@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-14",
+  "state": "passed",
+  "documentation_only": true,
+  "changed_zip_entries": [
+    "pose69-training/docs/TEACHER_COLLABORATION.md",
+    "pose69-training/release_manifest.json"
+  ],
+  "runtime_sources_unchanged": true,
+  "cloud_patch_unchanged": true,
+  "cloud_patch_sha256": "ee3dfef2fa6a4dee7f87dc2a7d863c256519b8cd0680f4288250e8341bc05673",
+  "source_zip_bytes": 212928,
+  "source_zip_sha256": "14c29262475ae5f99261649de3be9b5bd3b25456cfb00340280f1a3413943c3d",
+  "bash_syntax": "passed",
+  "powershell_syntax": "passed",
+  "no_training_or_environment_mutations": true
+}

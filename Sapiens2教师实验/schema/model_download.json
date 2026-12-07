@@ -1,0 +1,29 @@
+{
+  "repo_id": "facebook/sapiens2-pose-5b",
+  "revision": "ada1f29aa1fd454ca28665c700923a0101b6b24f",
+  "files": {
+    "config.json": {
+      "bytes": 22055,
+      "sha256": "a7209c6229272341760ca4ef77be107e09d82ed8fc53bf10c8d225f0a3282b59"
+    },
+    "model.safetensors": {
+      "bytes": 20480899148,
+      "sha256": "b4848da8691c72e14d3ff71319f077363107129bf4128019eb39d072129b2a52"
+    },
+    "preprocessor_config.json": {
+      "bytes": 476,
+      "sha256": "c63123e8d940368bb27f2011cfb45e23f5add5d0a73c10b717f114b2ec1dc858"
+    }
+  },
+  "license_url": "https://github.com/facebookresearch/sapiens2/blob/main/LICENSE.md",
+  "architecture": {
+    "hidden_size": 2432,
+    "layers": 56,
+    "attention_heads": 32,
+    "keypoints": 308,
+    "input_hw": [
+      1024,
+      768
+    ]
+  }
+}

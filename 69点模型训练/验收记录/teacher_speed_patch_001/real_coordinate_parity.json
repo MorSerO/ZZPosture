@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-14",
+  "state": "passed",
+  "backend": "existing real DWPose CPU model",
+  "people": 4,
+  "checks": [
+    {
+      "annotation_id": 460314,
+      "point_count": 133,
+      "max_coordinate_difference_px": 0.0,
+      "response_difference": 0.0
+    },
+    {
+      "annotation_id": 471705,
+      "point_count": 133,
+      "max_coordinate_difference_px": 0.0,
+      "response_difference": 0.0
+    },
+    {
+      "annotation_id": 455578,
+      "point_count": 133,
+      "max_coordinate_difference_px": 0.0,
+      "response_difference": 0.0
+    },
+    {
+      "annotation_id": 487344,
+      "point_count": 133,
+      "max_coordinate_difference_px": 0.0,
+      "response_difference": 0.0
+    }
+  ],
+  "model_weights_downloaded": false,
+  "cloud_gpu_verified": false,
+  "original_sealed_predictions_modified": false
+}

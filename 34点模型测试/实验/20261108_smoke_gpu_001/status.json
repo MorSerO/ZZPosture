@@ -1,0 +1,27 @@
+{
+  "state": "failed",
+  "models_computed": 0,
+  "failed_models": [
+    {
+      "model_id": "metrabs-s-256",
+      "reason": "gpu_convolution_placement_not_verified",
+      "exit_code": 0
+    },
+    {
+      "model_id": "metrabs-s-384",
+      "reason": "gpu_convolution_placement_not_verified",
+      "exit_code": 0
+    },
+    {
+      "model_id": "metrabs-l-384",
+      "reason": "gpu_convolution_placement_not_verified",
+      "exit_code": 0
+    },
+    {
+      "model_id": "metrabs-xl-384",
+      "reason": "gpu_convolution_placement_not_verified",
+      "exit_code": 0
+    }
+  ],
+  "elapsed_seconds": 660.7439473690001
+}

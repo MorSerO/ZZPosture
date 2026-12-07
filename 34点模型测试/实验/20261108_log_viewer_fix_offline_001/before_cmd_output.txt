@@ -1,0 +1,6 @@
+'nul' is not recognized as an internal or external command,
+operable program or batch file.
+'xe' is not recognized as an internal or external command,
+operable program or batch file.
+
+Press any key to continue . . . 

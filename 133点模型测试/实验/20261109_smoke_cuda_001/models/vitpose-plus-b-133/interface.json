@@ -1,0 +1,86 @@
+{
+  "model_id": "vitpose-plus-b-133",
+  "input_shape": [
+    1,
+    3,
+    256,
+    192
+  ],
+  "dtype": "float32",
+  "output_shapes": [
+    [
+      1,
+      133,
+      64,
+      48
+    ]
+  ],
+  "target_keypoints": 133,
+  "decoded_shape": [
+    133,
+    2
+  ],
+  "layout": "COCO-WholeBody133 publishing order",
+  "first_image_id": 210789,
+  "first_annotation_id": 460314,
+  "crop_affine": [
+    [
+      0.6701313853263855,
+      0.0,
+      -37.43731689453125
+    ],
+    [
+      0.0,
+      0.6710084676742554,
+      -57.79228210449219
+    ]
+  ],
+  "center": [
+    198.375,
+    276.1400146484375
+  ],
+  "scale": [
+    285.01873779296875,
+    380.0249938964844
+  ],
+  "effective_preprocess": {
+    "id": "vitpose-plus-b-133",
+    "label": "ViTPose++-B",
+    "model_file": "模型/vitpose-plus-b-133/vitpose-b-wholebody.onnx",
+    "graph_sha256": "017c08e161bfa2c72a96297b3b6de975ecd83c65c4fd56fb5b0bfc1298709069",
+    "floating_initializer_M": 90.025349,
+    "input_size_wh": [
+      192,
+      256
+    ],
+    "decoder": "heatmap",
+    "color": "rgb",
+    "mean": [
+      123.675,
+      116.28,
+      103.53
+    ],
+    "std": [
+      58.395,
+      57.12,
+      57.375
+    ],
+    "padding": 1.25,
+    "simcc_split_ratio": 2.0,
+    "dark_kernel": 11,
+    "keypoints": 133,
+    "layout": "COCO-WholeBody133",
+    "precision": "FP32"
+  },
+  "provider_acceptance": {
+    "node_execution_counts": {
+      "CUDAExecutionProvider": 317,
+      "CPUExecutionProvider": 81
+    },
+    "cuda_heavy_events": 76,
+    "heavy_cpu_nodes": [],
+    "state": "passed",
+    "trace_file": "trace.json",
+    "trace_timestamps": "relative microseconds from first event"
+  }
+}

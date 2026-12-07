@@ -1,0 +1,39 @@
+test_help_and_offline_data_verification (test_delivery.DeliveryTests.test_help_and_offline_data_verification) ... ok
+test_log_viewer_follows_series_checks_then_current_stage (test_delivery.DeliveryTests.test_log_viewer_follows_series_checks_then_current_stage) ... ok
+test_report_outputs_and_candidate_mappings_are_separate (test_delivery.DeliveryTests.test_report_outputs_and_candidate_mappings_are_separate) ... D:\Personal Documents\2026个人项目\Sapiens2教师实验\.cache\test-env\Lib\site-packages\matplotlib\_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+D:\Personal Documents\2026个人项目\Sapiens2教师实验\.cache\test-env\Lib\site-packages\matplotlib\_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+D:\Personal Documents\2026个人项目\Sapiens2教师实验\.cache\test-env\Lib\site-packages\matplotlib\_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+D:\Personal Documents\2026个人项目\Sapiens2教师实验\.cache\test-env\Lib\site-packages\matplotlib\_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In D:\Personal Documents\2026个人项目\Sapiens2教师实验\.cache\test-env\Lib\site-packages\matplotlib\mpl-data\stylelib\classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In D:\Personal Documents\2026个人项目\Sapiens2教师实验\.cache\test-env\Lib\site-packages\matplotlib\mpl-data\stylelib\classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+ok
+test_shell_entries_use_LF_and_no_experiment_state_is_in_source (test_delivery.DeliveryTests.test_shell_entries_use_LF_and_no_experiment_state_is_in_source) ... ok
+test_native_crop_uses_real_1k_shape_and_rgb_normalization (test_program.NativeAPITests.test_native_crop_uses_real_1k_shape_and_rgb_normalization) ... ok
+test_native_udp_decode_restores_original_box_center (test_program.NativeAPITests.test_native_udp_decode_restores_original_box_center) ... ok
+test_random_tiny_network_roundtrip_and_flip_API (test_program.NativeAPITests.test_random_tiny_network_roundtrip_and_flip_API) ... Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 489.25it/s]
+Loading weights:   0%|          | 0/62 [00:00<?, ?it/s]Loading weights: 100%|██████████| 62/62 [00:00<00:00, 11174.24it/s]
+ok
+test_CPU_cannot_be_accepted_by_GPU_check (test_program.ProgramTests.test_CPU_cannot_be_accepted_by_GPU_check) ... ok
+test_actual_public_mapping_is_not_first_23_indices (test_program.ProgramTests.test_actual_public_mapping_is_not_first_23_indices) ... ok
+test_download_allowlist_and_cached_hashes (test_program.ProgramTests.test_download_allowlist_and_cached_hashes) ... ok
+test_duplicate_missing_nonfinite_predictions_rejected (test_program.ProgramTests.test_duplicate_missing_nonfinite_predictions_rejected) ... ok
+test_empty_or_cpu_only_GPU_profile_rejected (test_program.ProgramTests.test_empty_or_cpu_only_GPU_profile_rejected) ... ok
+test_jpeg_metadata_cleanup_preserves_pixels_and_orientation (test_program.ProgramTests.test_jpeg_metadata_cleanup_preserves_pixels_and_orientation) ... ok
+test_mask_float_visibility_and_invalid_foot (test_program.ProgramTests.test_mask_float_visibility_and_invalid_foot) ... ok
+test_perfect_and_large_error_denominators (test_program.ProgramTests.test_perfect_and_large_error_denominators) ... ok
+test_perfect_body_and_foot_AP (test_program.ProgramTests.test_perfect_body_and_foot_AP) ... ok
+test_real_cohort_and_saved_baseline_AP_match (test_program.ProgramTests.test_real_cohort_and_saved_baseline_AP_match) ... ok
+test_resume_integrity_signature_and_environment (test_program.ProgramTests.test_resume_integrity_signature_and_environment) ... ok
+test_wrong_CUDA_runtime_detected_before_loading_weights (test_program.ProgramTests.test_wrong_CUDA_runtime_detected_before_loading_weights) ... ok
+test_zero_response_does_not_remove_pck_points (test_program.ProgramTests.test_zero_response_does_not_remove_pck_points) ... ok
+test_schema_preserves_original_69_ids_and_explicit_gaps (test_target69.Target69Tests.test_schema_preserves_original_69_ids_and_explicit_gaps) ... ok
+test_unmapped_points_are_not_zero_coordinates_or_counted_correct (test_target69.Target69Tests.test_unmapped_points_are_not_zero_coordinates_or_counted_correct) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 28.789s
+
+OK

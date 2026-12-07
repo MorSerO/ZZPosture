@@ -1,0 +1,8 @@
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "validating_dataset"}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "loading_model"}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "gpu_model_probe"}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "evaluating", "images": 5, "persons": 6}
+{"event": "progress", "model": "vitpose-plus-h-133", "images": 5, "total_images": 5, "persons": 6, "total_persons": 6}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "vitpose-plus-h-133"}

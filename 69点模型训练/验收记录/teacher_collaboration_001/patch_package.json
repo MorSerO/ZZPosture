@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-14",
+  "patch_bytes": 38727,
+  "patch_sha256": "ee3dfef2fa6a4dee7f87dc2a7d863c256519b8cd0680f4288250e8341bc05673",
+  "file_count": 11,
+  "payload": [
+    {
+      "path": "code/pose69train/teacher_io.py",
+      "bytes": 20309,
+      "sha256": "e603d9d6c12751f849437e37b251c422b1a0e9952b26cbf89a2bfeb86a6521fd",
+      "accepted_before_sha256": [
+        "3d22b0e7cfbb6208a56def3d97512be7c07102dd80fd277c36522347eba8edbd"
+      ]
+    },
+    {
+      "path": "code/pose69train/teachers.py",
+      "bytes": 17369,
+      "sha256": "c86e9fa69f14a72eb348346defd0b24e191563dde37f818b9110cd7e59dd7b64",
+      "accepted_before_sha256": [
+        "8deec06fb85d3066ff8cf6d1f1210c7a2ded564c288a97b0303f4567be98ef29"
+      ]
+    },
+    {
+      "path": "code/pose69train/cli.py",
+      "bytes": 15904,
+      "sha256": "61ee2f5ed2f593badabe88c1c76404eb1ce526542608c3cb9729c680ae670002",
+      "accepted_before_sha256": [
+        "0f2d4c0cba5cb0040b25d6cc5dac97beec29722db27081132fbf6b0e066c41dc"
+      ]
+    },
+    {
+      "path": "code/pose69train/cooperation.py",
+      "bytes": 19459,
+      "sha256": "eace33c135d730be1a3d912308b67d71f2f8a8d54171b3dcef7a445d21279cae",
+      "accepted_before_sha256": [
+        null
+      ]
+    },
+    {
+      "path": "code/pose69train/storage.py",
+      "bytes": 10696,
+      "sha256": "5f902b716cb3a6bee7e8d1f5292a9db8802fd56044964c84ae2e9354cf2c2ee3",
+      "accepted_before_sha256": [
+        "c8c86e84735d9b64321835973a4a054a96b3aef4d93e9ec34cd80a8db6ecd80c"
+      ]
+    },
+    {
+      "path": "code/pose69train/image_cache.py",
+      "bytes": 1925,
+      "sha256": "91e6b239c56184573f87caaca624be6de000ec06001c399d47f644af97846233",
+      "accepted_before_sha256": [
+        "4fd8e78f602bc19e99d06f585d4d3796001bd15dcc1e0db8cfb569af210a8c5f"
+      ]
+    }
+  ]
+}

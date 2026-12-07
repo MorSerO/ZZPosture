@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-13",
+  "state": "planning_review_passed",
+  "sources_reviewed": 8,
+  "sample_budgets_are_recommendations_only": true,
+  "partial_69_target_coverage_checked": true,
+  "teacher_source_files_unchanged": true,
+  "flash_initialization_shape_map_only": true,
+  "initialization_policy_selected": true,
+  "actual_weights_loaded": false,
+  "new_dataset_downloaded": false,
+  "training_or_calibration_run": false
+}

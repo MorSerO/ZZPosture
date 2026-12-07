@@ -1,0 +1,4342 @@
+[
+  {
+    "source_features_key": "0.0.weight",
+    "target_backbone_key": "stem.0.weight",
+    "source_shape": [
+      96,
+      3,
+      4,
+      4
+    ],
+    "target_shape": [
+      96,
+      3,
+      4,
+      4
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "0.1.weight",
+    "target_backbone_key": "stem.1.norm.weight",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "0.0.bias",
+    "target_backbone_key": "stem.0.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "0.1.bias",
+    "target_backbone_key": "stem.1.norm.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.0.layer_scale",
+    "target_backbone_key": "stages.0.0.scale",
+    "source_shape": [
+      96,
+      1,
+      1
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "1.0.block.0.weight",
+    "target_backbone_key": "stages.0.0.spatial.weight",
+    "source_shape": [
+      96,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      96,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.0.block.0.bias",
+    "target_backbone_key": "stages.0.0.spatial.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.0.block.2.weight",
+    "target_backbone_key": "stages.0.0.norm.norm.weight",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.0.block.2.bias",
+    "target_backbone_key": "stages.0.0.norm.norm.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.0.block.3.weight",
+    "target_backbone_key": "stages.0.0.expand.weight",
+    "source_shape": [
+      384,
+      96
+    ],
+    "target_shape": [
+      384,
+      96,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "1.0.block.3.bias",
+    "target_backbone_key": "stages.0.0.expand.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.0.block.5.weight",
+    "target_backbone_key": "stages.0.0.reduce.weight",
+    "source_shape": [
+      96,
+      384
+    ],
+    "target_shape": [
+      96,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "1.0.block.5.bias",
+    "target_backbone_key": "stages.0.0.reduce.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.1.layer_scale",
+    "target_backbone_key": "stages.0.1.scale",
+    "source_shape": [
+      96,
+      1,
+      1
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "1.1.block.0.weight",
+    "target_backbone_key": "stages.0.1.spatial.weight",
+    "source_shape": [
+      96,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      96,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.1.block.0.bias",
+    "target_backbone_key": "stages.0.1.spatial.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.1.block.2.weight",
+    "target_backbone_key": "stages.0.1.norm.norm.weight",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.1.block.2.bias",
+    "target_backbone_key": "stages.0.1.norm.norm.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.1.block.3.weight",
+    "target_backbone_key": "stages.0.1.expand.weight",
+    "source_shape": [
+      384,
+      96
+    ],
+    "target_shape": [
+      384,
+      96,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "1.1.block.3.bias",
+    "target_backbone_key": "stages.0.1.expand.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.1.block.5.weight",
+    "target_backbone_key": "stages.0.1.reduce.weight",
+    "source_shape": [
+      96,
+      384
+    ],
+    "target_shape": [
+      96,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "1.1.block.5.bias",
+    "target_backbone_key": "stages.0.1.reduce.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.2.layer_scale",
+    "target_backbone_key": "stages.0.2.scale",
+    "source_shape": [
+      96,
+      1,
+      1
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "1.2.block.0.weight",
+    "target_backbone_key": "stages.0.2.spatial.weight",
+    "source_shape": [
+      96,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      96,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.2.block.0.bias",
+    "target_backbone_key": "stages.0.2.spatial.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.2.block.2.weight",
+    "target_backbone_key": "stages.0.2.norm.norm.weight",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.2.block.2.bias",
+    "target_backbone_key": "stages.0.2.norm.norm.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.2.block.3.weight",
+    "target_backbone_key": "stages.0.2.expand.weight",
+    "source_shape": [
+      384,
+      96
+    ],
+    "target_shape": [
+      384,
+      96,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "1.2.block.3.bias",
+    "target_backbone_key": "stages.0.2.expand.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "1.2.block.5.weight",
+    "target_backbone_key": "stages.0.2.reduce.weight",
+    "source_shape": [
+      96,
+      384
+    ],
+    "target_shape": [
+      96,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "1.2.block.5.bias",
+    "target_backbone_key": "stages.0.2.reduce.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.0.layer_scale",
+    "target_backbone_key": "stages.1.0.scale",
+    "source_shape": [
+      192,
+      1,
+      1
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "3.0.block.0.weight",
+    "target_backbone_key": "stages.1.0.spatial.weight",
+    "source_shape": [
+      192,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      192,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.0.block.0.bias",
+    "target_backbone_key": "stages.1.0.spatial.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.0.block.2.weight",
+    "target_backbone_key": "stages.1.0.norm.norm.weight",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.0.block.2.bias",
+    "target_backbone_key": "stages.1.0.norm.norm.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.0.block.3.weight",
+    "target_backbone_key": "stages.1.0.expand.weight",
+    "source_shape": [
+      768,
+      192
+    ],
+    "target_shape": [
+      768,
+      192,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "3.0.block.3.bias",
+    "target_backbone_key": "stages.1.0.expand.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.0.block.5.weight",
+    "target_backbone_key": "stages.1.0.reduce.weight",
+    "source_shape": [
+      192,
+      768
+    ],
+    "target_shape": [
+      192,
+      768,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "3.0.block.5.bias",
+    "target_backbone_key": "stages.1.0.reduce.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.1.layer_scale",
+    "target_backbone_key": "stages.1.1.scale",
+    "source_shape": [
+      192,
+      1,
+      1
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "3.1.block.0.weight",
+    "target_backbone_key": "stages.1.1.spatial.weight",
+    "source_shape": [
+      192,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      192,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.1.block.0.bias",
+    "target_backbone_key": "stages.1.1.spatial.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.1.block.2.weight",
+    "target_backbone_key": "stages.1.1.norm.norm.weight",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.1.block.2.bias",
+    "target_backbone_key": "stages.1.1.norm.norm.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.1.block.3.weight",
+    "target_backbone_key": "stages.1.1.expand.weight",
+    "source_shape": [
+      768,
+      192
+    ],
+    "target_shape": [
+      768,
+      192,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "3.1.block.3.bias",
+    "target_backbone_key": "stages.1.1.expand.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.1.block.5.weight",
+    "target_backbone_key": "stages.1.1.reduce.weight",
+    "source_shape": [
+      192,
+      768
+    ],
+    "target_shape": [
+      192,
+      768,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "3.1.block.5.bias",
+    "target_backbone_key": "stages.1.1.reduce.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.2.layer_scale",
+    "target_backbone_key": "stages.1.2.scale",
+    "source_shape": [
+      192,
+      1,
+      1
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "3.2.block.0.weight",
+    "target_backbone_key": "stages.1.2.spatial.weight",
+    "source_shape": [
+      192,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      192,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.2.block.0.bias",
+    "target_backbone_key": "stages.1.2.spatial.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.2.block.2.weight",
+    "target_backbone_key": "stages.1.2.norm.norm.weight",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.2.block.2.bias",
+    "target_backbone_key": "stages.1.2.norm.norm.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.2.block.3.weight",
+    "target_backbone_key": "stages.1.2.expand.weight",
+    "source_shape": [
+      768,
+      192
+    ],
+    "target_shape": [
+      768,
+      192,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "3.2.block.3.bias",
+    "target_backbone_key": "stages.1.2.expand.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "3.2.block.5.weight",
+    "target_backbone_key": "stages.1.2.reduce.weight",
+    "source_shape": [
+      192,
+      768
+    ],
+    "target_shape": [
+      192,
+      768,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "3.2.block.5.bias",
+    "target_backbone_key": "stages.1.2.reduce.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "2.0.weight",
+    "target_backbone_key": "down.0.0.norm.weight",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "2.1.weight",
+    "target_backbone_key": "down.0.1.weight",
+    "source_shape": [
+      192,
+      96,
+      2,
+      2
+    ],
+    "target_shape": [
+      192,
+      96,
+      2,
+      2
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "2.0.bias",
+    "target_backbone_key": "down.0.0.norm.bias",
+    "source_shape": [
+      96
+    ],
+    "target_shape": [
+      96
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "2.1.bias",
+    "target_backbone_key": "down.0.1.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.0.layer_scale",
+    "target_backbone_key": "stages.2.0.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.0.block.0.weight",
+    "target_backbone_key": "stages.2.0.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.0.block.0.bias",
+    "target_backbone_key": "stages.2.0.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.0.block.2.weight",
+    "target_backbone_key": "stages.2.0.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.0.block.2.bias",
+    "target_backbone_key": "stages.2.0.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.0.block.3.weight",
+    "target_backbone_key": "stages.2.0.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.0.block.3.bias",
+    "target_backbone_key": "stages.2.0.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.0.block.5.weight",
+    "target_backbone_key": "stages.2.0.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.0.block.5.bias",
+    "target_backbone_key": "stages.2.0.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.1.layer_scale",
+    "target_backbone_key": "stages.2.1.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.1.block.0.weight",
+    "target_backbone_key": "stages.2.1.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.1.block.0.bias",
+    "target_backbone_key": "stages.2.1.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.1.block.2.weight",
+    "target_backbone_key": "stages.2.1.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.1.block.2.bias",
+    "target_backbone_key": "stages.2.1.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.1.block.3.weight",
+    "target_backbone_key": "stages.2.1.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.1.block.3.bias",
+    "target_backbone_key": "stages.2.1.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.1.block.5.weight",
+    "target_backbone_key": "stages.2.1.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.1.block.5.bias",
+    "target_backbone_key": "stages.2.1.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.2.layer_scale",
+    "target_backbone_key": "stages.2.2.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.2.block.0.weight",
+    "target_backbone_key": "stages.2.2.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.2.block.0.bias",
+    "target_backbone_key": "stages.2.2.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.2.block.2.weight",
+    "target_backbone_key": "stages.2.2.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.2.block.2.bias",
+    "target_backbone_key": "stages.2.2.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.2.block.3.weight",
+    "target_backbone_key": "stages.2.2.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.2.block.3.bias",
+    "target_backbone_key": "stages.2.2.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.2.block.5.weight",
+    "target_backbone_key": "stages.2.2.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.2.block.5.bias",
+    "target_backbone_key": "stages.2.2.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.3.layer_scale",
+    "target_backbone_key": "stages.2.3.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.3.block.0.weight",
+    "target_backbone_key": "stages.2.3.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.3.block.0.bias",
+    "target_backbone_key": "stages.2.3.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.3.block.2.weight",
+    "target_backbone_key": "stages.2.3.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.3.block.2.bias",
+    "target_backbone_key": "stages.2.3.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.3.block.3.weight",
+    "target_backbone_key": "stages.2.3.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.3.block.3.bias",
+    "target_backbone_key": "stages.2.3.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.3.block.5.weight",
+    "target_backbone_key": "stages.2.3.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.3.block.5.bias",
+    "target_backbone_key": "stages.2.3.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.4.layer_scale",
+    "target_backbone_key": "stages.2.4.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.4.block.0.weight",
+    "target_backbone_key": "stages.2.4.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.4.block.0.bias",
+    "target_backbone_key": "stages.2.4.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.4.block.2.weight",
+    "target_backbone_key": "stages.2.4.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.4.block.2.bias",
+    "target_backbone_key": "stages.2.4.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.4.block.3.weight",
+    "target_backbone_key": "stages.2.4.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.4.block.3.bias",
+    "target_backbone_key": "stages.2.4.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.4.block.5.weight",
+    "target_backbone_key": "stages.2.4.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.4.block.5.bias",
+    "target_backbone_key": "stages.2.4.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.5.layer_scale",
+    "target_backbone_key": "stages.2.5.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.5.block.0.weight",
+    "target_backbone_key": "stages.2.5.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.5.block.0.bias",
+    "target_backbone_key": "stages.2.5.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.5.block.2.weight",
+    "target_backbone_key": "stages.2.5.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.5.block.2.bias",
+    "target_backbone_key": "stages.2.5.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.5.block.3.weight",
+    "target_backbone_key": "stages.2.5.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.5.block.3.bias",
+    "target_backbone_key": "stages.2.5.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.5.block.5.weight",
+    "target_backbone_key": "stages.2.5.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.5.block.5.bias",
+    "target_backbone_key": "stages.2.5.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.6.layer_scale",
+    "target_backbone_key": "stages.2.6.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.6.block.0.weight",
+    "target_backbone_key": "stages.2.6.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.6.block.0.bias",
+    "target_backbone_key": "stages.2.6.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.6.block.2.weight",
+    "target_backbone_key": "stages.2.6.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.6.block.2.bias",
+    "target_backbone_key": "stages.2.6.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.6.block.3.weight",
+    "target_backbone_key": "stages.2.6.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.6.block.3.bias",
+    "target_backbone_key": "stages.2.6.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.6.block.5.weight",
+    "target_backbone_key": "stages.2.6.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.6.block.5.bias",
+    "target_backbone_key": "stages.2.6.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.7.layer_scale",
+    "target_backbone_key": "stages.2.7.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.7.block.0.weight",
+    "target_backbone_key": "stages.2.7.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.7.block.0.bias",
+    "target_backbone_key": "stages.2.7.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.7.block.2.weight",
+    "target_backbone_key": "stages.2.7.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.7.block.2.bias",
+    "target_backbone_key": "stages.2.7.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.7.block.3.weight",
+    "target_backbone_key": "stages.2.7.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.7.block.3.bias",
+    "target_backbone_key": "stages.2.7.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.7.block.5.weight",
+    "target_backbone_key": "stages.2.7.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.7.block.5.bias",
+    "target_backbone_key": "stages.2.7.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.8.layer_scale",
+    "target_backbone_key": "stages.2.8.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.8.block.0.weight",
+    "target_backbone_key": "stages.2.8.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.8.block.0.bias",
+    "target_backbone_key": "stages.2.8.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.8.block.2.weight",
+    "target_backbone_key": "stages.2.8.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.8.block.2.bias",
+    "target_backbone_key": "stages.2.8.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.8.block.3.weight",
+    "target_backbone_key": "stages.2.8.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.8.block.3.bias",
+    "target_backbone_key": "stages.2.8.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.8.block.5.weight",
+    "target_backbone_key": "stages.2.8.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.8.block.5.bias",
+    "target_backbone_key": "stages.2.8.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.9.layer_scale",
+    "target_backbone_key": "stages.2.9.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.9.block.0.weight",
+    "target_backbone_key": "stages.2.9.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.9.block.0.bias",
+    "target_backbone_key": "stages.2.9.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.9.block.2.weight",
+    "target_backbone_key": "stages.2.9.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.9.block.2.bias",
+    "target_backbone_key": "stages.2.9.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.9.block.3.weight",
+    "target_backbone_key": "stages.2.9.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.9.block.3.bias",
+    "target_backbone_key": "stages.2.9.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.9.block.5.weight",
+    "target_backbone_key": "stages.2.9.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.9.block.5.bias",
+    "target_backbone_key": "stages.2.9.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.10.layer_scale",
+    "target_backbone_key": "stages.2.10.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.10.block.0.weight",
+    "target_backbone_key": "stages.2.10.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.10.block.0.bias",
+    "target_backbone_key": "stages.2.10.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.10.block.2.weight",
+    "target_backbone_key": "stages.2.10.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.10.block.2.bias",
+    "target_backbone_key": "stages.2.10.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.10.block.3.weight",
+    "target_backbone_key": "stages.2.10.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.10.block.3.bias",
+    "target_backbone_key": "stages.2.10.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.10.block.5.weight",
+    "target_backbone_key": "stages.2.10.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.10.block.5.bias",
+    "target_backbone_key": "stages.2.10.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.11.layer_scale",
+    "target_backbone_key": "stages.2.11.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.11.block.0.weight",
+    "target_backbone_key": "stages.2.11.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.11.block.0.bias",
+    "target_backbone_key": "stages.2.11.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.11.block.2.weight",
+    "target_backbone_key": "stages.2.11.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.11.block.2.bias",
+    "target_backbone_key": "stages.2.11.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.11.block.3.weight",
+    "target_backbone_key": "stages.2.11.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.11.block.3.bias",
+    "target_backbone_key": "stages.2.11.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.11.block.5.weight",
+    "target_backbone_key": "stages.2.11.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.11.block.5.bias",
+    "target_backbone_key": "stages.2.11.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.12.layer_scale",
+    "target_backbone_key": "stages.2.12.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.12.block.0.weight",
+    "target_backbone_key": "stages.2.12.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.12.block.0.bias",
+    "target_backbone_key": "stages.2.12.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.12.block.2.weight",
+    "target_backbone_key": "stages.2.12.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.12.block.2.bias",
+    "target_backbone_key": "stages.2.12.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.12.block.3.weight",
+    "target_backbone_key": "stages.2.12.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.12.block.3.bias",
+    "target_backbone_key": "stages.2.12.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.12.block.5.weight",
+    "target_backbone_key": "stages.2.12.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.12.block.5.bias",
+    "target_backbone_key": "stages.2.12.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.13.layer_scale",
+    "target_backbone_key": "stages.2.13.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.13.block.0.weight",
+    "target_backbone_key": "stages.2.13.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.13.block.0.bias",
+    "target_backbone_key": "stages.2.13.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.13.block.2.weight",
+    "target_backbone_key": "stages.2.13.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.13.block.2.bias",
+    "target_backbone_key": "stages.2.13.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.13.block.3.weight",
+    "target_backbone_key": "stages.2.13.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.13.block.3.bias",
+    "target_backbone_key": "stages.2.13.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.13.block.5.weight",
+    "target_backbone_key": "stages.2.13.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.13.block.5.bias",
+    "target_backbone_key": "stages.2.13.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.14.layer_scale",
+    "target_backbone_key": "stages.2.14.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.14.block.0.weight",
+    "target_backbone_key": "stages.2.14.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.14.block.0.bias",
+    "target_backbone_key": "stages.2.14.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.14.block.2.weight",
+    "target_backbone_key": "stages.2.14.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.14.block.2.bias",
+    "target_backbone_key": "stages.2.14.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.14.block.3.weight",
+    "target_backbone_key": "stages.2.14.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.14.block.3.bias",
+    "target_backbone_key": "stages.2.14.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.14.block.5.weight",
+    "target_backbone_key": "stages.2.14.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.14.block.5.bias",
+    "target_backbone_key": "stages.2.14.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.15.layer_scale",
+    "target_backbone_key": "stages.2.15.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.15.block.0.weight",
+    "target_backbone_key": "stages.2.15.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.15.block.0.bias",
+    "target_backbone_key": "stages.2.15.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.15.block.2.weight",
+    "target_backbone_key": "stages.2.15.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.15.block.2.bias",
+    "target_backbone_key": "stages.2.15.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.15.block.3.weight",
+    "target_backbone_key": "stages.2.15.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.15.block.3.bias",
+    "target_backbone_key": "stages.2.15.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.15.block.5.weight",
+    "target_backbone_key": "stages.2.15.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.15.block.5.bias",
+    "target_backbone_key": "stages.2.15.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.16.layer_scale",
+    "target_backbone_key": "stages.2.16.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.16.block.0.weight",
+    "target_backbone_key": "stages.2.16.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.16.block.0.bias",
+    "target_backbone_key": "stages.2.16.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.16.block.2.weight",
+    "target_backbone_key": "stages.2.16.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.16.block.2.bias",
+    "target_backbone_key": "stages.2.16.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.16.block.3.weight",
+    "target_backbone_key": "stages.2.16.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.16.block.3.bias",
+    "target_backbone_key": "stages.2.16.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.16.block.5.weight",
+    "target_backbone_key": "stages.2.16.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.16.block.5.bias",
+    "target_backbone_key": "stages.2.16.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.17.layer_scale",
+    "target_backbone_key": "stages.2.17.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.17.block.0.weight",
+    "target_backbone_key": "stages.2.17.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.17.block.0.bias",
+    "target_backbone_key": "stages.2.17.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.17.block.2.weight",
+    "target_backbone_key": "stages.2.17.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.17.block.2.bias",
+    "target_backbone_key": "stages.2.17.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.17.block.3.weight",
+    "target_backbone_key": "stages.2.17.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.17.block.3.bias",
+    "target_backbone_key": "stages.2.17.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.17.block.5.weight",
+    "target_backbone_key": "stages.2.17.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.17.block.5.bias",
+    "target_backbone_key": "stages.2.17.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.18.layer_scale",
+    "target_backbone_key": "stages.2.18.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.18.block.0.weight",
+    "target_backbone_key": "stages.2.18.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.18.block.0.bias",
+    "target_backbone_key": "stages.2.18.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.18.block.2.weight",
+    "target_backbone_key": "stages.2.18.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.18.block.2.bias",
+    "target_backbone_key": "stages.2.18.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.18.block.3.weight",
+    "target_backbone_key": "stages.2.18.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.18.block.3.bias",
+    "target_backbone_key": "stages.2.18.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.18.block.5.weight",
+    "target_backbone_key": "stages.2.18.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.18.block.5.bias",
+    "target_backbone_key": "stages.2.18.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.19.layer_scale",
+    "target_backbone_key": "stages.2.19.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.19.block.0.weight",
+    "target_backbone_key": "stages.2.19.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.19.block.0.bias",
+    "target_backbone_key": "stages.2.19.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.19.block.2.weight",
+    "target_backbone_key": "stages.2.19.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.19.block.2.bias",
+    "target_backbone_key": "stages.2.19.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.19.block.3.weight",
+    "target_backbone_key": "stages.2.19.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.19.block.3.bias",
+    "target_backbone_key": "stages.2.19.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.19.block.5.weight",
+    "target_backbone_key": "stages.2.19.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.19.block.5.bias",
+    "target_backbone_key": "stages.2.19.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.20.layer_scale",
+    "target_backbone_key": "stages.2.20.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.20.block.0.weight",
+    "target_backbone_key": "stages.2.20.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.20.block.0.bias",
+    "target_backbone_key": "stages.2.20.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.20.block.2.weight",
+    "target_backbone_key": "stages.2.20.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.20.block.2.bias",
+    "target_backbone_key": "stages.2.20.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.20.block.3.weight",
+    "target_backbone_key": "stages.2.20.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.20.block.3.bias",
+    "target_backbone_key": "stages.2.20.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.20.block.5.weight",
+    "target_backbone_key": "stages.2.20.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.20.block.5.bias",
+    "target_backbone_key": "stages.2.20.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.21.layer_scale",
+    "target_backbone_key": "stages.2.21.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.21.block.0.weight",
+    "target_backbone_key": "stages.2.21.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.21.block.0.bias",
+    "target_backbone_key": "stages.2.21.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.21.block.2.weight",
+    "target_backbone_key": "stages.2.21.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.21.block.2.bias",
+    "target_backbone_key": "stages.2.21.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.21.block.3.weight",
+    "target_backbone_key": "stages.2.21.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.21.block.3.bias",
+    "target_backbone_key": "stages.2.21.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.21.block.5.weight",
+    "target_backbone_key": "stages.2.21.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.21.block.5.bias",
+    "target_backbone_key": "stages.2.21.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.22.layer_scale",
+    "target_backbone_key": "stages.2.22.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.22.block.0.weight",
+    "target_backbone_key": "stages.2.22.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.22.block.0.bias",
+    "target_backbone_key": "stages.2.22.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.22.block.2.weight",
+    "target_backbone_key": "stages.2.22.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.22.block.2.bias",
+    "target_backbone_key": "stages.2.22.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.22.block.3.weight",
+    "target_backbone_key": "stages.2.22.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.22.block.3.bias",
+    "target_backbone_key": "stages.2.22.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.22.block.5.weight",
+    "target_backbone_key": "stages.2.22.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.22.block.5.bias",
+    "target_backbone_key": "stages.2.22.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.23.layer_scale",
+    "target_backbone_key": "stages.2.23.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.23.block.0.weight",
+    "target_backbone_key": "stages.2.23.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.23.block.0.bias",
+    "target_backbone_key": "stages.2.23.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.23.block.2.weight",
+    "target_backbone_key": "stages.2.23.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.23.block.2.bias",
+    "target_backbone_key": "stages.2.23.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.23.block.3.weight",
+    "target_backbone_key": "stages.2.23.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.23.block.3.bias",
+    "target_backbone_key": "stages.2.23.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.23.block.5.weight",
+    "target_backbone_key": "stages.2.23.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.23.block.5.bias",
+    "target_backbone_key": "stages.2.23.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.24.layer_scale",
+    "target_backbone_key": "stages.2.24.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.24.block.0.weight",
+    "target_backbone_key": "stages.2.24.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.24.block.0.bias",
+    "target_backbone_key": "stages.2.24.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.24.block.2.weight",
+    "target_backbone_key": "stages.2.24.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.24.block.2.bias",
+    "target_backbone_key": "stages.2.24.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.24.block.3.weight",
+    "target_backbone_key": "stages.2.24.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.24.block.3.bias",
+    "target_backbone_key": "stages.2.24.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.24.block.5.weight",
+    "target_backbone_key": "stages.2.24.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.24.block.5.bias",
+    "target_backbone_key": "stages.2.24.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.25.layer_scale",
+    "target_backbone_key": "stages.2.25.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.25.block.0.weight",
+    "target_backbone_key": "stages.2.25.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.25.block.0.bias",
+    "target_backbone_key": "stages.2.25.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.25.block.2.weight",
+    "target_backbone_key": "stages.2.25.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.25.block.2.bias",
+    "target_backbone_key": "stages.2.25.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.25.block.3.weight",
+    "target_backbone_key": "stages.2.25.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.25.block.3.bias",
+    "target_backbone_key": "stages.2.25.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.25.block.5.weight",
+    "target_backbone_key": "stages.2.25.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.25.block.5.bias",
+    "target_backbone_key": "stages.2.25.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.26.layer_scale",
+    "target_backbone_key": "stages.2.26.scale",
+    "source_shape": [
+      384,
+      1,
+      1
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.26.block.0.weight",
+    "target_backbone_key": "stages.2.26.spatial.weight",
+    "source_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      384,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.26.block.0.bias",
+    "target_backbone_key": "stages.2.26.spatial.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.26.block.2.weight",
+    "target_backbone_key": "stages.2.26.norm.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.26.block.2.bias",
+    "target_backbone_key": "stages.2.26.norm.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.26.block.3.weight",
+    "target_backbone_key": "stages.2.26.expand.weight",
+    "source_shape": [
+      1536,
+      384
+    ],
+    "target_shape": [
+      1536,
+      384,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.26.block.3.bias",
+    "target_backbone_key": "stages.2.26.expand.bias",
+    "source_shape": [
+      1536
+    ],
+    "target_shape": [
+      1536
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "5.26.block.5.weight",
+    "target_backbone_key": "stages.2.26.reduce.weight",
+    "source_shape": [
+      384,
+      1536
+    ],
+    "target_shape": [
+      384,
+      1536,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "5.26.block.5.bias",
+    "target_backbone_key": "stages.2.26.reduce.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "4.0.weight",
+    "target_backbone_key": "down.1.0.norm.weight",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "4.1.weight",
+    "target_backbone_key": "down.1.1.weight",
+    "source_shape": [
+      384,
+      192,
+      2,
+      2
+    ],
+    "target_shape": [
+      384,
+      192,
+      2,
+      2
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "4.0.bias",
+    "target_backbone_key": "down.1.0.norm.bias",
+    "source_shape": [
+      192
+    ],
+    "target_shape": [
+      192
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "4.1.bias",
+    "target_backbone_key": "down.1.1.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.0.layer_scale",
+    "target_backbone_key": "stages.3.0.scale",
+    "source_shape": [
+      768,
+      1,
+      1
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "7.0.block.0.weight",
+    "target_backbone_key": "stages.3.0.spatial.weight",
+    "source_shape": [
+      768,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      768,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.0.block.0.bias",
+    "target_backbone_key": "stages.3.0.spatial.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.0.block.2.weight",
+    "target_backbone_key": "stages.3.0.norm.norm.weight",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.0.block.2.bias",
+    "target_backbone_key": "stages.3.0.norm.norm.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.0.block.3.weight",
+    "target_backbone_key": "stages.3.0.expand.weight",
+    "source_shape": [
+      3072,
+      768
+    ],
+    "target_shape": [
+      3072,
+      768,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "7.0.block.3.bias",
+    "target_backbone_key": "stages.3.0.expand.bias",
+    "source_shape": [
+      3072
+    ],
+    "target_shape": [
+      3072
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.0.block.5.weight",
+    "target_backbone_key": "stages.3.0.reduce.weight",
+    "source_shape": [
+      768,
+      3072
+    ],
+    "target_shape": [
+      768,
+      3072,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "7.0.block.5.bias",
+    "target_backbone_key": "stages.3.0.reduce.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.1.layer_scale",
+    "target_backbone_key": "stages.3.1.scale",
+    "source_shape": [
+      768,
+      1,
+      1
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "7.1.block.0.weight",
+    "target_backbone_key": "stages.3.1.spatial.weight",
+    "source_shape": [
+      768,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      768,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.1.block.0.bias",
+    "target_backbone_key": "stages.3.1.spatial.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.1.block.2.weight",
+    "target_backbone_key": "stages.3.1.norm.norm.weight",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.1.block.2.bias",
+    "target_backbone_key": "stages.3.1.norm.norm.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.1.block.3.weight",
+    "target_backbone_key": "stages.3.1.expand.weight",
+    "source_shape": [
+      3072,
+      768
+    ],
+    "target_shape": [
+      3072,
+      768,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "7.1.block.3.bias",
+    "target_backbone_key": "stages.3.1.expand.bias",
+    "source_shape": [
+      3072
+    ],
+    "target_shape": [
+      3072
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.1.block.5.weight",
+    "target_backbone_key": "stages.3.1.reduce.weight",
+    "source_shape": [
+      768,
+      3072
+    ],
+    "target_shape": [
+      768,
+      3072,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "7.1.block.5.bias",
+    "target_backbone_key": "stages.3.1.reduce.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.2.layer_scale",
+    "target_backbone_key": "stages.3.2.scale",
+    "source_shape": [
+      768,
+      1,
+      1
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "7.2.block.0.weight",
+    "target_backbone_key": "stages.3.2.spatial.weight",
+    "source_shape": [
+      768,
+      1,
+      7,
+      7
+    ],
+    "target_shape": [
+      768,
+      1,
+      7,
+      7
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.2.block.0.bias",
+    "target_backbone_key": "stages.3.2.spatial.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.2.block.2.weight",
+    "target_backbone_key": "stages.3.2.norm.norm.weight",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.2.block.2.bias",
+    "target_backbone_key": "stages.3.2.norm.norm.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.2.block.3.weight",
+    "target_backbone_key": "stages.3.2.expand.weight",
+    "source_shape": [
+      3072,
+      768
+    ],
+    "target_shape": [
+      3072,
+      768,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "7.2.block.3.bias",
+    "target_backbone_key": "stages.3.2.expand.bias",
+    "source_shape": [
+      3072
+    ],
+    "target_shape": [
+      3072
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "7.2.block.5.weight",
+    "target_backbone_key": "stages.3.2.reduce.weight",
+    "source_shape": [
+      768,
+      3072
+    ],
+    "target_shape": [
+      768,
+      3072,
+      1,
+      1
+    ],
+    "reshape_required": true
+  },
+  {
+    "source_features_key": "7.2.block.5.bias",
+    "target_backbone_key": "stages.3.2.reduce.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "6.0.weight",
+    "target_backbone_key": "down.2.0.norm.weight",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "6.1.weight",
+    "target_backbone_key": "down.2.1.weight",
+    "source_shape": [
+      768,
+      384,
+      2,
+      2
+    ],
+    "target_shape": [
+      768,
+      384,
+      2,
+      2
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "6.0.bias",
+    "target_backbone_key": "down.2.0.norm.bias",
+    "source_shape": [
+      384
+    ],
+    "target_shape": [
+      384
+    ],
+    "reshape_required": false
+  },
+  {
+    "source_features_key": "6.1.bias",
+    "target_backbone_key": "down.2.1.bias",
+    "source_shape": [
+      768
+    ],
+    "target_shape": [
+      768
+    ],
+    "reshape_required": false
+  }
+]

@@ -1,0 +1,9 @@
+{
+    "date":  "2026-11-08",
+    "state":  "complete",
+    "stage":  "static",
+    "backend":  "offline",
+    "device":  "cpu",
+    "elapsed_seconds":  3.7422123999999997,
+    "exit_code":  0
+}

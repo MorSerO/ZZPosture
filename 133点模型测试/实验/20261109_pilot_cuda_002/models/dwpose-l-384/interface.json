@@ -1,0 +1,92 @@
+{
+  "model_id": "dwpose-l-384",
+  "input_shape": [
+    1,
+    3,
+    384,
+    288
+  ],
+  "dtype": "float32",
+  "output_shapes": [
+    [
+      1,
+      133,
+      576
+    ],
+    [
+      1,
+      133,
+      768
+    ]
+  ],
+  "target_keypoints": 133,
+  "decoded_shape": [
+    133,
+    2
+  ],
+  "layout": "COCO-WholeBody133 publishing order",
+  "first_image_id": 210789,
+  "first_annotation_id": 460314,
+  "crop_affine": [
+    [
+      1.0104598999023438,
+      0.0,
+      -56.449981689453125
+    ],
+    [
+      0.0,
+      1.0104598999023438,
+      -87.02841186523438
+    ]
+  ],
+  "center": [
+    198.375,
+    276.1400146484375
+  ],
+  "scale": [
+    285.01873779296875,
+    380.0249938964844
+  ],
+  "effective_preprocess": {
+    "id": "dwpose-l-384",
+    "label": "DWPose-L",
+    "model_file": "模型/dwpose-l-384/end2end.onnx",
+    "graph_sha256": "8cfecfc2226d8e14b510c2fd28442226c518b4d60690535753187877411d4005",
+    "floating_initializer_M": 33.591403,
+    "input_size_wh": [
+      288,
+      384
+    ],
+    "decoder": "simcc",
+    "color": "rgb",
+    "mean": [
+      123.675,
+      116.28,
+      103.53
+    ],
+    "std": [
+      58.395,
+      57.12,
+      57.375
+    ],
+    "padding": 1.25,
+    "simcc_split_ratio": 2.0,
+    "dark_kernel": 11,
+    "keypoints": 133,
+    "layout": "COCO-WholeBody133",
+    "precision": "FP32",
+    "pipeline_sha256": "aa01774999e1a9bac56e5147603418d577f7a5ab0e659dd386fae7fa3a444155",
+    "affine_udp": false
+  },
+  "provider_acceptance": {
+    "node_execution_counts": {
+      "CUDAExecutionProvider": 226,
+      "CPUExecutionProvider": 2
+    },
+    "cuda_heavy_events": 87,
+    "heavy_cpu_nodes": [],
+    "state": "passed",
+    "trace_file": "trace.json",
+    "trace_timestamps": "relative microseconds from first event"
+  }
+}

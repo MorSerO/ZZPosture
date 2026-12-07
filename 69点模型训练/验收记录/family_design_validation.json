@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-13",
+  "version": "0.3",
+  "state": "passed",
+  "same_family_fields_checked": true,
+  "same_forward_and_head_shapes": true,
+  "archive_v0_2_files_preserved": 20,
+  "teacher_evidence_unchanged": true,
+  "old_cnn_initializer_retired": true,
+  "full_model_training_started": false,
+  "calibrated_reliability_available": false
+}

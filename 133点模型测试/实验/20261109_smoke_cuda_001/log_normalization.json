@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-09",
+  "changed_logs": [
+    "实验/20261109_smoke_cuda_001/logs/dwpose-l-384.log",
+    "实验/20261109_smoke_cuda_001/logs/dwpose-m-256.log",
+    "实验/20261109_smoke_cuda_001/logs/rtmw-l-256.log",
+    "实验/20261109_smoke_cuda_001/logs/rtmw-l-384.log",
+    "实验/20261109_smoke_cuda_001/logs/vitpose-plus-b-133.log",
+    "实验/20261109_smoke_cuda_001/logs/vitpose-plus-h-133.log",
+    "实验/20261109_smoke_cuda_001/logs/vitpose-plus-l-133.log",
+    "实验/20261109_smoke_cuda_001/logs/vitpose-plus-s-133.log",
+    "启动记录/20261109_smoke_windows_001/console.log"
+  ],
+  "reason": "normalize native runtime stderr encoding and control prefixes",
+  "predictions_and_metrics_changed": false
+}

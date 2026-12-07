@@ -1,0 +1,6 @@
+{
+  "scope": "receipt finalization only",
+  "event_log_grew_after_initial_manifest": true,
+  "original_asset_bytes_changed": false,
+  "initial_manifest_retained": true
+}

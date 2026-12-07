@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-09",
+  "state": "complete",
+  "kind": "static_resource_delivery",
+  "models": 8,
+  "images": 1000,
+  "sampling_seed": 20261109,
+  "evaluable_persons": 2803,
+  "valid_reference_points": 139400,
+  "model_inference_run": false,
+  "gpu_execution_verified": false
+}

@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-09",
+  "status": "research_suggestion_only",
+  "document": "MediaPipe能力对照与正姿差异化建议.md",
+  "document_sha256": "4666b4c7f77675d5c41a910e3e53c42d875515c5dcd2693daa92e7117d64217c",
+  "sources": [
+    {
+      "title": "Pose Landmarker",
+      "url": "https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker",
+      "verified": [
+        "33 landmarks",
+        "image/video/live input",
+        "image and hip-centered estimated 3D coordinates",
+        "confidence signals",
+        "detector plus landmarker",
+        "Lite/Full/Heavy bundles"
+      ]
+    },
+    {
+      "title": "Holistic Landmarker",
+      "url": "https://developers.google.com/edge/mediapipe/solutions/vision/holistic_landmarker",
+      "verified": [
+        "combined pose face and hands"
+      ]
+    },
+    {
+      "title": "Official pose classification example",
+      "url": "https://github.com/google-ai-edge/mediapipe/blob/master/docs/solutions/pose_classification.md",
+      "verified": [
+        "pose classification and repetition counting example"
+      ]
+    }
+  ],
+  "project_status": {
+    "mediapipe_models_downloaded": false,
+    "mediapipe_inference_run": false,
+    "new_training_or_collection": false,
+    "superiority_to_mediapipe_demonstrated": false,
+    "next_experiment_selected_by_user": false
+  },
+  "classification": "Capability statements are source-based; differentiation, tests and model matrix are proposals."
+}

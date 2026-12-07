@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-09",
+  "state": "passed",
+  "models": 8,
+  "raw_model_files": 401,
+  "prepared_model_files": 413,
+  "sample_images": 1000,
+  "random_seed": 20261109,
+  "local_markdown_links_verified": 8,
+  "image_metadata_findings": 0,
+  "prior_execution_manifest_checks_passed": true,
+  "partial_download_files": 0,
+  "inference_run": false
+}

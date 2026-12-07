@@ -1,0 +1,27 @@
+E2E index  0
+E2E import-labels  0
+E2E pretrain flash 0
+E2E warmup flash 0
+E2E predict flash 0
+E2E distill flash 0
+E2E finetune flash 0
+E2E finetune flash 0
+E2E quality flash 0
+E2E calibrate flash 0
+E2E evaluate flash 0
+E2E predict flash 0
+E2E export flash 0
+E2E finetune flash 1
+E2E pretrain max 0
+E2E warmup max 0
+E2E predict max 0
+E2E distill max 0
+E2E finetune max 0
+E2E finetune max 0
+E2E quality max 0
+E2E calibrate max 0
+E2E evaluate max 0
+E2E predict max 0
+E2E export max 0
+E2E finetune max 1
+ALL TINY E2E COMMANDS PASSED

@@ -1,0 +1,11 @@
+{
+  "node_execution_counts": {
+    "CUDAExecutionProvider": 185,
+    "CPUExecutionProvider": 2
+  },
+  "cuda_heavy_events": 69,
+  "heavy_cpu_nodes": [],
+  "state": "passed",
+  "trace_file": "trace.json",
+  "trace_timestamps": "relative microseconds from first event"
+}

@@ -1,0 +1,6 @@
+.venv/
+.envs/
+.install-cache/
+.install-tmp/
+work/
+__pycache__/

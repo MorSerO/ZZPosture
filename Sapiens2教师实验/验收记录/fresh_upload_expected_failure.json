@@ -1,0 +1,18 @@
+{
+  "state": {
+    "state": "failed",
+    "date": "2026-11-12"
+  },
+  "execution": {
+    "worker_relative_path": "code/code/sapiens2_bench/worker.py",
+    "worker_sha256": "f8fa70e3a7dc192b53298484711618761f79075e345c3c6bea95154c56046632",
+    "source_is_archived_snapshot": true
+  },
+  "failure": {
+    "state": "failed",
+    "date": "2026-11-12",
+    "error_type": "ValueError",
+    "message": "Missing or incomplete model file: config.json; run bash download_assets.sh",
+    "partial_predictions_are_not_a_complete_score": true
+  }
+}

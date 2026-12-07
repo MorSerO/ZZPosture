@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-19",
+  "state": "passed",
+  "busy_workdir_not_modified": true,
+  "read_only_checkpoint_works_while_busy": true,
+  "linux_installer_config_checker": true,
+  "original_config_backed_up": true
+}

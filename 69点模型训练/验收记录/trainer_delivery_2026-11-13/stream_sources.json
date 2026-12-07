@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-13",
+  "checks": [
+    {
+      "source": "coco_https",
+      "state": "unavailable_in_this_probe",
+      "exception": "URLError"
+    },
+    {
+      "source": "coco_bucket_https",
+      "http": 206,
+      "bytes_read": 16,
+      "jpeg_prefix": true
+    },
+    {
+      "source": "openimages_https",
+      "http": 206,
+      "bytes_read": 16,
+      "jpeg_prefix": true
+    }
+  ],
+  "complete_source_availability_guaranteed": false
+}

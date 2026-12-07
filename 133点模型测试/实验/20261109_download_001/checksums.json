@@ -1,0 +1,10 @@
+{
+  "annotation_receipt.json": "6cc1ccf0bb432f1dffd5ef402b3664eec6b2f4c213fd745b56bda10ba6e6750c",
+  "assets.json": "e61fac2a434fff06d37cd58b5988bd78da41cc01f585440e68e3bdf8838b1c6b",
+  "events.jsonl": "861d2d02482496b4b3eabf601687381086468f38ffbf523d864692c087770e6e",
+  "status.json": "5bcfe826e6effc32371b4f0f6d1decce5ec2915f7a2b2d41b36afe67ae514d80",
+  "code/acquire_assets.py": "997945d7d8b363b482ec157c3413b6ffa263424dc1a5419a757a2a0bf62bd442",
+  "inputs/download_manifest.json": "61ad143cf4a93711086b5116f7de676013b9a5ec581f9d0ff6fe986b3c254cad",
+  "provenance/finalization_note.json": "1c4e8a1be3c25d9bcd618ba5898db53812a8247f0ad9c22a978792309391ddc2",
+  "provenance/initial_checksums.json": "d15717d1a7d4985beaef6e3040cb1e71a69729419a9db94fc6e202e02fc5c64d"
+}

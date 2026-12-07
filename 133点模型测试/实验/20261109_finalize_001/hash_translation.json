@@ -1,0 +1,8 @@
+{
+  "scope": "metadata minimization and storage description correction",
+  "initial_subset_manifest_sha256": "9ad44b545b22dd958761132d85cfd3c59a798af3a75818e2f571a766a7847ea6",
+  "current_subset_manifest_sha256": "fab5730ec75e75e2517b3351c00e90afceed931f08cac859d6d8bf80ad91e540",
+  "image_bytes_changed": false,
+  "pose_annotation_records_changed": false,
+  "sampling_changed": false
+}

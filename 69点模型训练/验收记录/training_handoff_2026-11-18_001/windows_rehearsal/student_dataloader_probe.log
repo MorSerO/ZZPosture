@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\Personal Documents\2026个人项目\69点模型训练\.cache\student_handoff_w03gbbbd\pose69-training\training_input_probe.py", line 74, in <module>
+    main()
+  File "D:\Personal Documents\2026个人项目\69点模型训练\.cache\student_handoff_w03gbbbd\pose69-training\training_input_probe.py", line 50, in main
+    assert set(selected) == {'coco', 'gpa', 'openimages'}
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

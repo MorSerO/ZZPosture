@@ -1,0 +1,84 @@
+[
+  {
+    "model_id": "dwpose-m-256",
+    "floating_initializer_elements": 17941427,
+    "initializers_by_dtype": {
+      "1": 138,
+      "7": 3
+    },
+    "external_files": 0,
+    "graph_sha256": "94ca58fa2d6c4530b6957ac9548084ebc2fa27ed71e4e01f0b73844306ed01a6",
+    "state": "passed"
+  },
+  {
+    "model_id": "dwpose-l-384",
+    "floating_initializer_elements": 33591403,
+    "initializers_by_dtype": {
+      "1": 174,
+      "7": 3
+    },
+    "external_files": 0,
+    "graph_sha256": "8cfecfc2226d8e14b510c2fd28442226c518b4d60690535753187877411d4005",
+    "state": "passed"
+  },
+  {
+    "model_id": "rtmw-l-256",
+    "floating_initializer_elements": 57168120,
+    "initializers_by_dtype": {
+      "1": 261
+    },
+    "external_files": 0,
+    "graph_sha256": "9a9bc17c13ff0a1e37507f45a037a21bc410cd08374b0e664c57d0080843aa58",
+    "state": "passed"
+  },
+  {
+    "model_id": "rtmw-l-384",
+    "floating_initializer_elements": 57321208,
+    "initializers_by_dtype": {
+      "1": 261
+    },
+    "external_files": 0,
+    "graph_sha256": "bd033156e5104c4f5d2edfe0453e02661e30a2f3da453ec93c8764d561b83054",
+    "state": "passed"
+  },
+  {
+    "model_id": "vitpose-plus-s-133",
+    "floating_initializer_elements": 24321413,
+    "initializers_by_dtype": {
+      "1": 162
+    },
+    "external_files": 0,
+    "graph_sha256": "ccac893a8ad6da7d43f9655047acf48e482e66922db7f4273a3b615cea989127",
+    "state": "passed"
+  },
+  {
+    "model_id": "vitpose-plus-b-133",
+    "floating_initializer_elements": 90025349,
+    "initializers_by_dtype": {
+      "1": 162
+    },
+    "external_files": 0,
+    "graph_sha256": "017c08e161bfa2c72a96297b3b6de975ecd83c65c4fd56fb5b0bfc1298709069",
+    "state": "passed"
+  },
+  {
+    "model_id": "vitpose-plus-l-133",
+    "floating_initializer_elements": 308575621,
+    "initializers_by_dtype": {
+      "1": 306
+    },
+    "external_files": 0,
+    "graph_sha256": "89bdf6692d9224dbd5004dcef23a9ba2d54c5776212b359d5a5b5068ac14fd08",
+    "state": "passed"
+  },
+  {
+    "model_id": "vitpose-plus-h-133",
+    "floating_initializer_elements": 637239685,
+    "initializers_by_dtype": {
+      "1": 402
+    },
+    "external_files": 393,
+    "graph_sha256": "e5dab9693f9fb437516955c42040ebb13664e66ca49ee7b619dde4a9972fa3e4",
+    "state": "passed"
+  }
+]

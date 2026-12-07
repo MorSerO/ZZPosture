@@ -1,0 +1,7 @@
+{
+  "replicates": 2000,
+  "seed": 20261108,
+  "unit": "image",
+  "stratified_by": "camera_id; retain 200 images per camera",
+  "scope": "descriptive within this convenience subset, no subject-independent population claim"
+}

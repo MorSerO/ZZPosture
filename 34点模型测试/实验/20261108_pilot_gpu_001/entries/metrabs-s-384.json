@@ -1,0 +1,75 @@
+{
+  "id": "metrabs-s-384",
+  "label": "EfficientNetV2-S 384",
+  "backbone": "EfficientNetV2-S",
+  "input_hw": [
+    384,
+    384
+  ],
+  "archive": "Metrabs/metrabs_eff2s_y4_384px_800k_28ds.tar.gz",
+  "archive_sha256": "a1c5d020911b62598131a42c6a550aaa96abb346b43b4a341d9977942525dc4e",
+  "archive_bytes": 344181307,
+  "unpacked_bytes": 743573478,
+  "saved_model_root": ".",
+  "extract_dir": "模型/tensorflow/metrabs-s-384",
+  "skeleton": "gpa_34",
+  "framework": "tensorflow_saved_model",
+  "export_tensorflow": "2.10.0",
+  "official_url": "https://bit.ly/metrabs_s",
+  "files": [
+    {
+      "path": "saved_model.pb",
+      "bytes": 71784152,
+      "sha256": "04f0eeb95260770cea1290e5c37ecb601fae2beb541a909901986681fb176dda"
+    },
+    {
+      "path": "variables/variables.data-00000-of-00001",
+      "bytes": 671708825,
+      "sha256": "290eaa59e90ac9702b16a0e7498e7042b038fe4ab3b67d50b1310e69c2b1ec3e"
+    },
+    {
+      "path": "variables/variables.index",
+      "bytes": 80501,
+      "sha256": "e7439e2d37284a4312f4919acb00270909c1a57541f496d8df286dbe9149c49a"
+    }
+  ],
+  "variable_counts": {
+    "whole_saved_model": {
+      "variables": 1287,
+      "elements": 91164043,
+      "trainable_elements": 90939184,
+      "floating_point_elements": 91159360,
+      "trainable_floating_point_elements": 90939184,
+      "dtypes": {
+        "string": 24,
+        "int64": 3,
+        "int32": 47,
+        "float32": 1213
+      }
+    },
+    "crop_model": {
+      "variables": 677,
+      "elements": 26732300,
+      "trainable_elements": 26576083,
+      "floating_point_elements": 26729955,
+      "trainable_floating_point_elements": 26576083,
+      "dtypes": {
+        "string": 1,
+        "int64": 3,
+        "int32": 1,
+        "float32": 672
+      }
+    },
+    "detector": {
+      "variables": 541,
+      "elements": 64429405,
+      "trainable_elements": 64363101,
+      "floating_point_elements": 64429405,
+      "trainable_floating_point_elements": 64363101,
+      "dtypes": {
+        "float32": 541
+      }
+    }
+  },
+  "custom_op_candidates": []
+}

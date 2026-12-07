@@ -1,0 +1,115 @@
+{
+  "state": "incomplete",
+  "models": [],
+  "failed_models": [
+    {
+      "model_id": "metrabs-s-256",
+      "reason": "gpu_convolution_placement_not_verified",
+      "exit_code": 0
+    },
+    {
+      "model_id": "metrabs-s-384",
+      "reason": "gpu_convolution_placement_not_verified",
+      "exit_code": 0
+    },
+    {
+      "model_id": "metrabs-l-384",
+      "reason": "gpu_convolution_placement_not_verified",
+      "exit_code": 0
+    },
+    {
+      "model_id": "metrabs-xl-384",
+      "reason": "gpu_convolution_placement_not_verified",
+      "exit_code": 0
+    }
+  ],
+  "config": {
+    "stage": "pilot",
+    "device": "gpu",
+    "model_ids": [
+      "metrabs-s-256",
+      "metrabs-s-384",
+      "metrabs-l-384",
+      "metrabs-xl-384"
+    ],
+    "dataset": "/mnt/d/Personal Documents/2026个人项目/34点模型测试/数据/GPA/subsets/gpa_cropped_test_1000_20261108_001",
+    "images": 50,
+    "dataset_fingerprint": "8a884c6dca934fc1ef2cb42d2931e549ab1845e70ff302164046a6c7d35c8320",
+    "selected_annotation_ids": [
+      150819,
+      225573,
+      36733,
+      6753,
+      147543,
+      130722,
+      138642,
+      178953,
+      126053,
+      127032,
+      144205,
+      166375,
+      184283,
+      146064,
+      156231,
+      296277,
+      175967,
+      136773,
+      117150,
+      127475,
+      114101,
+      170932,
+      278559,
+      71067,
+      292543,
+      144005,
+      181726,
+      159255,
+      184871,
+      19471,
+      143620,
+      26827,
+      261911,
+      167788,
+      142290,
+      138435,
+      208945,
+      238926,
+      175449,
+      234885,
+      167631,
+      169268,
+      139128,
+      141594,
+      175691,
+      130983,
+      190221,
+      244961,
+      133844,
+      147157
+    ],
+    "warmup": 20,
+    "threads": 4,
+    "box_padding": 1.25,
+    "num_aug": 1,
+    "skeleton": "gpa_34",
+    "runtime_cache": "/mnt/d/Personal Documents/2026个人项目/34点模型测试/.cache",
+    "framework_seed": 20261108,
+    "deterministic_ops": true,
+    "source_resolution_wh": [
+      256,
+      256
+    ],
+    "frame": "camera",
+    "units_3d": "millimeters",
+    "distortion_coefficients": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "detector_used": false,
+    "tf32_enabled": false,
+    "exported_precision": "mixed; no forced recast of saved weights"
+  }
+}

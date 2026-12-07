@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-08",
+  "status": "image_assets_present; WholeBody annotation pending user download",
+  "images_relative_to_project_root": "17点模型测试/COCO2017/val2017/val2017",
+  "observed_image_count": 5000,
+  "observed_image_bytes": 807356666,
+  "images_copied_or_redownloaded": false,
+  "wholebody_annotation_relative_to_experiment": "数据/COCO-WholeBody/annotations/coco_wholebody_val_v1.0.json",
+  "old_body17_annotation_relative_to_project_root": "17点模型测试/COCO2017/annotations_trainval2017/annotations/person_keypoints_val2017.json",
+  "full_wholebody_annotation_schema_verified": false,
+  "body17_equality_verified": false
+}

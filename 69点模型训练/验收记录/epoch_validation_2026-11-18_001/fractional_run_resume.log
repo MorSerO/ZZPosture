@@ -1,0 +1,17 @@
+[      0.0s] Student input ready {"image_workers": 3, "ram_cache_mib": 256}
+[      0.0s] Constructing only the selected model {"model": "flash", "stage": "pretrain", "tiny": true}
+[      1.4s] Model ready {"parameters": 408563, "optimizer": "adamw", "train_samples": 4}
+[      1.4s] Resuming pending validation without replaying training {"epoch": 0, "step": 2}
+[      1.4s] Validation started {"epoch": 0, "step": 2, "role": "val", "expected_people": 2}
+[      1.6s] Validation progress {"samples": 2, "expected_samples": 2}
+[      1.6s] Validation {"val_loss": 1.365398645401001, "validation_people": 2}
+[      1.7s] Recovery checkpoint saved {"file": "artifacts\\_test\\flash\\resume\\last.pt", "step": 2, "phase": "training"}
+[      1.7s] Training {"epoch": 1, "samples_in_epoch": 2, "global_step": 3, "loss": 1.3646116256713867, "lr": 7.874999999999999e-05, "elapsed_seconds": 0.30420610000146553, "people_per_second": 6.571208905118666, "recent_people_per_second": 6.571208905118666, "input_since_log": {"validation_http_requests": 1, "compact_cache_hits": 1, "source_bytes": 209, "downloads": 1, "download_s": 0.154, "cache_bytes_written": 260, "lossless_png_writes": 1, "input_wait_s": 0.175, "local_reads": 4, "space_scans": 3, "space_scan_s": 0.038, "cache_evictions": 0}}
+[      1.8s] Recovery checkpoint saved {"file": "artifacts\\_test\\flash\\resume\\last.pt", "step": 3, "phase": "training"}
+[      1.9s] Recovery checkpoint saved {"file": "artifacts\\_test\\flash\\resume\\last.pt", "step": 4, "phase": "validation_pending"}
+[      1.9s] Validation started {"epoch": 1, "step": 4, "role": "val", "expected_people": 2}
+[      1.9s] Validation progress {"samples": 2, "expected_samples": 2}
+[      1.9s] Validation {"val_loss": 1.3561201095581055, "validation_people": 2}
+[      2.0s] Recovery checkpoint saved {"file": "artifacts\\_test\\flash\\resume\\last.pt", "step": 4, "phase": "training"}
+[      2.0s] Stage finished {"model": "flash", "stage": "pretrain", "complete": true, "best": "D:\\Personal Documents\\2026个人项目\\69点模型训练\\.cache\\val_boundary_c77ob3mg\\work\\artifacts\\_test\\flash\\stages\\pretrain\\best.safetensors"}
+Run records: [fixture]\work\runs\_test\2026-11-18_flash_pretrain_002

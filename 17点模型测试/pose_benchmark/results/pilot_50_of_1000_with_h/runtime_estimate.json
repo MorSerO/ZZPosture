@@ -1,0 +1,16 @@
+{
+  "target_images": 1000,
+  "target_persons": 2833,
+  "measured_images_per_model": 50,
+  "models_measured": 11,
+  "estimate_seconds": 490.7283325638477,
+  "practical_range_seconds": [
+    368.04624942288575,
+    736.0924988457715
+  ],
+  "excludes": [
+    "weight downloads",
+    "environment installation"
+  ],
+  "method": "Measured model setup + warmup + processing scaled by actual target person count + scaled COCO evaluation"
+}

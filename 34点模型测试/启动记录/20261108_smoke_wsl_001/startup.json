@@ -1,0 +1,9 @@
+{
+    "date":  "2026-11-08",
+    "state":  "failed",
+    "stage":  "smoke",
+    "backend":  "wsl",
+    "device":  "gpu",
+    "elapsed_seconds":  667.60082,
+    "exit_code":  1
+}

@@ -1,0 +1,11 @@
+﻿body_part_id,body_part,joints_per_person,metrabs-s-256,metrabs-s-384,metrabs-l-384,metrabs-xl-384
+head_neck,头颈,3,,,,
+trunk,躯干与骨盆中心,5,,,,
+left_arm,左肩臂,4,,,,
+right_arm,右肩臂,4,,,,
+left_hand,左手,4,,,,
+right_hand,右手,4,,,,
+left_leg,左下肢,3,,,,
+right_leg,右下肢,3,,,,
+left_foot,左足,2,,,,
+right_foot,右足,2,,,,

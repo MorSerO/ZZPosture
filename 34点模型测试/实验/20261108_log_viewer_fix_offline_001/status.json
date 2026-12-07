@@ -1,0 +1,8 @@
+{
+  "state": "complete",
+  "kind": "log_viewer_entry_fix",
+  "original_exit_code": 9009,
+  "fixed_cmd_exit_code": 0,
+  "new_regression_tests_passed": 2,
+  "experiment_processes_not_modified": true
+}

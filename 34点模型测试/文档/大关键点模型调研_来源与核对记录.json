@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "document_version": "1.0",
+  "checked_on": "2026-11-05",
+  "activity": "research_and_documentation_only",
+  "new_model_inference_run": false,
+  "training_run": false,
+  "new_checkpoint_or_dataset_downloaded_by_assistant": false,
+  "new_dependencies_installed": false,
+  "main_report": {
+    "path": "34点模型测试/文档/大关键点模型调研与体态参数能力评估.md",
+    "bytes": 29503,
+    "sha256": "5373ff6ab0ed1dc43b36a88dbab60bb9f3e4c8c59d55ea91331a4bcbdb817458"
+  },
+  "models": [
+    {
+      "id": "M01",
+      "model": "RTMPose-WholeBody",
+      "keypoints": 133,
+      "output": "2D",
+      "references": [
+        "S01",
+        "S09"
+      ],
+      "checkpoint_status": "official catalog entries found; not downloaded or executed"
+    },
+    {
+      "id": "M02",
+      "model": "RTMW",
+      "keypoints": 133,
+      "output": "2D",
+      "references": [
+        "S01",
+        "S09"
+      ],
+      "checkpoint_status": "official catalog and some ONNX links found; not downloaded or executed"
+    },
+    {
+      "id": "M03",
+      "model": "DWPose",
+      "keypoints": 133,
+      "output": "2D",
+      "references": [
+        "S02",
+        "S09"
+      ],
+      "checkpoint_status": "official catalog and ONNX implementation found; not downloaded or executed"
+    },
+    {
+      "id": "M04",
+      "model": "ViTPose++ WholeBody task head",
+      "keypoints": 133,
+      "output": "2D",
+      "references": [
+        "S03",
+        "S04",
+        "S09"
+      ],
+      "checkpoint_status": "official task catalog and 133-channel config found; not downloaded or executed"
+    },
+    {
+      "id": "M05",
+      "model": "AlphaPose FastPose no-face",
+      "keypoints": 68,
+      "output": "2D",
+      "references": [
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "checkpoint_status": "dedicated 68-keypoint catalog entry and 2D config verified; not downloaded or executed"
+    },
+    {
+      "id": "M06",
+      "model": "AlphaPose FastPose whole-body",
+      "keypoints": 136,
+      "output": "2D",
+      "references": [
+        "S05",
+        "S08"
+      ],
+      "checkpoint_status": "official catalog entries found; not downloaded or executed"
+    },
+    {
+      "id": "M07",
+      "model": "MeTRAbs bml_movi_87",
+      "keypoints": 87,
+      "output": "2D and estimated 3D; API documents millimeters",
+      "references": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "checkpoint_status": "API skeleton support verified; actual selected checkpoint output not loaded"
+    },
+    {
+      "id": "M08",
+      "model": "RTMW3D",
+      "keypoints": 133,
+      "output": "2D/3D/visualization mode dependent; camera/root-depth restoration required",
+      "references": [
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "checkpoint_status": "official model entries and local source verified; not downloaded or executed"
+    },
+    {
+      "id": "M09",
+      "model": "VEHS paper 66-keypoint MotionBERT",
+      "keypoints": 66,
+      "output": "2D skeleton/time input to estimated 3D",
+      "references": [
+        "S18",
+        "S19"
+      ],
+      "checkpoint_status": "method study; specialized checkpoint availability unverified; dataset explicitly proprietary"
+    }
+  ],
+  "capability_labels": {
+    "A": "raw model predictions",
+    "B": "geometrically computable on predicted points, not proven anatomical accuracy",
+    "C": "conditional estimate requiring extra assumptions/calibration/data",
+    "D": "not supported by these outputs and current evidence"
+  },
+  "capability_claim_origin": "Point-schema-based engineering deductions except explicitly cited paper method claims; no new clinical validation.",
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/projects/rtmpose/README.md",
+      "verification_scope": "official model catalog read; K, input variants, links"
+    },
+    {
+      "id": "S02",
+      "url": "https://github.com/IDEA-Research/DWPose/blob/main/README.md",
+      "verification_scope": "official README read; model sizes, data and ONNX implementation"
+    },
+    {
+      "id": "S03",
+      "url": "https://github.com/ViTAE-Transformer/ViTPose/blob/main/README.md",
+      "verification_scope": "official task/model table read"
+    },
+    {
+      "id": "S04",
+      "url": "https://github.com/ViTAE-Transformer/ViTPose/blob/main/configs/wholebody/2d_kpt_sview_rgb_img/topdown_heatmap/coco-wholebody/ViTPose_base_wholebody_256x192.py",
+      "verification_scope": "official raw configuration read; output133 and heatmaps"
+    },
+    {
+      "id": "S05",
+      "url": "https://github.com/MVIG-SJTU/AlphaPose/blob/master/docs/MODEL_ZOO.md",
+      "verification_scope": "official model table read; dedicated68 and136 entries"
+    },
+    {
+      "id": "S06",
+      "url": "https://github.com/MVIG-SJTU/AlphaPose/blob/master/configs/halpe_68_noface/resnet/256x192_res50_lr1e-3_2x-dcn-combined.yaml",
+      "verification_scope": "official code read; NUM_JOINTS68 and OUTPUT_3D False"
+    },
+    {
+      "id": "S07",
+      "url": "https://github.com/MVIG-SJTU/AlphaPose/blob/master/alphapose/datasets/halpe_68_noface.py",
+      "verification_scope": "official raw dataset adapter read"
+    },
+    {
+      "id": "S08",
+      "url": "https://github.com/Fang-Haoshu/Halpe-FullBody",
+      "verification_scope": "official point definitions checked in this research sequence"
+    },
+    {
+      "id": "S09",
+      "url": "https://github.com/jin-s13/COCO-WholeBody",
+      "verification_scope": "official schema checked in this research sequence"
+    },
+    {
+      "id": "S10",
+      "url": "https://github.com/isarandi/metrabs/blob/master/docs/API.md",
+      "verification_scope": "official API read via raw page; coordinates, cameras and return fields"
+    },
+    {
+      "id": "S11",
+      "url": "https://istvansarandi.com/dozens/",
+      "verification_scope": "author model/skeleton catalog checked in this research sequence"
+    },
+    {
+      "id": "S12",
+      "url": "https://github.com/isarandi/posepile/blob/main/src/posepile/ds/bml_movi/main.py",
+      "verification_scope": "official raw code read;67 marker names plus20 virtual joint names"
+    },
+    {
+      "id": "S13",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0253157",
+      "verification_scope": "primary paper methods checked; capture rounds and calibration"
+    },
+    {
+      "id": "S14",
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/projects/rtmpose3d/README.md",
+      "verification_scope": "official model catalog read"
+    },
+    {
+      "id": "S15",
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/projects/rtmpose3d/configs/rtmw3d-l_8xb64_cocktail14-384x288.py",
+      "verification_scope": "local configuration read; source fingerprint recorded below"
+    },
+    {
+      "id": "S16",
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/projects/rtmpose3d/rtmpose3d/simcc_3d_label.py",
+      "verification_scope": "official raw and local codec read; fingerprint recorded below"
+    },
+    {
+      "id": "S17",
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/projects/rtmpose3d/rtmpose3d/pose_estimator.py",
+      "verification_scope": "local source read; camera fallback,root_z and3 modes"
+    },
+    {
+      "id": "S18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41860200/",
+      "verification_scope": "primary article abstract and publication metadata checked"
+    },
+    {
+      "id": "S19",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00140139.2026.2639614",
+      "verification_scope": "publisher indexed methods and Data availability statement checked; direct full page403; PDF not read in full"
+    },
+    {
+      "id": "S20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15844264/",
+      "verification_scope": "ISB joint coordinate recommendations: primary abstract checked; no claim of full protocol implementation"
+    },
+    {
+      "id": "S21",
+      "url": "https://www.mdpi.com/1660-4601/17/18/6521",
+      "verification_scope": "CVA tragus/C7 validation paper checked in prior project research"
+    },
+    {
+      "id": "S22",
+      "url": "https://www.srs.org/Patients/Conditions/Scoliosis",
+      "verification_scope": "professional society clinical assessment explanation checked in prior research"
+    },
+    {
+      "id": "S23",
+      "url": "https://github.com/MVIG-SJTU/AlphaPose#license",
+      "verification_scope": "official noncommercial statement read"
+    },
+    {
+      "id": "S23b",
+      "url": "https://github.com/IDEA-Research/DWPose/blob/main/LICENSE",
+      "verification_scope": "official Apache2.0 code license read"
+    }
+  ],
+  "local_source_fingerprints": [
+    {
+      "path": "17点模型测试/rtmpose/rtmpose/wholebody_2d_keypoint/rtmpose-m_8xb64-270e_coco-wholebody-256x192.py",
+      "bytes": 6872,
+      "sha256": "de89214686ff1bb243bba9816f47ce887de5d2f1ba34ebee0492f36667030673"
+    },
+    {
+      "path": "17点模型测试/rtmpose/rtmpose/wholebody_2d_keypoint/rtmw-l_8xb320-270e_cocktail14-384x288.py",
+      "bytes": 18099,
+      "sha256": "2e408f30b1fac9463b7231e5a6362ad71a6946a18b8231d56b149dee1b71846d"
+    },
+    {
+      "path": "17点模型测试/rtmpose3d/configs/rtmw3d-l_8xb64_cocktail14-384x288.py",
+      "bytes": 20627,
+      "sha256": "db2c9a01100c5a07888f1f6604c13a62ffe4b944c3e13e468da60dd2bf14b8f8"
+    },
+    {
+      "path": "17点模型测试/rtmpose3d/rtmpose3d/simcc_3d_label.py",
+      "bytes": 10458,
+      "sha256": "e9b7bd8e1544d69b45a56af433fe46f72af79ff53d8dba01021e33a981065b61"
+    },
+    {
+      "path": "17点模型测试/rtmpose3d/rtmpose3d/pose_estimator.py",
+      "bytes": 5600,
+      "sha256": "e38b85062887fd089b40b975740a4b3e5ac2cc167afacf7c59a043d9159f1922"
+    }
+  ],
+  "important_findings": [
+    "AlphaPose has a native68-keypoint no-face model,26 body/foot plus42 hand points; not a68-face detector.",
+    "VEHS-6.7M Data availability statement explicitly says proprietary and not publicly available.",
+    "RTMW3D source uses mode-specific outputs,camera parameters and root-depth restoration; visualization output is not a physical measurement.",
+    "bml_movi_87 anatomical label names are candidates; backneck=C7 and target phone-photo accuracy remain unverified."
+  ],
+  "limitations": [
+    "Some GitHub connector calls failed intermittently; official raw web pages and local code were used as supplements.",
+    "VEHS quantitative two-dimensional input provenance was not fully audited; reported2.4-degree error is not treated as phone-image end-to-end performance.",
+    "No checkpoint hashing,resource profiling or target-scene metric validation was performed.",
+    "Presence of model catalog/download links is not proof that complete archives have been downloaded or loaded."
+  ]
+}

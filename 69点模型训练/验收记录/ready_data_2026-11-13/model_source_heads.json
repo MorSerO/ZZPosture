@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-13",
+  "scope": "HEAD metadata only; no model file downloaded",
+  "checks": [
+    {
+      "teacher": "dwpose-l-384",
+      "status": 200,
+      "content_type": "application/zip",
+      "content_length": "125375567",
+      "body_bytes_saved": 0
+    },
+    {
+      "teacher": "metrabs-l-384",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "content_length": "708332780",
+      "body_bytes_saved": 0
+    },
+    {
+      "teacher": "metrabs-s-256",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "content_length": "344182487",
+      "body_bytes_saved": 0
+    },
+    {
+      "teacher": "metrabs-s-384",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "content_length": "344181307",
+      "body_bytes_saved": 0
+    },
+    {
+      "teacher": "metrabs-xl-384",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "content_length": "1042587216",
+      "body_bytes_saved": 0
+    },
+    {
+      "teacher": "rtmw-l-256",
+      "status": 200,
+      "content_type": "application/zip",
+      "content_length": "212739469",
+      "body_bytes_saved": 0
+    },
+    {
+      "teacher": "rtmw-l-384",
+      "status": 200,
+      "content_type": "application/zip",
+      "content_length": "213433855",
+      "body_bytes_saved": 0
+    },
+    {
+      "teacher": "sapiens2-5b",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "content_length": "20480899148",
+      "body_bytes_saved": 0
+    },
+    {
+      "teacher": "vitpose-plus-h-133",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "content_length": "412883",
+      "body_bytes_saved": 0
+    },
+    {
+      "teacher": "vitpose-plus-l-133",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "content_length": "1234579166",
+      "body_bytes_saved": 0
+    }
+  ],
+  "cloud_connectivity_verified": false
+}

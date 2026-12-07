@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-08",
+  "scope": "source pages and schema; no model or dataset binary downloads",
+  "sources": [
+    {
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/projects/rtmpose/README.md",
+      "blob_sha": "db658bc4fab85baaaeaa083c8a105c102f1ee2c2"
+    },
+    {
+      "url": "https://github.com/Tau-J/rtmlib/blob/main/README.md",
+      "blob_sha": "a74ffad3b8584ee3a7dedb9bda7c3d313c2ee994"
+    },
+    {
+      "url": "https://github.com/jin-s13/COCO-WholeBody/blob/master/README.md",
+      "blob_sha": "1a27f17c16740db9155fd623acd0075798905cdb"
+    },
+    {
+      "url": "https://github.com/IDEA-Research/DWPose/blob/onnx/README.md",
+      "blob_sha": "aeca4f2bf5f1204b097d5049bd0cfcd32f398190"
+    },
+    {
+      "url": "https://github.com/jin-s13/COCO-WholeBody/blob/master/data_format.md",
+      "blob_sha": "5cec137b34f85c082a4034de5b6cad9915c4f4c0"
+    },
+    {
+      "url": "https://github.com/jin-s13/COCO-WholeBody/blob/master/evaluation/evaluation_wholebody.py",
+      "blob_sha": "1fa7b3115ddac50c603138e6520ad9df9984a11b"
+    },
+    {
+      "url": "https://github.com/JunkyByte/easy_ViTPose/blob/main/README.md",
+      "blob_sha": "c8d2d3ecdf5cb118935e245a172df98ac2cf0094"
+    },
+    {
+      "url": "https://github.com/Tau-J/rtmlib/blob/main/rtmlib/tools/pose_estimation/vitpose.py",
+      "blob_sha": "43b4af4c4c622e2aa640c05283b658b8d3a4cba3"
+    },
+    {
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/configs/_base_/datasets/coco_wholebody.py",
+      "blob_sha": "ef9b707017a24a1a133bb28566d212c618fee694"
+    },
+    {
+      "url": "https://github.com/open-mmlab/mmpose/blob/main/mmpose/evaluation/metrics/coco_wholebody_metric.py",
+      "blob_sha": "74dc52c2ad1db6ca4d296ed2b620bcf7290f93c2"
+    },
+    {
+      "url": "https://github.com/JunkyByte/easy_ViTPose/blob/main/easy_ViTPose/inference.py",
+      "blob_sha": "09d46ebcceb77becb2b60d14de37f750ff4ee024"
+    }
+  ]
+}

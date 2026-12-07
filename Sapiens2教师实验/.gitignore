@@ -1,0 +1,8 @@
+.venv/
+.cache/
+assets/
+data/
+runs/
+release/
+__pycache__/
+*.pyc

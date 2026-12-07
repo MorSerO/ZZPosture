@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-10",
+  "status": "source_verification_only",
+  "local_specs": [
+    {
+      "model_id": "rtmw-l-384",
+      "params_M": "57.321208",
+      "input_height": "384",
+      "input_width": "288"
+    },
+    {
+      "model_id": "vitpose-plus-b-133",
+      "params_M": "90.025349",
+      "input_height": "256",
+      "input_width": "192"
+    },
+    {
+      "model_id": "vitpose-plus-l-133",
+      "params_M": "308.575621",
+      "input_height": "256",
+      "input_width": "192"
+    },
+    {
+      "model_id": "vitpose-plus-h-133",
+      "params_M": "637.239685",
+      "input_height": "256",
+      "input_width": "192"
+    }
+  ],
+  "new_sources": [
+    {
+      "name": "Sapiens pose evaluation",
+      "url": "https://github.com/facebookresearch/sapiens/blob/main/docs/evaluate/POSE_README.md"
+    },
+    {
+      "name": "Sapiens2 model card",
+      "url": "https://github.com/facebookresearch/sapiens2"
+    },
+    {
+      "name": "Sapiens2 model zoo",
+      "url": "https://github.com/facebookresearch/sapiens2/blob/main/docs/MODEL_ZOO.md"
+    },
+    {
+      "name": "Official 0.4B pose files",
+      "url": "https://huggingface.co/facebook/sapiens2-pose-0.4b/tree/main"
+    },
+    {
+      "name": "Official 5B pose files",
+      "url": "https://huggingface.co/facebook/sapiens2-pose-5b/tree/main"
+    }
+  ],
+  "pose_4k_checkpoint_confirmed": false,
+  "new_weights_downloaded": false,
+  "new_model_run": false,
+  "training_run": false,
+  "document_sha256": "76db0cf1a73e6e9290a41ed0ac266713f3b42b8ae1471bc9077098832d708d11"
+}

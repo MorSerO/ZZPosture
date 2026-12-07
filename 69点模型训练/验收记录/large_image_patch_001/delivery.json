@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-14",
+  "state": "passed",
+  "patch_bytes": 20656,
+  "patch_sha256": "89f12f0558da6b0e2be39fe2189ae4971f5c2c1c07c362f90ee977722c041fa4",
+  "source_zip_bytes": 189870,
+  "source_zip_sha256": "0d1a619cd6637850a9e5b830d9eeb435a45c5aa4b16d006663451da8f06754bf",
+  "source_files": 65,
+  "unit_tests_passed": 64,
+  "tiny_workflow_commands": 26,
+  "final_sources_identical_to_tested_release": true,
+  "real_32mib_error_reproduced": true,
+  "teacher_and_student_full_rgb_preserved": true,
+  "existing_60100_label_database_bytes_preserved": true,
+  "budget_class_asts_unchanged": true,
+  "unchanged_files_verified": [
+    "config.json",
+    "full_training_config.json",
+    "code/pose69train/data.py",
+    "code/pose69train/teachers.py",
+    "code/pose69train/teacher_sources.py",
+    "code/pose69train/checkpoints.py",
+    "schemas/teacher_plan.json",
+    "schemas/teacher_assets.json"
+  ],
+  "cloud_accessed": false,
+  "full_gpu_training_claimed": false
+}

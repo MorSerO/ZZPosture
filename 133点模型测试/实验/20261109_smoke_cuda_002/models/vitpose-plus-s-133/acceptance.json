@@ -1,0 +1,15 @@
+{
+  "state": "passed",
+  "data_complete": true,
+  "gpu_model_profile": {
+    "node_execution_counts": {
+      "CUDAExecutionProvider": 317,
+      "CPUExecutionProvider": 81
+    },
+    "cuda_heavy_events": 76,
+    "heavy_cpu_nodes": [],
+    "state": "passed",
+    "trace_file": "trace.json",
+    "trace_timestamps": "relative microseconds from first event"
+  }
+}

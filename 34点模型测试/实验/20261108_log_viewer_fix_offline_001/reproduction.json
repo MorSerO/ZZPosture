@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-08",
+  "state": "exited",
+  "exit_code": 9009,
+  "command": [
+    "cmd.exe",
+    "/d",
+    "/c",
+    "call",
+    "D:\\Personal Documents\\2026个人项目\\34点模型测试\\查看实时日志.cmd"
+  ],
+  "experiment_processes_not_modified": true
+}

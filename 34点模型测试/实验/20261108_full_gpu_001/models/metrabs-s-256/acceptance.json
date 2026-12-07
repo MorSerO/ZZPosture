@@ -1,0 +1,4 @@
+{
+  "state": "failed",
+  "reason": "gpu_convolution_placement_not_verified"
+}

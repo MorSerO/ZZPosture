@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-08",
+  "state": "complete",
+  "scope": "saved_predictions_report; original GPU model acceptance remains failed",
+  "pdf_sha256": "d6132902256b26f9900beb5db743e5d4d511e543f8dfbba5521635e9c43353ab",
+  "markdown_sha256": "65a94ca9af1dd2538ffdef2420f6167fc6990cd3693a7b90d5634a094d99d943",
+  "numeric_data": "verified",
+  "gpu_model_acceptance": "not_verified"
+}

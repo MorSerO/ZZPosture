@@ -1,0 +1,8 @@
+{
+  "previous_record": "20261109_prepare_001",
+  "previous_state_preserved": "failed",
+  "reason": "SDK output point dimension is symbolic; an initial static check required a literal 133",
+  "resolution": "retain the symbolic declaration and 133-channel head-weight evidence; leave inference validation pending",
+  "dataset_reused_without_resampling": true,
+  "weight_content_changed": false
+}

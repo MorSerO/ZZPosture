@@ -1,0 +1,240 @@
+[
+  {
+    "run_id": "20261109_smoke_cuda_001",
+    "state": "passed",
+    "models": [
+      {
+        "model_id": "dwpose-m-256",
+        "persons": 6,
+        "valid_points": 582,
+        "cuda_heavy_events": 69,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 99.14089347079039,
+          "pck_bboxdiag_010_pct": 100.0,
+          "mean_error_px": 2.9503202263691573,
+          "normalized_mean_error": 0.008225704394440375
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "dwpose-l-384",
+        "persons": 6,
+        "valid_points": 582,
+        "cuda_heavy_events": 87,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 99.48453608247422,
+          "pck_bboxdiag_010_pct": 100.0,
+          "mean_error_px": 2.349381105964403,
+          "normalized_mean_error": 0.00632809915807193
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "rtmw-l-256",
+        "persons": 6,
+        "valid_points": 582,
+        "cuda_heavy_events": 130,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 99.65635738831615,
+          "pck_bboxdiag_010_pct": 100.0,
+          "mean_error_px": 2.668948047792445,
+          "normalized_mean_error": 0.0075038153169607845
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "rtmw-l-384",
+        "persons": 6,
+        "valid_points": 582,
+        "cuda_heavy_events": 130,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 99.65635738831615,
+          "pck_bboxdiag_010_pct": 100.0,
+          "mean_error_px": 2.1018045851545026,
+          "normalized_mean_error": 0.00583975266553644
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "vitpose-plus-s-133",
+        "persons": 6,
+        "valid_points": 582,
+        "cuda_heavy_events": 76,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 99.14089347079039,
+          "pck_bboxdiag_010_pct": 100.0,
+          "mean_error_px": 4.8379432054523,
+          "normalized_mean_error": 0.012972500262831182
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "vitpose-plus-b-133",
+        "persons": 6,
+        "valid_points": 582,
+        "cuda_heavy_events": 76,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 98.96907216494846,
+          "pck_bboxdiag_010_pct": 99.82817869415808,
+          "mean_error_px": 4.728500667286494,
+          "normalized_mean_error": 0.012403010135180921
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "vitpose-plus-l-133",
+        "persons": 6,
+        "valid_points": 582,
+        "cuda_heavy_events": 148,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 99.82817869415808,
+          "pck_bboxdiag_010_pct": 100.0,
+          "mean_error_px": 4.501946614481531,
+          "normalized_mean_error": 0.01195775849681318
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "vitpose-plus-h-133",
+        "persons": 6,
+        "valid_points": 582,
+        "cuda_heavy_events": 196,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 100.0,
+          "pck_bboxdiag_010_pct": 100.0,
+          "mean_error_px": 4.577376069519739,
+          "normalized_mean_error": 0.012288313210047348
+        },
+        "state": "passed"
+      }
+    ],
+    "original_run_files_changed": false
+  },
+  {
+    "run_id": "20261109_pilot_cuda_001",
+    "state": "passed",
+    "models": [
+      {
+        "model_id": "dwpose-m-256",
+        "persons": 120,
+        "valid_points": 5527,
+        "cuda_heavy_events": 69,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 94.24642663289306,
+          "pck_bboxdiag_010_pct": 97.37651528858332,
+          "mean_error_px": 4.26059842971715,
+          "normalized_mean_error": 0.01650443119733794
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "dwpose-l-384",
+        "persons": 120,
+        "valid_points": 5527,
+        "cuda_heavy_events": 87,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 95.71195947168447,
+          "pck_bboxdiag_010_pct": 98.26307219106207,
+          "mean_error_px": 3.3869832588570037,
+          "normalized_mean_error": 0.013445512793184643
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "rtmw-l-256",
+        "persons": 120,
+        "valid_points": 5527,
+        "cuda_heavy_events": 130,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 95.67577347566491,
+          "pck_bboxdiag_010_pct": 97.90121223086665,
+          "mean_error_px": 3.524354539732503,
+          "normalized_mean_error": 0.013982433329638094
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "rtmw-l-384",
+        "persons": 120,
+        "valid_points": 5527,
+        "cuda_heavy_events": 130,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 96.03763343586033,
+          "pck_bboxdiag_010_pct": 98.29925818708159,
+          "mean_error_px": 3.055687192987384,
+          "normalized_mean_error": 0.0122438382780504
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "vitpose-plus-s-133",
+        "persons": 120,
+        "valid_points": 5527,
+        "cuda_heavy_events": 76,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 95.49484349556721,
+          "pck_bboxdiag_010_pct": 98.33544418310115,
+          "mean_error_px": 4.978476108456179,
+          "normalized_mean_error": 0.018370331684109963
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "vitpose-plus-b-133",
+        "persons": 120,
+        "valid_points": 5527,
+        "cuda_heavy_events": 76,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 95.63958747964539,
+          "pck_bboxdiag_010_pct": 98.29925818708159,
+          "mean_error_px": 4.889400181847055,
+          "normalized_mean_error": 0.017785091434065776
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "vitpose-plus-l-133",
+        "persons": 120,
+        "valid_points": 5527,
+        "cuda_heavy_events": 148,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 96.32712140401665,
+          "pck_bboxdiag_010_pct": 98.73349013931609,
+          "mean_error_px": 4.483087467272696,
+          "normalized_mean_error": 0.016369270068483998
+        },
+        "state": "passed"
+      },
+      {
+        "model_id": "vitpose-plus-h-133",
+        "persons": 120,
+        "valid_points": 5527,
+        "cuda_heavy_events": 196,
+        "cpu_heavy_events": 0,
+        "recomputed_metrics": {
+          "pck_bboxdiag_005_pct": 96.12809842590917,
+          "pck_bboxdiag_010_pct": 98.53446716120861,
+          "mean_error_px": 4.628949022715916,
+          "normalized_mean_error": 0.01691241661687968
+        },
+        "state": "passed"
+      }
+    ],
+    "original_run_files_changed": false
+  }
+]

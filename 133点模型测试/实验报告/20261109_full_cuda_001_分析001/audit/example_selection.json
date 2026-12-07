@@ -1,0 +1,8 @@
+{
+  "image_id": 562229,
+  "annotation_id": 487344,
+  "selection": "first annotation in fixed cohort order with valid face and both hands, bbox width/height at least100",
+  "selected_using_model_performance": false,
+  "drawn_points": "GT-valid references and corresponding predictions; green GT, orange predicted",
+  "model_inference_rerun": false
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-13",
+  "status": "superseded_by_unified_transformer_family_v0.3",
+  "reason": "User requires the same architecture family, with scale and input resolution differences only",
+  "files": {
+    "README.md": "6dca3d665eadcd81a1ad2c4844a2e48a2c9b4465cb48a4aba7cdc4d10236ec5a",
+    "69点教师分配与双模型训练方案.md": "46d4fe70915f35961473fd833ca0ad0b2a365fae5d3699e81f72927541be152d",
+    "点位误差与可信度机制设计.md": "ae79e71f1872e9577bab1571ffd944b366fe1cabf0ac0006db9686b55d984440",
+    "分阶段训练与数据集方案.md": "b2002c4454283e2d7df875643966697c06ba2ce19a2987e05d9626465a982ecc",
+    "结构原型/custom_pose69.py": "e16d5cb784c900a62ca467b8334e71e2db9400779612dd0ad35dd642b56e8af6",
+    "工具/verify_custom_architectures.py": "6a84a24e605942dd83ea92e096c54eb9da3e779f009635f4e9b05ecdb599d03f",
+    "工具/revise_custom_design.py": "e70bf80fe6f667c5241b500ac23afafc9a73668f9dfa772f2c3197f1cb31f671",
+    "工具/check_flash_initialization.py": "8c1f1b6c01d495752af5e591bbce5ca920b6d464646eba6b3a4d3b1ff145922f",
+    "配置/flash_384_设计.json": "dd023da3199fa674916c06abfc8d45f965081f66f7889a310121c77fa00d7fa1",
+    "配置/max_1024_设计.json": "ba0f9535d69cc04eb458832b69ca6d95e367c50d45cf88e13fdfcca8a3c7c6f5",
+    "配置/flash_initializer_mapping.json": "c085e6dbd2953f11a3a5d4da42798000aec86abf276854d8f9f9a22b78a3d2b5",
+    "配置/training_curriculum_v0.1.json": "eb8d30091139402ed38f921c505b4cc13e3ee5dc260545c66665be51e2f5bb5e",
+    "配置/point_reliability_设计.json": "5b78e8bae3665baaec2dd65d85fcd7bdc9d83d1fe0916137c2942d666275b7a7",
+    "验收记录/custom_architecture_v0.2.json": "694528094afc47cc6f4528686d02530fb22cd4cde988790b39ce73cf22dfc97d",
+    "验收记录/architecture_counts.json": "694528094afc47cc6f4528686d02530fb22cd4cde988790b39ce73cf22dfc97d",
+    "验收记录/flash_initialization_compatibility.json": "cba9d8b556b04e7d9aaef8c731ba64136396b7fc81dfc7a30b4d6105b80abda9",
+    "验收记录/design_validation.json": "c6dd1b9e275d19103dc8477da09bb071637b24c2bd23e3e271766cb3686c8060",
+    "验收记录/training_plan_review.json": "518473000485168861a7b46db3eb767923a70615a7a573ecc299e8e22871bde8",
+    "验收记录/current_design_status.json": "28e7b5c6a9d05334af40a68fe28d1ced7bf90d506dfa7c45332f6beb766d9241",
+    "资料/training_data_sources.json": "9118aa8723ee018c5ff1b9d126193e0204b402065712a7f62fa1eddb3aebaf23"
+  }
+}

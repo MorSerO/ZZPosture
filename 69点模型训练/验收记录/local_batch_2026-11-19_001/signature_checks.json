@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-19",
+  "source_checkpoint_step": 6400,
+  "resolved_32_times_2": true,
+  "matching_legacy_batch": true,
+  "rejects_unrequested_batch_change": true,
+  "rejects_different_effective_batch": true,
+  "rejects_changed_lr_data_or_source": true
+}

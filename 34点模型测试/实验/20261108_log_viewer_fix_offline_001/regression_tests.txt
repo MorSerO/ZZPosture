@@ -1,0 +1,7 @@
+test_live_viewer_reads_newly_appended_lines (test_log_viewer.LogViewerTests.test_live_viewer_reads_newly_appended_lines) ... ok
+test_real_cmd_entry_handles_spaces_and_unicode (test_log_viewer.LogViewerTests.test_real_cmd_entry_handles_spaces_and_unicode) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 4.078s
+
+OK

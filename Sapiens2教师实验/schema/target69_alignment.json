@@ -1,0 +1,492 @@
+{
+  "target_points": 69,
+  "strict_points": 23,
+  "candidate_points": 18,
+  "unsupported_points": 28,
+  "candidate_note": "Name-based anatomical anchor proposals; confirm on pilot overlays before treating these as agreed correspondences.",
+  "points": [
+    {
+      "target_index": 0,
+      "target_id": "C0",
+      "mapping_status": "strict",
+      "model_index": 0,
+      "model_name": "nose"
+    },
+    {
+      "target_index": 1,
+      "target_id": "C1",
+      "mapping_status": "strict",
+      "model_index": 1,
+      "model_name": "left_eye"
+    },
+    {
+      "target_index": 2,
+      "target_id": "C2",
+      "mapping_status": "strict",
+      "model_index": 2,
+      "model_name": "right_eye"
+    },
+    {
+      "target_index": 3,
+      "target_id": "C3",
+      "mapping_status": "strict",
+      "model_index": 3,
+      "model_name": "left_ear"
+    },
+    {
+      "target_index": 4,
+      "target_id": "C4",
+      "mapping_status": "strict",
+      "model_index": 4,
+      "model_name": "right_ear"
+    },
+    {
+      "target_index": 5,
+      "target_id": "C5",
+      "mapping_status": "strict",
+      "model_index": 5,
+      "model_name": "left_shoulder"
+    },
+    {
+      "target_index": 6,
+      "target_id": "C6",
+      "mapping_status": "strict",
+      "model_index": 6,
+      "model_name": "right_shoulder"
+    },
+    {
+      "target_index": 7,
+      "target_id": "C7",
+      "mapping_status": "strict",
+      "model_index": 7,
+      "model_name": "left_elbow"
+    },
+    {
+      "target_index": 8,
+      "target_id": "C8",
+      "mapping_status": "strict",
+      "model_index": 8,
+      "model_name": "right_elbow"
+    },
+    {
+      "target_index": 9,
+      "target_id": "C9",
+      "mapping_status": "strict",
+      "model_index": 62,
+      "model_name": "left_wrist"
+    },
+    {
+      "target_index": 10,
+      "target_id": "C10",
+      "mapping_status": "strict",
+      "model_index": 41,
+      "model_name": "right_wrist"
+    },
+    {
+      "target_index": 11,
+      "target_id": "C11",
+      "mapping_status": "strict",
+      "model_index": 9,
+      "model_name": "left_hip"
+    },
+    {
+      "target_index": 12,
+      "target_id": "C12",
+      "mapping_status": "strict",
+      "model_index": 10,
+      "model_name": "right_hip"
+    },
+    {
+      "target_index": 13,
+      "target_id": "C13",
+      "mapping_status": "strict",
+      "model_index": 11,
+      "model_name": "left_knee"
+    },
+    {
+      "target_index": 14,
+      "target_id": "C14",
+      "mapping_status": "strict",
+      "model_index": 12,
+      "model_name": "right_knee"
+    },
+    {
+      "target_index": 15,
+      "target_id": "C15",
+      "mapping_status": "strict",
+      "model_index": 13,
+      "model_name": "left_ankle"
+    },
+    {
+      "target_index": 16,
+      "target_id": "C16",
+      "mapping_status": "strict",
+      "model_index": 14,
+      "model_name": "right_ankle"
+    },
+    {
+      "target_index": 17,
+      "target_id": "W17",
+      "mapping_status": "strict",
+      "model_index": 15,
+      "model_name": "left_big_toe"
+    },
+    {
+      "target_index": 18,
+      "target_id": "W18",
+      "mapping_status": "strict",
+      "model_index": 16,
+      "model_name": "left_small_toe"
+    },
+    {
+      "target_index": 19,
+      "target_id": "W19",
+      "mapping_status": "strict",
+      "model_index": 17,
+      "model_name": "left_heel"
+    },
+    {
+      "target_index": 20,
+      "target_id": "W20",
+      "mapping_status": "strict",
+      "model_index": 18,
+      "model_name": "right_big_toe"
+    },
+    {
+      "target_index": 21,
+      "target_id": "W21",
+      "mapping_status": "strict",
+      "model_index": 19,
+      "model_name": "right_small_toe"
+    },
+    {
+      "target_index": 22,
+      "target_id": "W22",
+      "mapping_status": "strict",
+      "model_index": 20,
+      "model_name": "right_heel"
+    },
+    {
+      "target_index": 23,
+      "target_id": "F0",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 24,
+      "target_id": "F4",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 25,
+      "target_id": "F8",
+      "mapping_status": "candidate",
+      "model_index": 77,
+      "model_name": "tip_of_chin"
+    },
+    {
+      "target_index": 26,
+      "target_id": "F12",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 27,
+      "target_id": "F16",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 28,
+      "target_id": "F17",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 29,
+      "target_id": "F21",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 30,
+      "target_id": "F22",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 31,
+      "target_id": "F26",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 32,
+      "target_id": "F27",
+      "mapping_status": "candidate",
+      "model_index": 71,
+      "model_name": "center_of_nose_root"
+    },
+    {
+      "target_index": 33,
+      "target_id": "F28",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 34,
+      "target_id": "F29",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 35,
+      "target_id": "F30",
+      "mapping_status": "candidate",
+      "model_index": 178,
+      "model_name": "tip_of_nose"
+    },
+    {
+      "target_index": 36,
+      "target_id": "F31",
+      "mapping_status": "candidate",
+      "model_index": 180,
+      "model_name": "r_outer_corner_of_nose"
+    },
+    {
+      "target_index": 37,
+      "target_id": "F32",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 38,
+      "target_id": "F33",
+      "mapping_status": "candidate",
+      "model_index": 179,
+      "model_name": "bottom_center_of_nose"
+    },
+    {
+      "target_index": 39,
+      "target_id": "F34",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 40,
+      "target_id": "F35",
+      "mapping_status": "candidate",
+      "model_index": 181,
+      "model_name": "l_outer_corner_of_nose"
+    },
+    {
+      "target_index": 41,
+      "target_id": "F36",
+      "mapping_status": "candidate",
+      "model_index": 121,
+      "model_name": "r_outer_end_of_upper_lash_line"
+    },
+    {
+      "target_index": 42,
+      "target_id": "F37",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 43,
+      "target_id": "F38",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 44,
+      "target_id": "F39",
+      "mapping_status": "candidate",
+      "model_index": 120,
+      "model_name": "r_inner_end_of_upper_lash_line"
+    },
+    {
+      "target_index": 45,
+      "target_id": "F40",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 46,
+      "target_id": "F41",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 47,
+      "target_id": "F42",
+      "mapping_status": "candidate",
+      "model_index": 96,
+      "model_name": "l_inner_end_of_upper_lash_line"
+    },
+    {
+      "target_index": 48,
+      "target_id": "F43",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 49,
+      "target_id": "F44",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 50,
+      "target_id": "F45",
+      "mapping_status": "candidate",
+      "model_index": 97,
+      "model_name": "l_outer_end_of_upper_lash_line"
+    },
+    {
+      "target_index": 51,
+      "target_id": "F46",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 52,
+      "target_id": "F47",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 53,
+      "target_id": "F48",
+      "mapping_status": "candidate",
+      "model_index": 188,
+      "model_name": "r_outer_corner_of_mouth"
+    },
+    {
+      "target_index": 54,
+      "target_id": "F51",
+      "mapping_status": "candidate",
+      "model_index": 190,
+      "model_name": "center_of_cupid_bow"
+    },
+    {
+      "target_index": 55,
+      "target_id": "F54",
+      "mapping_status": "candidate",
+      "model_index": 189,
+      "model_name": "l_outer_corner_of_mouth"
+    },
+    {
+      "target_index": 56,
+      "target_id": "F57",
+      "mapping_status": "candidate",
+      "model_index": 191,
+      "model_name": "center_of_lower_outer_lip"
+    },
+    {
+      "target_index": 57,
+      "target_id": "F60",
+      "mapping_status": "candidate",
+      "model_index": 204,
+      "model_name": "r_inner_corner_of_mouth"
+    },
+    {
+      "target_index": 58,
+      "target_id": "F62",
+      "mapping_status": "candidate",
+      "model_index": 206,
+      "model_name": "center_of_upper_inner_lip"
+    },
+    {
+      "target_index": 59,
+      "target_id": "F64",
+      "mapping_status": "candidate",
+      "model_index": 205,
+      "model_name": "l_inner_corner_of_mouth"
+    },
+    {
+      "target_index": 60,
+      "target_id": "F66",
+      "mapping_status": "candidate",
+      "model_index": 207,
+      "model_name": "center_of_lower_inner_lip"
+    },
+    {
+      "target_index": 61,
+      "target_id": "G0",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 62,
+      "target_id": "G1",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 63,
+      "target_id": "G2",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 64,
+      "target_id": "G3",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 65,
+      "target_id": "G4",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 66,
+      "target_id": "G5",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 67,
+      "target_id": "G6",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    },
+    {
+      "target_index": 68,
+      "target_id": "G7",
+      "mapping_status": "unsupported",
+      "model_index": null,
+      "model_name": null
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-12",
+  "state": "ready_for_cloud_gpu_verification",
+  "offline_tests": 22,
+  "tiny_random_cpu_model_API_test": true,
+  "real_5b_model_run": false,
+  "cuda_5b_4090d_acceptance": false,
+  "images": 1000,
+  "persons": 2803,
+  "strict_reference_points": 37425,
+  "target69_reference_points": 72748,
+  "target69_points": 69,
+  "strict_mappings": 23,
+  "provisional_face_mappings": 18,
+  "unsupported_targets": 28,
+  "decoded_pixels_preserved": true,
+  "metadata_cleaned_images": 0,
+  "fresh_archive_data_verification": "PASS: 1000 images; 2803 persons; 37425 public reference points.",
+  "fresh_snapshot_execution_checked": true,
+  "missing_weights_correctly_fail": true,
+  "full_package": {
+    "name": "sapiens2-cloud-experiment.zip",
+    "bytes": 180645196,
+    "sha256": "08116020352db102032239948b1293953f476b280e0c12b330a5800f3cfcc576"
+  },
+  "small_package": {
+    "name": "sapiens2-cloud-code-only.zip",
+    "bytes": 17609911,
+    "sha256": "95c7cb62f373510ca54b5936305523e919ad41870b7d4ff30e45ee79e2c57579"
+  },
+  "old_experiment_program_modified": false,
+  "new_dataset_downloaded": false,
+  "source_files": {
+    "code/sapiens2_bench/ap_metrics.py": "331ac32e68796bcc67fd58def0659d10032a20d09b662edf263dc5f0bf92be25",
+    "code/sapiens2_bench/assets.py": "d533319d02665c9c1226193edf7d334c71088f1176c033e989fb061aa4a1b3ba",
+    "code/sapiens2_bench/cli.py": "405b50f62185610289858aee6526c7a31a3e6bf7b8f598b58dc316f396faf3a4",
+    "code/sapiens2_bench/dataset.py": "8f55334bf6ebd79f755a17e67e5f0aeda21b0e329b34daca2288db247dc9d5d7",
+    "code/sapiens2_bench/inference.py": "eff716aa41e3a684d047437a5c78555d0c6a0dfb5b135ec53ddcaee13e85f945",
+    "code/sapiens2_bench/io_utils.py": "71831321a72454f6f697f0110b02d1b9b00ed20cbee72542c0b04446dd5d24c4",
+    "code/sapiens2_bench/metrics.py": "96b4d80f48f41f0085fedbb27b8e43ed677a6a3996946d5edaf7c2e29f7bbc6b",
+    "code/sapiens2_bench/official_cocoeval.py": "e6d50e572a73d0d82be42a79d2ecde096b56d9cc8bcf6d0cb753bf46440c22fb",
+    "code/sapiens2_bench/reporting.py": "97ff81cde98f2f4ae61ed62b353555d8eff6dc7b01f3bb0839263494c08bbabe",
+    "code/sapiens2_bench/runtime.py": "3833fd8b371c47a86621bdf2e221ab925f9262fcf183efd450008d89f130b235",
+    "code/sapiens2_bench/target69.py": "13ae3d6e396305ec62b7309ebdf519398f4e474639d5636300c51a5e966fc064",
+    "code/sapiens2_bench/worker.py": "f8fa70e3a7dc192b53298484711618761f79075e345c3c6bea95154c56046632",
+    "code/sapiens2_bench/__init__.py": "9d1fe9774b663dda103c19652633d5877979053475e2e4cc6036c6e6ee43ecc4",
+    "code/sapiens2_bench/__main__.py": "03bb9bc33148aeb9c6ada9b63c89f04b4392b9d251d019ae06d9ef636da83f29"
+  },
+  "bash_syntax_check": {
+    "state": "passed",
+    "scripts": [
+      "setup_env.sh",
+      "download_assets.sh",
+      "run_all.sh",
+      "watch_logs.sh"
+    ],
+    "execution": "read-only syntax validation; installation and model execution not performed"
+  },
+  "privacy_scope": "Authored logs and records use a metadata allowlist; raw system environment and raw profiling traces are not collected.",
+  "user_dataset_decision": "No new dataset; preserve original target69 definition and use the existing fixed COCO cohort.",
+  "model_weight_file": {
+    "bytes": 20480899148,
+    "sha256": "b4848da8691c72e14d3ff71319f077363107129bf4128019eb39d072129b2a52",
+    "downloaded_locally": false
+  }
+}

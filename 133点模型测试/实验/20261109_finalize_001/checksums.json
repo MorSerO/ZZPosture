@@ -1,0 +1,15 @@
+{
+  "delivery_checks.json": "f94e0f98652fe39b3be10597a9f2c9d617a180018763f28890e9c8ba02f3d675",
+  "hash_translation.json": "d0cc85aa494ec5ef8e43a63ef7bc1902e9e510f2f30f31a2e9a8fcb272975d20",
+  "metadata_normalization.json": "82325fe2f09d39d89a4450445163d6df9b631361dc1cf68e9a3cf06dc8d6cf37",
+  "prior_preparation_material_check.json": "46d85022da0c5de9a29713a64435a19b80a09df9b419b8d09f4d10732ff5cdcd",
+  "status.json": "e821b09e9ad846b1c159fb440a6ae23dbf9e0b3f87f3c0ebd4bb62160e044a7e",
+  "下载与子集验收.json": "26fc4cfb0a13f58f0a7d6f67e3a7980896ecca463ab81fdfa72dd04819a481f5",
+  "准备核验.json": "fc4918f8c257f0f22685720792ccaed5c2f2ebbdff86a6abb87e58074c7825bf",
+  "资源交付清单.json": "f4cc50d7b98ac96a696a5002af2544d5afc0fb73c1d16426444cf86972724667",
+  "code/acquire_assets.py": "b65f2ca0673261df91afecdd1cdea61aa5cd9e209de094f1d1c5cec1670171ad",
+  "code/check_downloads.py": "2a7f18b0a2482bf2c82d7c58e6ac65e1cb59f13a8d53f5c3e6d3fd00ce1e0ddf",
+  "code/onnx_metadata.py": "d682646956e7baff8b395f425f641cd79f93e45dbb695f4010792b60a2c8ed11",
+  "code/prepare_local_assets.py": "501321c7159b1968c22af7546243a01fd3693d8cdea87ec48b4b341e4ef24ebb",
+  "code/validate_prepared_assets.py": "a779b4f7745f47d0bacf8c0bce421c24d552d58384736941c48682de50b901fb"
+}

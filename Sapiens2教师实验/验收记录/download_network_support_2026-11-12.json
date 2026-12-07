@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-12",
+  "reported_primary_request": {
+    "file": "config.json",
+    "http_code": "000",
+    "curl_exit_code": 28,
+    "connected": false,
+    "other_site_result_provided": false,
+    "cloud_platform_provided": false
+  },
+  "alternative_endpoint_check": {
+    "endpoint": "https://hf-mirror.com",
+    "revision": "ada1f29aa1fd454ca28665c700923a0101b6b24f",
+    "config_http": 200,
+    "config_bytes": 22055,
+    "config_matches_locked_sha256": true,
+    "weight_request_method": "HEAD",
+    "weight_http": 200,
+    "weight_content_length": 20480899148,
+    "weight_body_downloaded": false,
+    "weight_content_sha256_verified": false,
+    "checked_on_user_server": false,
+    "credentials_sent": false
+  },
+  "existing_cached_file_test": {
+    "name": "test_program.ProgramTests.test_download_allowlist_and_cached_hashes",
+    "passed": true,
+    "uses_small_synthetic_files": true,
+    "real_5b_execution": false
+  },
+  "production_code_changed": false,
+  "release_packages_changed": false,
+  "server_recovery_confirmed": false
+}

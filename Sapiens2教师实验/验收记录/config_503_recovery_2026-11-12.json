@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-12",
+  "reported_failure_file": "config.json",
+  "reported_http_status": 503,
+  "archive_config_recovery": [
+    {
+      "package": "sapiens2-cloud-experiment.zip",
+      "configs": [
+        {
+          "file": "config.json",
+          "bytes": 22055,
+          "matches_locked_sha256": true
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 476,
+          "matches_locked_sha256": true
+        }
+      ],
+      "only_requested_file": [
+        "model.safetensors"
+      ],
+      "synthetic_weight_used": true
+    },
+    {
+      "package": "sapiens2-cloud-code-only.zip",
+      "configs": [
+        {
+          "file": "config.json",
+          "bytes": 22055,
+          "matches_locked_sha256": true
+        },
+        {
+          "file": "preprocessor_config.json",
+          "bytes": 476,
+          "matches_locked_sha256": true
+        }
+      ],
+      "only_requested_file": [
+        "model.safetensors"
+      ],
+      "synthetic_weight_used": true
+    }
+  ],
+  "passed": true,
+  "real_weight_downloaded": false,
+  "server_recovery_confirmed": false,
+  "production_code_changed": false,
+  "release_packages_changed": false
+}

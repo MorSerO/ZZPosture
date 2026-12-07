@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-13",
+  "state": "passed",
+  "source_release_bytes": 151283,
+  "source_release_sha256": "8aa53ac4dd37271c982cf071b10bc6b8d14268f1144bc5410e181b7dc72acab2",
+  "source_files": 53,
+  "compiled_python_files": 29,
+  "shell_syntax": [
+    {
+      "file": "训练程序\\label_common_teachers.sh",
+      "exit_code": 0
+    },
+    {
+      "file": "训练程序\\label_full_teachers.sh",
+      "exit_code": 0
+    },
+    {
+      "file": "训练程序\\prepare_ready_data.sh",
+      "exit_code": 0
+    },
+    {
+      "file": "训练程序\\run_flash_preview.sh",
+      "exit_code": 0
+    },
+    {
+      "file": "训练程序\\run_stage.sh",
+      "exit_code": 0
+    },
+    {
+      "file": "训练程序\\setup_env.sh",
+      "exit_code": 0
+    },
+    {
+      "file": ".cache\\full_manual_checks\\manual_commands.sh",
+      "exit_code": 0
+    }
+  ],
+  "manual_sha256": "89e5b6c602494c4fa70de0249a593c9dcb8b4a579cc41023b05dde0b14d3e292",
+  "manual_matches_packaged_copy": true,
+  "unit_tests_passed": 33,
+  "tiny_workflow_commands": 26,
+  "gpa_review_teacher_plan": "0.2",
+  "primary_teacher_changes": 0,
+  "participating_teachers": 9,
+  "formal_epoch_validation": "all eligible references",
+  "data_bundle_changed": false,
+  "teacher_weights_downloaded_locally": false,
+  "formal_gpu_training_executed": false
+}

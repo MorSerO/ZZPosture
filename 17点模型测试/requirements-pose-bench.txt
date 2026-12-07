@@ -1,0 +1,15 @@
+# Windows x86-64, Python 3.11, ONNX inference and COCO keypoint evaluation.
+# Install into the dedicated pose-bench Conda environment.
+# The GPU package supplies the onnxruntime module; do not also install onnxruntime.
+numpy==1.26.4
+opencv-python==4.11.0.86
+onnx==1.19.1
+onnxruntime-gpu[cuda,cudnn]==1.26.0
+pycocotools==2.0.11
+scipy==1.15.3
+pandas==2.2.3
+matplotlib==3.10.3
+PyYAML>=6.0.2,<7
+tqdm>=4.67.1,<5
+requests>=2.32.5,<3
+packaging>=24.2

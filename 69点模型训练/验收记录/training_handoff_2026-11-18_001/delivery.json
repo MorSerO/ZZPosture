@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-18",
+  "state": "passed",
+  "files_to_upload": [
+    {
+      "file": "pose69-training-handoff.zip",
+      "bytes": 60571,
+      "sha256": "b4f865e849e803c059b88db93d6e5456b245746353b12d0abeccc7dd9f1ac9ee"
+    },
+    {
+      "file": "pose69-local-teacher-labels.zip",
+      "bytes": 144819190,
+      "sha256": "28480a6be2108ca19e44894a69e43ed5c4234e88a668ca12cc75ad230fe8de88"
+    }
+  ],
+  "training_people_per_teacher": 331506,
+  "teacher_coordinate_records_checked": 1657530,
+  "training_images_checked": 120814,
+  "real_transfer_rehearsal": "isolated workspace on this computer",
+  "interpreter_install_rehearsed_on_windows_and_wsl": true,
+  "original_teacher_digests_preserved_in_rehearsal": true,
+  "overlapping_identical_rows_reused": 32,
+  "repeated_prepare_no_import": true,
+  "student_loader": {
+    "inputs_by_source": {
+      "coco2017": {
+        "gt_points": 52,
+        "pseudo_points": 15
+      },
+      "gpa": {
+        "gt_points": 8,
+        "pseudo_points": 61
+      },
+      "openimages": {
+        "gt_points": 0,
+        "pseudo_points": 60
+      }
+    },
+    "student_input_shape": [
+      3,
+      384,
+      288
+    ],
+    "labels_match_previous_loader": true,
+    "lookup_plan": "SEARCH pseudo USING INDEX sqlite_autoindex_pseudo_1 (teacher=? AND id=?)"
+  },
+  "unit_tests_passed": 88,
+  "standalone_student_steps": 26,
+  "bash_blocks_checked": 53,
+  "full_source_release_sha256": "787e1e194d24d950b9496ad10f52ac163706f12a0683a5b954ff6906229a4e32",
+  "cloud_connected": false,
+  "formal_training_started": false
+}

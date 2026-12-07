@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-08",
+  "decision": "keep_wsl2_gpu_only",
+  "reason": "directly use the existing SavedModel packages without a format conversion",
+  "temporary_assets": [
+    {
+      "path": ".cache/native-export-env",
+      "files": 26567,
+      "bytes": 1492799866,
+      "recreatable": true
+    },
+    {
+      "path": ".cache/native-conversion-probe",
+      "files": 2,
+      "bytes": 108425624,
+      "recreatable": true,
+      "file_sha256": {
+        "crop_frozen.pb": "d60105c6e1c02528ae027cd5a46adf385a53362247e1ff210a1fcf4042c4337e",
+        "graph_info.json": "9aadc70ee617c5860a87bb004cdbe9bac8233b4f39c0d0e21ee08aff014a6f9c"
+      }
+    },
+    {
+      "path": ".cache/native-conversion-probe-binary",
+      "files": 2,
+      "bytes": 108425624,
+      "recreatable": true,
+      "file_sha256": {
+        "crop_frozen.pb": "dec6b9ccb7c5ac450353868bf4f14283e64b367188f280f094bd668af70049fe",
+        "graph_info.json": "9aadc70ee617c5860a87bb004cdbe9bac8233b4f39c0d0e21ee08aff014a6f9c"
+      }
+    }
+  ],
+  "temporary_bytes": 1709651114,
+  "existing_probes": [
+    "20261108_windows_conversion_probe_cpu_001",
+    "20261108_windows_conversion_probe_cpu_002"
+  ],
+  "probe_scope": "S256 load and graph freezing only; no GPA predictions or GPU scores",
+  "original_model_archives_and_dataset_preserved": true
+}

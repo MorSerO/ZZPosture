@@ -1,0 +1,42 @@
+Checking dataset identity and saved teacher coordinates...
+{
+  "teachers": {
+    "dwpose-l-384": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "metrabs-xl-384": {
+      "saved": 0,
+      "expected": 331506,
+      "state": "needs_packet"
+    },
+    "rtmw-l-384": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "sapiens2-5b": {
+      "saved": 331506,
+      "expected": 331506,
+      "state": "verified"
+    },
+    "vitpose-plus-h-133": {
+      "saved": 32,
+      "expected": 331506,
+      "state": "needs_packet"
+    }
+  },
+  "incomplete_teachers": [
+    "metrabs-xl-384",
+    "vitpose-plus-h-133"
+  ]
+}
+Importing metrabs-xl-384...
+LABEL IMPORT COMPLETE {"teacher": "metrabs-xl-384", "new_rows": 331506, "identical_existing_rows": 0, "total_saved_rows": 331506, "expected_rows": 331506, "teacher_complete": true}
+Import audit: D:\Personal Documents\2026个人项目\69点模型训练\.cache\student_handoff_w03gbbbd\pose69-training\work\runs\shared\2026-11-18_shared_label_import_001
+Importing vitpose-plus-h-133...
+LABEL IMPORT COMPLETE {"teacher": "vitpose-plus-h-133", "new_rows": 331474, "identical_existing_rows": 32, "total_saved_rows": 331506, "expected_rows": 331506, "teacher_complete": true}
+Import audit: D:\Personal Documents\2026个人项目\69点模型训练\.cache\student_handoff_w03gbbbd\pose69-training\work\runs\shared\2026-11-18_shared_label_import_002
+STUDENT DATA READY | 5 teachers | 331506 coordinate records per teacher
+Handoff receipt: exchange\student_handoff\2026-11-18_001.json

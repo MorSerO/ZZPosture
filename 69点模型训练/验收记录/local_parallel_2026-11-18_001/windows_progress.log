@@ -1,0 +1,25 @@
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+{
+  "state": "workspace_busy",
+  "model": "flash",
+  "stage": "pretrain",
+  "workspace": "/mnt/d/Personal Documents/2026个人项目/本地训练/work",
+  "lock": {
+    "busy": true,
+    "owner": null
+  },
+  "latest_attempt": null,
+  "best": {
+    "best.safetensors": false,
+    "best.json": false
+  },
+  "recovery": {
+    "exists": false,
+    "stage": null,
+    "epochs_completed": null,
+    "optimizer_updates": null,
+    "candidate": false
+  },
+  "next_step": "Follow the lock holder and wait for it to finish before starting another operation."
+}

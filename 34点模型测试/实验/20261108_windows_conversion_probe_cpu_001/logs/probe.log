@@ -1,0 +1,109 @@
+WARNING:tensorflow:From D:\Personal Documents\2026个人项目\34点模型测试\.cache\native-export-env\Lib\site-packages\keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+Loading S256 for conversion probe
+[runtime]: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE SSE2 SSE3 SSE4.1 SSE4.2 AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Loaded
+WARNING:tensorflow:AutoGraph could not transform <function crop at 0x00000211A3A8F9C0> and will run it as-is.
+Please report this to the TensorFlow team. When filing the bug, set the verbosity to 10 (on Linux, `export AUTOGRAPH_VERBOSITY=10`) and attach the full output.
+Cause: expected exactly one node, got [<gast.gast.Expr object at 0x000002116CE0A530>, <gast.gast.Import object at 0x000002116CE0A380>, <gast.gast.ImportFrom object at 0x000002116CE0B5B0>, <gast.gast.Import object at 0x000002116CE0B490>, <gast.gast.Import object at 0x000002116CE0B790>, <gast.gast.ImportFrom object at 0x000002116CE0BDF0>, <gast.gast.Assign object at 0x000002116CE0BF10>, <gast.gast.Assign object at 0x000002116CE0B880>, <gast.gast.For object at 0x000002116CE22F80>, <gast.gast.Assign object at 0x000002116CE234C0>, <gast.gast.Assign object at 0x00000210B2E9A770>, <gast.gast.Import object at 0x00000210B2E9A230>, <gast.gast.Expr object at 0x00000210B2E9A3B0>, <gast.gast.Expr object at 0x00000210B2E9A620>, <gast.gast.ImportFrom object at 0x00000210B2E985E0>, <gast.gast.Expr object at 0x00000210B2E984F0>, <gast.gast.Assign object at 0x00000210B2E98AF0>, <gast.gast.Expr object at 0x00000210B2E99030>, <gast.gast.FunctionDef object at 0x000002116CE09F60>]
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+WARNING:tensorflow:AutoGraph could not transform <function crop at 0x00000211A3A8F9C0> and will run it as-is.
+Please report this to the TensorFlow team. When filing the bug, set the verbosity to 10 (on Linux, `export AUTOGRAPH_VERBOSITY=10`) and attach the full output.
+Cause: expected exactly one node, got [<gast.gast.Expr object at 0x000002116CE0A530>, <gast.gast.Import object at 0x000002116CE0A380>, <gast.gast.ImportFrom object at 0x000002116CE0B5B0>, <gast.gast.Import object at 0x000002116CE0B490>, <gast.gast.Import object at 0x000002116CE0B790>, <gast.gast.ImportFrom object at 0x000002116CE0BDF0>, <gast.gast.Assign object at 0x000002116CE0BF10>, <gast.gast.Assign object at 0x000002116CE0B880>, <gast.gast.For object at 0x000002116CE22F80>, <gast.gast.Assign object at 0x000002116CE234C0>, <gast.gast.Assign object at 0x00000210B2E9A770>, <gast.gast.Import object at 0x00000210B2E9A230>, <gast.gast.Expr object at 0x00000210B2E9A3B0>, <gast.gast.Expr object at 0x00000210B2E9A620>, <gast.gast.ImportFrom object at 0x00000210B2E985E0>, <gast.gast.Expr object at 0x00000210B2E984F0>, <gast.gast.Assign object at 0x00000210B2E98AF0>, <gast.gast.Expr object at 0x00000210B2E99030>, <gast.gast.FunctionDef object at 0x000002116CE09F60>]
+To silence this warning, decorate the function with @tf.autograph.experimental.do_not_convert
+[runtime]: I tensorflow/core/grappler/devices.cc:75] Number of eligible GPUs (core count >= 8, compute capability >= 0.0): 0 (Note: TensorFlow was not compiled with CUDA or ROCm support)
+[runtime]: I tensorflow/core/grappler/clusters/single_machine.cc:361] Starting new session
+{
+  "nodes": 4881,
+  "functions": 0,
+  "conv_count": 141,
+  "ops": {
+    "Placeholder": 2,
+    "Const": 1196,
+    "Identity": 2025,
+    "NoOp": 6,
+    "Cast": 359,
+    "Mul": 256,
+    "Sub": 19,
+    "Pad": 41,
+    "Conv2D": 141,
+    "FusedBatchNormV3": 110,
+    "Sigmoid": 132,
+    "IdentityN": 102,
+    "AddV2": 52,
+    "DepthwiseConv2dNative": 30,
+    "Mean": 32,
+    "BiasAdd": 61,
+    "SplitV": 1,
+    "Max": 2,
+    "Exp": 2,
+    "Sum": 7,
+    "RealDiv": 11,
+    "ConcatV2": 25,
+    "Transpose": 11,
+    "Shape": 20,
+    "GatherV2": 18,
+    "Prod": 18,
+    "Pack": 17,
+    "Reshape": 26,
+    "BroadcastArgs": 5,
+    "BroadcastTo": 10,
+    "ExpandDims": 20,
+    "StridedSlice": 29,
+    "Maximum": 10,
+    "GreaterEqual": 6,
+    "SelectV2": 21,
+    "Range": 10,
+    "Equal": 5,
+    "Slice": 5,
+    "MatMul": 5,
+    "Squeeze": 6,
+    "LessEqual": 1,
+    "LogicalAnd": 1,
+    "All": 1,
+    "MatrixDiagV3": 2,
+    "Fill": 3,
+    "MatrixInverse": 1,
+    "BatchMatMulV2": 3,
+    "Tile": 2,
+    "Square": 2,
+    "Sqrt": 2,
+    "Neg": 1,
+    "FloorDiv": 4,
+    "Minimum": 1,
+    "Cholesky": 1,
+    "MatrixTriangularSolve": 2
+  },
+  "inputs": [
+    "crop:0",
+    "intrinsics:0"
+  ],
+  "outputs": [
+    "Identity:0"
+  ],
+  "last_convs": [
+    [
+      "StatefulPartitionedCall/StatefulPartitionedCall/sequential/efficientnetv2-s/blocks_39/conv2d_1/Conv2D",
+      [
+        "StatefulPartitionedCall/StatefulPartitionedCall/sequential/efficientnetv2-s/blocks_39/se/mul_2",
+        "StatefulPartitionedCall/StatefulPartitionedCall/sequential/efficientnetv2-s/blocks_39/conv2d_1/Conv2D/Cast"
+      ]
+    ],
+    [
+      "StatefulPartitionedCall/StatefulPartitionedCall/sequential/efficientnetv2-s/head/conv2d/Conv2D",
+      [
+        "StatefulPartitionedCall/StatefulPartitionedCall/sequential/efficientnetv2-s/blocks_39/Add",
+        "StatefulPartitionedCall/StatefulPartitionedCall/sequential/efficientnetv2-s/head/conv2d/Conv2D/Cast"
+      ]
+    ],
+    [
+      "StatefulPartitionedCall/StatefulPartitionedCall/metrabs_heads/conv2d/Conv2D",
+      [
+        "StatefulPartitionedCall/StatefulPartitionedCall/sequential/efficientnetv2-s/head/IdentityN",
+        "StatefulPartitionedCall/StatefulPartitionedCall/metrabs_heads/conv2d/Conv2D/Cast"
+      ]
+    ]
+  ]
+}
+Graph probe saved

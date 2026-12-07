@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-18",
+  "record_count": 13937,
+  "unique_image_count": 4320,
+  "by_family": {
+    "coco2017": {
+      "records": 6202,
+      "images": 2334
+    },
+    "openimages": {
+      "records": 7735,
+      "images": 1986
+    }
+  },
+  "reported_sample_positions": {
+    "openimages:1f6f3a6de998c9f4:4": 2902,
+    "openimages:5896b89542e24df6:0": 4744,
+    "openimages:b6c134b7d493be9a:3": 6455,
+    "openimages:7a111f9d5c8991ce:0": 9222
+  },
+  "positions_are_one_based_and_not_completed_counts": true
+}

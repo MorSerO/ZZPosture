@@ -1,0 +1,266 @@
+{
+  "date": "2026-11-09",
+  "models": [
+    {
+      "id": "dwpose-m-256",
+      "label": "DWPose-M",
+      "model_file": "模型/dwpose-m-256/end2end.onnx",
+      "graph_sha256": "94ca58fa2d6c4530b6957ac9548084ebc2fa27ed71e4e01f0b73844306ed01a6",
+      "floating_initializer_M": 17.941427,
+      "input_size_wh": [
+        192,
+        256
+      ],
+      "decoder": "simcc",
+      "color": "rgb",
+      "mean": [
+        123.675,
+        116.28,
+        103.53
+      ],
+      "std": [
+        58.395,
+        57.12,
+        57.375
+      ],
+      "padding": 1.25,
+      "simcc_split_ratio": 2.0,
+      "dark_kernel": 11,
+      "keypoints": 133,
+      "layout": "COCO-WholeBody133",
+      "precision": "FP32",
+      "pipeline_sha256": "212763bd04f0f883491f32db5fbaaf75ae50c756556650468b08868fb0e0d7f0",
+      "affine_udp": false
+    },
+    {
+      "id": "dwpose-l-384",
+      "label": "DWPose-L",
+      "model_file": "模型/dwpose-l-384/end2end.onnx",
+      "graph_sha256": "8cfecfc2226d8e14b510c2fd28442226c518b4d60690535753187877411d4005",
+      "floating_initializer_M": 33.591403,
+      "input_size_wh": [
+        288,
+        384
+      ],
+      "decoder": "simcc",
+      "color": "rgb",
+      "mean": [
+        123.675,
+        116.28,
+        103.53
+      ],
+      "std": [
+        58.395,
+        57.12,
+        57.375
+      ],
+      "padding": 1.25,
+      "simcc_split_ratio": 2.0,
+      "dark_kernel": 11,
+      "keypoints": 133,
+      "layout": "COCO-WholeBody133",
+      "precision": "FP32",
+      "pipeline_sha256": "aa01774999e1a9bac56e5147603418d577f7a5ab0e659dd386fae7fa3a444155",
+      "affine_udp": false
+    },
+    {
+      "id": "rtmw-l-256",
+      "label": "RTMW-L",
+      "model_file": "模型/rtmw-l-256/end2end.onnx",
+      "graph_sha256": "9a9bc17c13ff0a1e37507f45a037a21bc410cd08374b0e664c57d0080843aa58",
+      "floating_initializer_M": 57.16812,
+      "input_size_wh": [
+        192,
+        256
+      ],
+      "decoder": "simcc",
+      "color": "rgb",
+      "mean": [
+        123.675,
+        116.28,
+        103.53
+      ],
+      "std": [
+        58.395,
+        57.12,
+        57.375
+      ],
+      "padding": 1.25,
+      "simcc_split_ratio": 2.0,
+      "dark_kernel": 11,
+      "keypoints": 133,
+      "layout": "COCO-WholeBody133",
+      "precision": "FP32",
+      "pipeline_sha256": "2e210244e43f10a2f4447f4a927bf16d659ca0d45d685b86592784d0b7851574",
+      "affine_udp": false
+    },
+    {
+      "id": "rtmw-l-384",
+      "label": "RTMW-L",
+      "model_file": "模型/rtmw-l-384/end2end.onnx",
+      "graph_sha256": "bd033156e5104c4f5d2edfe0453e02661e30a2f3da453ec93c8764d561b83054",
+      "floating_initializer_M": 57.321208,
+      "input_size_wh": [
+        288,
+        384
+      ],
+      "decoder": "simcc",
+      "color": "rgb",
+      "mean": [
+        123.675,
+        116.28,
+        103.53
+      ],
+      "std": [
+        58.395,
+        57.12,
+        57.375
+      ],
+      "padding": 1.25,
+      "simcc_split_ratio": 2.0,
+      "dark_kernel": 11,
+      "keypoints": 133,
+      "layout": "COCO-WholeBody133",
+      "precision": "FP32",
+      "pipeline_sha256": "87002841cc530cef83d60a8e5922638aef298f90808033a088a6a3d2a88a53bc",
+      "affine_udp": false
+    },
+    {
+      "id": "vitpose-plus-s-133",
+      "label": "ViTPose++-S",
+      "model_file": "模型/vitpose-plus-s-133/vitpose-s-wholebody.onnx",
+      "graph_sha256": "ccac893a8ad6da7d43f9655047acf48e482e66922db7f4273a3b615cea989127",
+      "floating_initializer_M": 24.321413,
+      "input_size_wh": [
+        192,
+        256
+      ],
+      "decoder": "heatmap_standard",
+      "color": "rgb",
+      "mean": [
+        123.675,
+        116.28,
+        103.53
+      ],
+      "std": [
+        58.395,
+        57.12,
+        57.375
+      ],
+      "padding": 1.25,
+      "simcc_split_ratio": 2.0,
+      "dark_kernel": 11,
+      "keypoints": 133,
+      "layout": "COCO-WholeBody133",
+      "precision": "FP32",
+      "affine_udp": false,
+      "post_process": "default quarter-pixel offset; inverse heatmap extent W,H",
+      "head_training_encoding": "standard GaussianHeatmap, sigma2, TopDownAffine without UDP",
+      "head_config_sha256": "b58bdb9023e03988ffadd58c87edd70da6e4bb3ad5dbf24c169808af3a594f48",
+      "head_config_file": "third_party/native_head_configs/vitPose+_small_coco+aic+mpii+ap10k+apt36k+wholebody_256x192_udp.py"
+    },
+    {
+      "id": "vitpose-plus-b-133",
+      "label": "ViTPose++-B",
+      "model_file": "模型/vitpose-plus-b-133/vitpose-b-wholebody.onnx",
+      "graph_sha256": "017c08e161bfa2c72a96297b3b6de975ecd83c65c4fd56fb5b0bfc1298709069",
+      "floating_initializer_M": 90.025349,
+      "input_size_wh": [
+        192,
+        256
+      ],
+      "decoder": "heatmap_standard",
+      "color": "rgb",
+      "mean": [
+        123.675,
+        116.28,
+        103.53
+      ],
+      "std": [
+        58.395,
+        57.12,
+        57.375
+      ],
+      "padding": 1.25,
+      "simcc_split_ratio": 2.0,
+      "dark_kernel": 11,
+      "keypoints": 133,
+      "layout": "COCO-WholeBody133",
+      "precision": "FP32",
+      "affine_udp": false,
+      "post_process": "default quarter-pixel offset; inverse heatmap extent W,H",
+      "head_training_encoding": "standard GaussianHeatmap, sigma2, TopDownAffine without UDP",
+      "head_config_sha256": "9ee5fd46c01c62390a7527cc1501ca281d28df45ec37ab92d5109874ccf2faf4",
+      "head_config_file": "third_party/native_head_configs/vitPose+_base_coco+aic+mpii+ap10k+apt36k+wholebody_256x192_udp.py"
+    },
+    {
+      "id": "vitpose-plus-l-133",
+      "label": "ViTPose++-L",
+      "model_file": "模型/vitpose-plus-l-133/vitpose-l-wholebody.onnx",
+      "graph_sha256": "89bdf6692d9224dbd5004dcef23a9ba2d54c5776212b359d5a5b5068ac14fd08",
+      "floating_initializer_M": 308.575621,
+      "input_size_wh": [
+        192,
+        256
+      ],
+      "decoder": "heatmap_standard",
+      "color": "rgb",
+      "mean": [
+        123.675,
+        116.28,
+        103.53
+      ],
+      "std": [
+        58.395,
+        57.12,
+        57.375
+      ],
+      "padding": 1.25,
+      "simcc_split_ratio": 2.0,
+      "dark_kernel": 11,
+      "keypoints": 133,
+      "layout": "COCO-WholeBody133",
+      "precision": "FP32",
+      "affine_udp": false,
+      "post_process": "default quarter-pixel offset; inverse heatmap extent W,H",
+      "head_training_encoding": "standard GaussianHeatmap, sigma2, TopDownAffine without UDP",
+      "head_config_sha256": "584fb788a60003d1a2a0c580daaf53d3387fe6c985be80fae01144aaec559127",
+      "head_config_file": "third_party/native_head_configs/vitPose+_large_coco+aic+mpii+ap10k+apt36k+wholebody_256x192_udp.py"
+    },
+    {
+      "id": "vitpose-plus-h-133",
+      "label": "ViTPose++-H",
+      "model_file": "模型/vitpose-plus-h-133/vitpose-h-wholebody.onnx",
+      "graph_sha256": "e5dab9693f9fb437516955c42040ebb13664e66ca49ee7b619dde4a9972fa3e4",
+      "floating_initializer_M": 637.239685,
+      "input_size_wh": [
+        192,
+        256
+      ],
+      "decoder": "heatmap_standard",
+      "color": "rgb",
+      "mean": [
+        123.675,
+        116.28,
+        103.53
+      ],
+      "std": [
+        58.395,
+        57.12,
+        57.375
+      ],
+      "padding": 1.25,
+      "simcc_split_ratio": 2.0,
+      "dark_kernel": 11,
+      "keypoints": 133,
+      "layout": "COCO-WholeBody133",
+      "precision": "FP32",
+      "affine_udp": false,
+      "post_process": "default quarter-pixel offset; inverse heatmap extent W,H",
+      "head_training_encoding": "standard GaussianHeatmap, sigma2, TopDownAffine without UDP",
+      "head_config_sha256": "44aebbb5e371205d732ac5bb9b3c902d4c63a0a1fc4802cd28c88dead9273329",
+      "head_config_file": "third_party/native_head_configs/vitPose+_huge_coco+aic+mpii+ap10k+apt36k+wholebody_256x192_udp.py"
+    }
+  ],
+  "protocol": "coco133-native-head-v2"
+}

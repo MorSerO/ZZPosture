@@ -1,0 +1,36 @@
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.14s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *keypoints_body*
+DONE (t=0.62s).
+Accumulating evaluation results...
+DONE (t=0.01s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.738
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.926
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.817
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.702
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.796
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.765
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.934
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.834
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.725
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.828
+Running per image evaluation...
+Evaluate annotation type *keypoints_foot*
+DONE (t=0.77s).
+Accumulating evaluation results...
+DONE (t=0.01s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.721
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.889
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.779
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.697
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.760
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.756
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.901
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.805
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.730
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.800

@@ -1,0 +1,65 @@
+{
+  "workspace": "work",
+  "workspace_limit_gib": 40,
+  "minimum_free_gib": 2,
+  "image_cache_gib": 6,
+  "teacher_cache_gib": 24,
+  "feature_cache_gib": 4,
+  "max_image_mebibytes": 32,
+  "seed": 20261113,
+  "cpu_threads": 4,
+  "image_workers": 4,
+  "log_every_steps": 10,
+  "save_every_steps": 200,
+  "validation_samples": 1024,
+  "quality_batch": 128,
+  "quality_tolerance": 0.05,
+  "coverage_target": 0.95,
+  "calibration_min_reference": 100,
+  "pseudo_weight": 0.3,
+  "pseudo_disagreement_norm": 0.05,
+  "use_review_gating": true,
+  "models": {
+    "flash": {
+      "batch_size": 8,
+      "grad_accum": 8,
+      "eval_batch": 8,
+      "checkpointing": false,
+      "optimizer": "adamw"
+    },
+    "max": {
+      "batch_size": 1,
+      "grad_accum": 64,
+      "eval_batch": 1,
+      "checkpointing": true,
+      "optimizer": "cpu-adam"
+    }
+  },
+  "stages": {
+    "pretrain": {
+      "epochs": 50,
+      "lr": 0.00015,
+      "weight_decay": 0.05
+    },
+    "warmup": {
+      "epochs": 5,
+      "lr": 0.0001,
+      "weight_decay": 0.05
+    },
+    "distill": {
+      "epochs": 30,
+      "lr": 0.0001,
+      "weight_decay": 0.05
+    },
+    "finetune": {
+      "epochs": 20,
+      "lr": 5e-05,
+      "weight_decay": 0.05
+    },
+    "quality": {
+      "epochs": 30,
+      "lr": 0.001,
+      "weight_decay": 0.01
+    }
+  }
+}

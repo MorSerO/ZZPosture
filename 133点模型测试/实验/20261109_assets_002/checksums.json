@@ -1,0 +1,9 @@
+{
+  "asset_intake.json": "4c927e958ce450b3974381830462eed45b71efe5b3b0488917fd75900b930b71",
+  "status.json": "442c1e38d5057de831ef63c9541736cd1483c082d46400470e068e223427c2ab",
+  "code/check_downloads.py": "2a7f18b0a2482bf2c82d7c58e6ac65e1cb59f13a8d53f5c3e6d3fd00ce1e0ddf",
+  "inputs/coco_wholebody133_点位定义.json": "8886c5d3a7c8d33c396463a0444f89495affc313f35515f06f1b4d28a6e08949",
+  "inputs/下载清单.json": "f3e8b7acba083f53cd5e563cd093fcf2ead154e6a141d0a801ea383559465772",
+  "inputs/候选1000张图片清单.json": "4d0c88e41d497828836e87deb42241361bb021f7ad64e148fb1ec9509ad9a53b",
+  "inputs/本地数据引用.json": "f64c183dc5e4a68c87e3f6eefc18de90de82fb7fe7d3f5b4088a91346a62d479"
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-15",
+  "state": "passed",
+  "teacher_cards": 5,
+  "local_start_cards": 4,
+  "cloud_start_cards": 5,
+  "powershell_teacher_commands_checked": 14,
+  "real_cli_commands_parsed": 28,
+  "bash_code_blocks": 24,
+  "guide_lines": 482,
+  "guide_bytes": 21221,
+  "guide_sha256": "623d768501b5dd4b70006bb7dff0caa40b5623c059e1cfd7670d2ba02584d0b6",
+  "all_four_guide_copies_identical": true,
+  "sapiens2_5b_local_start_omitted": true,
+  "training_download_or_import_commands_executed": false
+}

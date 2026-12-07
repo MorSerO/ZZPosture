@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-13",
+  "files": [
+    {
+      "path": "code/pose69train/teachers.py",
+      "sha256": "a869df5b7e7878ffe63200896290a6c4e07203b89625c36b998fac15ec019d2c"
+    },
+    {
+      "path": "code/pose69train/storage.py",
+      "sha256": "c720bdff9674b0c99456d3f36402ffd1ce2a9539923fbecdfad778250ff347f5"
+    },
+    {
+      "path": "code/pose69train/data.py",
+      "sha256": "6fee6b4c883abad65cd8db5cbe1f8e6d3acf7126b14e8e3e100953d7f4c39cc0"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "dataset_receipt.json": "b7b7191e29ca1aa3cdb60f6feb403b77aca79450db4608fd4800e87f14c768ad",
+  "status.json": "2cd5c35f35f964102d3ac61fe941bc8303cbeecd17951b9da7c61f3bdc9f89b4",
+  "code/onnx_metadata.py": "fb83b5568cca6e740bd5642dc24a12487bb365b60884bf8d4f1aeae932114b39",
+  "code/prepare_local_assets.py": "b3db5a5a2df99b9900ba9b6191b882fcd7f7093aefebf18ab855447ce8896bbe",
+  "inputs/download_manifest.json": "61ad143cf4a93711086b5116f7de676013b9a5ec581f9d0ff6fe986b3c254cad"
+}

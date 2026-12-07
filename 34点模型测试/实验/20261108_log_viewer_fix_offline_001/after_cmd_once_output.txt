@@ -1,0 +1,32 @@
+Log: D:\Personal Documents\2026个人项目\34点模型测试\启动记录\20261108_smoke_wsl_001\console.log
+Run state at selection: running
+Ctrl+C in this viewer stops viewing only; keep the experiment window open.
+wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
+Dependency interpreter: /mnt/d/conda_envs/metrabs-gpu/bin/python
+  numpy: present; installed=1.26.4; expected=1.26.4
+  Pillow: present; installed=13.0.0; expected=13.0.0
+  matplotlib: present; installed=3.10.3; expected=3.10.3
+  tensorflow: present; installed=2.21.0; expected=2.21.0
+  nvidia-cublas-cu12: present; installed=12.9.3.13; expected=<13.0,>=12.5.3.2
+  nvidia-cuda-cupti-cu12: present; installed=12.9.79; expected=<13.0,>=12.5.82
+  nvidia-cuda-nvcc-cu12: present; installed=12.9.86; expected=<13.0,>=12.5.82
+  nvidia-cuda-nvrtc-cu12: present; installed=12.9.86; expected=<13.0,>=12.5.82
+  nvidia-cuda-runtime-cu12: present; installed=12.9.79; expected=<13.0,>=12.5.82
+  nvidia-cudnn-cu12: present; installed=9.28.1.4; expected=<10.0,>=9.3.0.75
+  nvidia-cufft-cu12: present; installed=11.4.1.4; expected=<12.0,>=11.2.3.61
+  nvidia-curand-cu12: present; installed=10.3.10.19; expected=<11.0,>=10.3.6.82
+  nvidia-cusolver-cu12: present; installed=11.7.5.82; expected=<12.0,>=11.6.3.83
+  nvidia-cusparse-cu12: present; installed=12.5.10.65; expected=<13.0,>=12.5.1.3
+  nvidia-nccl-cu12: present; installed=2.32.3; expected=<3.0,>=2.27.7
+  nvidia-nvjitlink-cu12: present; installed=12.9.86; expected=<13.0,>=12.5.82
+Dependency record: /mnt/d/Personal Documents/2026个人项目/34点模型测试/实验/20261108_dependencies_gpu_003
+Dependency metadata passed; real GPU execution is checked next.
+Checking/preparing local model metrabs-s-256
+Checking/preparing local model metrabs-s-384
+Checking/preparing local model metrabs-l-384
+Checking/preparing local model metrabs-xl-384
+Running metrabs-s-256
+{'event': 'stage', 'model': 'metrabs-s-256', 'name': 'checking_input_integrity'}
+{'event': 'stage', 'model': 'metrabs-s-256', 'name': 'loading_tensorflow_and_convolution_probe'}
+
+Press any key to continue . . . 

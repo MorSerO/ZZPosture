@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-09",
+  "scope": "minimal license identifier and reference fields; no removed values retained",
+  "license_fields_retained": [
+    "id",
+    "url"
+  ],
+  "changes": [
+    {
+      "path": "数据/COCO-WholeBody/annotations/coco_wholebody_val_v1.0.json",
+      "previous_sha256": "ab3d564dff69b8349afef56cfd739ce3eb8f55c1d03483506e5ce68b3e0c9117",
+      "current_sha256": "bbeef51dd24d15165e71677c0094b139d7a155e3f2e2792c72d6af9ca8987442",
+      "annotation_records_sha256": "9a5871a1a14ea0ac1dd2fdf72824741deff24fce7a8bcc46895ec35bc6eb46e1",
+      "pose_labels_unchanged": true
+    },
+    {
+      "path": "数据/COCO-WholeBody/subsets/coco_wholebody_val1000_seed20261109_001/annotations.json",
+      "previous_sha256": "bc884cda423eead1df640e819775d93d5c6721029d52f338fe807c4cb526eb89",
+      "current_sha256": "c1df7360dbab5e580b6a477916bbd93d0e760ed9edcf7adbafb5bffe8ab3ddca",
+      "annotation_records_sha256": "b20cf35219b72e01af36e587ba1ed53af29ebcf17b97823090c28623a1c9c63a",
+      "pose_labels_unchanged": true
+    }
+  ],
+  "source_transfer_digest_in_download_receipt_preserved": true
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-13",
+  "version": "0.1",
+  "status": "mechanism_design_not_implemented_or_calibrated",
+  "architecture_reference": "custom flash/max v0.2",
+  "keypoints": 69,
+  "primary_coordinate_error": "Euclidean distance in original-image pixels divided by original bbox diagonal",
+  "mean_error_head": {"positive": true, "target": "final decoded student error", "loss": "MSE"},
+  "quantile_heads": {"levels": [0.5, 0.95], "loss": "pinball", "parameterization": "q50=softplus(a); q95=q50+softplus(b)"},
+  "quality_head": {"event": "normalized error <= per-point tolerance", "tolerance_by_point": null, "loss": "binary cross entropy with logits", "requires_independent_calibration": true},
+  "feature_sources": ["student point features", "point ID", "deployable distribution diagnostics"],
+  "teacher_predictions_required_at_student_inference": false,
+  "teacher_disagreement_is_ground_truth_error": false,
+  "quality_supervision_requires_trusted_reference": true,
+  "quality_training_default": "freeze locator; fit on separate data or justified cross-fitting",
+  "set_calibration": {
+    "method": "split conformal with normalized Euclidean residual divided by frozen positive scale",
+    "scale_source": "raw predicted q95",
+    "nominal_coverage": 0.95,
+    "scope": "per point and validated reference population",
+    "requires_exchangeability": true,
+    "calibrator_fitted": false,
+    "insufficient_calibration_action": "mark unavailable; never invent a finite radius",
+    "simultaneous_69_point_guarantee": false,
+    "accepted_subset_coverage_automatically_guaranteed": false
+  },
+  "student_output_contract_after_training_and_calibration": {
+    "point_id": "stable target69 ID",
+    "xy": "float original-image coordinate",
+    "predicted_error_mean_px": "estimated, not observed true error",
+    "raw_error_quantiles_norm": "uncalibrated model outputs",
+    "calibrated_probability_within_tolerance": "nullable until calibrated and valid for requested event",
+    "tolerance_definition": "explicit units and normalization",
+    "calibrated_radius_px": "nullable until calibration is valid",
+    "coverage_target": "method-level target, not per-image certainty",
+    "calibration_id": "identity of model/decoder/reference scope",
+    "usable_for_metric": "task-specific validated gate"
+  },
+  "full_model_parameters_changed_by_this_design": false,
+  "new_training_performed": false,
+  "new_calibration_performed": false,
+  "actual_point_accuracy_or_coverage_claimed": false
+}

@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-09",
+  "state": "complete",
+  "run_id": "20261109_full_cuda_001",
+  "analysis_id": "20261109_full_cuda_001_分析001",
+  "md": "COCO1000_WholeBody133实验报告.md",
+  "pdf": "COCO1000_WholeBody133实验报告.pdf",
+  "pdf_pages": 32,
+  "original_unchanged": true,
+  "model_inference_rerun": false
+}

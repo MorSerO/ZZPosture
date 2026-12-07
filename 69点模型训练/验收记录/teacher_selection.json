@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-13",
+  "target_points": 69,
+  "candidate_records": 543,
+  "primary_teacher_models": 8,
+  "all_points_have_primary_and_review_teacher": true,
+  "flip_is_involution": true,
+  "source_files_unchanged": true,
+  "new_inference_performed": false,
+  "new_training_performed": false,
+  "selection_metrics": {
+    "body17_and_foot6": "PCK@0.05, then NME",
+    "face38": "NME, then EPE",
+    "gpa8": "2D PCK@0.05, then 2D NME"
+  },
+  "primary_teacher_distribution": {
+    "vitpose-plus-h-133": 8,
+    "rtmw-l-256": 1,
+    "vitpose-plus-l-133": 5,
+    "sapiens2-5b": 9,
+    "dwpose-l-384": 38,
+    "metrabs-xl-384": 6,
+    "metrabs-l-384": 1,
+    "metrabs-s-384": 1
+  }
+}

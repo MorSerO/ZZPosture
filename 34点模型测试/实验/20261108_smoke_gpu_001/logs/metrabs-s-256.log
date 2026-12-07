@@ -1,0 +1,20 @@
+@@METRABS_EVENT@@{"event": "stage", "model": "metrabs-s-256", "name": "checking_input_integrity"}
+@@METRABS_EVENT@@{"event": "stage", "model": "metrabs-s-256", "name": "loading_tensorflow_and_convolution_probe"}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI AVX_VNNI_INT8 AVX_NE_CONVERT FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+gpu_device.cc:2459] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+gpu_device.cc:2459] TensorFlow was not built with CUDA kernel binaries compatible with compute capability 12.0a. CUDA kernels will be jit-compiled from PTX, which could take 30 minutes or longer.
+gpu_device.cc:2043] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 5233 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 5060 Laptop GPU, pci bus id: 0000:02:00.0, compute capability: 12.0a
+cuda_dnn.cc:461] Loaded cuDNN version 92801
+@@METRABS_EVENT@@{"event": "stage", "model": "metrabs-s-256", "name": "loading_saved_model"}
+@@METRABS_EVENT@@{"event": "placement_start", "model": "metrabs-s-256"}
+cuda_solvers.cc:175] Creating GpuSolver handles for stream 0x5d5e0f667980
+@@METRABS_EVENT@@{"event": "placement_end", "model": "metrabs-s-256", "first_execute_seconds": 49.42100372899995}
+@@METRABS_EVENT@@{"event": "stage", "model": "metrabs-s-256", "name": "warming_up", "passes": 20}
+@@METRABS_EVENT@@{"event": "stage", "model": "metrabs-s-256", "name": "evaluating", "images": 5}
+@@METRABS_EVENT@@{"event": "progress", "model": "metrabs-s-256", "completed": 5, "total": 5}
+@@METRABS_EVENT@@{"event": "computed", "model": "metrabs-s-256"}

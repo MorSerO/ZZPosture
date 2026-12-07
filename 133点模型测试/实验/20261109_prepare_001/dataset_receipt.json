@@ -1,0 +1,15 @@
+{
+  "subset_relative_to_experiment": "数据/COCO-WholeBody/subsets/coco_wholebody_val1000_seed20261109_001",
+  "images": 1000,
+  "seed": 20261109,
+  "eligible_images": 2076,
+  "annotations": 4250,
+  "evaluable_persons": 2803,
+  "valid_points": 139400,
+  "image_storage": {
+    "copy": 1000
+  },
+  "body17_changed_annotations": 0,
+  "source_annotation_sha256": "ab3d564dff69b8349afef56cfd739ce3eb8f55c1d03483506e5ce68b3e0c9117",
+  "sample_manifest_sha256": "9ad44b545b22dd958761132d85cfd3c59a798af3a75818e2f571a766a7847ea6"
+}

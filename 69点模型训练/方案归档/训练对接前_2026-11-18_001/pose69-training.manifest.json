@@ -1,0 +1,392 @@
+{
+  "release": "pose69-training-v1.2-image-digest-retry-001",
+  "patches": [
+    "teacher-db-lock-001",
+    "teacher-io-speed-001",
+    "teacher-network-001",
+    "large-image-cache-001",
+    "teacher-cooperation-001",
+    "five-teacher-full-labels-001",
+    "image-digest-retry-001"
+  ],
+  "date": "2026-11-17",
+  "weights_included": false,
+  "images_included": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 63,
+      "sha256": "8576946c51c56a3933da7a59e2547bf666aef8a1b148fe6aa1fec7bd72be432e"
+    },
+    {
+      "path": "check_next_teacher_image.py",
+      "bytes": 2426,
+      "sha256": "578f0379a4311f2405c7ffe0e65bc94d63af89b494007a51966048e01c18cff3"
+    },
+    {
+      "path": "cloud/download_teacher.py",
+      "bytes": 9502,
+      "sha256": "c221f716ebf28cefb8129e3def726a3c0cba35c73fa04816eb09fc25a35d8b84"
+    },
+    {
+      "path": "cloud/full_training_check.py",
+      "bytes": 10997,
+      "sha256": "731f8d8962150c8c34e189417e337010a69ff09228392b83d0a2d3f032f32c73"
+    },
+    {
+      "path": "cloud/prepare_ready_data.py",
+      "bytes": 3382,
+      "sha256": "c0f22c65da54e44fcf805cf265c2a94b7b6cc1c003c918a3d899ffcec6012300"
+    },
+    {
+      "path": "code/pose69train/__init__.py",
+      "bytes": 70,
+      "sha256": "e38e0c53cddf8b9d6df1f97c92944f1c88897df2aaa5fdb0ec2933be117a489a"
+    },
+    {
+      "path": "code/pose69train/__main__.py",
+      "bytes": 71,
+      "sha256": "66d802020b5637e771edcfe3ae4a060499697c4ae341dad3831bd5be79bb3033"
+    },
+    {
+      "path": "code/pose69train/backbone.py",
+      "bytes": 4974,
+      "sha256": "10e390d65ef5a8ac8567a1697b325b1f7572f7eb054497172daacad10508465e"
+    },
+    {
+      "path": "code/pose69train/calibration.py",
+      "bytes": 3444,
+      "sha256": "2bcde77d9b12e12065fda5b30b0e46a7ada954921fc81af24412258285440f7a"
+    },
+    {
+      "path": "code/pose69train/checkpoints.py",
+      "bytes": 4846,
+      "sha256": "89eb0162cdffdd731c8a67a19261fa5ce4917bea54fbd6b541155b9cc08d1a4b"
+    },
+    {
+      "path": "code/pose69train/cli.py",
+      "bytes": 16212,
+      "sha256": "a8c23dcc1c5ee0100cbc26d814553b39f97615714866dfcd75b87c80477e6b0f"
+    },
+    {
+      "path": "code/pose69train/common.py",
+      "bytes": 3902,
+      "sha256": "3af6bc74cbcc2b7541b15e92e75f4736bbf921c337692e99cb445c6363290654"
+    },
+    {
+      "path": "code/pose69train/cooperation.py",
+      "bytes": 21712,
+      "sha256": "ad7e3d08b4120e594990ae1da7633b823b0442b170d5dddb795f998d161deb44"
+    },
+    {
+      "path": "code/pose69train/data.py",
+      "bytes": 21003,
+      "sha256": "6fee6b4c883abad65cd8db5cbe1f8e6d3acf7126b14e8e3e100953d7f4c39cc0"
+    },
+    {
+      "path": "code/pose69train/engine.py",
+      "bytes": 19848,
+      "sha256": "150f60d3510b9b783758785ded54fbc50bced0a4e0e7ee838e62b5dddca6dfc4"
+    },
+    {
+      "path": "code/pose69train/gpa_stream.py",
+      "bytes": 10171,
+      "sha256": "fd660de129b652c09ff1917795dc0098f600af583ded807a4d34484ac0733bfc"
+    },
+    {
+      "path": "code/pose69train/image_cache.py",
+      "bytes": 1925,
+      "sha256": "91e6b239c56184573f87caaca624be6de000ec06001c399d47f644af97846233"
+    },
+    {
+      "path": "code/pose69train/image_transport.py",
+      "bytes": 1542,
+      "sha256": "5a8be1712e00c854d5fd2042bab02d7e396863a3e206458e824becbaafb76cbe"
+    },
+    {
+      "path": "code/pose69train/losses.py",
+      "bytes": 2970,
+      "sha256": "90ec945f179fe39b16fd8151a9e0b2c2fcb269bb1b9f4e5fe30625c4d387f562"
+    },
+    {
+      "path": "code/pose69train/metrics.py",
+      "bytes": 2937,
+      "sha256": "c93c6355ff18182d3657de516220c968a3247eef01e547b47898c6cb1a9839d3"
+    },
+    {
+      "path": "code/pose69train/models.py",
+      "bytes": 5170,
+      "sha256": "5af4ec889c1990370bf60bb996f237590c82307635d91e021b43d3e90ba65c36"
+    },
+    {
+      "path": "code/pose69train/operations.py",
+      "bytes": 14391,
+      "sha256": "f7df1a2ae1f1724aee397942a4f8096eacf36f061b480f023aed19eeea791d8c"
+    },
+    {
+      "path": "code/pose69train/runtime.py",
+      "bytes": 2207,
+      "sha256": "8f8522fae39c97caa392873acc6540068231725f0d1033c9b5b00a4c9d0906be"
+    },
+    {
+      "path": "code/pose69train/storage.py",
+      "bytes": 11408,
+      "sha256": "318aa8288281454a675d939c8416641f710317fbbe1e8523bc183957201c706a"
+    },
+    {
+      "path": "code/pose69train/teacher_cache.py",
+      "bytes": 5610,
+      "sha256": "4210c1805b295229e05c6710130c9c068578d81ddf5ada85120197ae030430df"
+    },
+    {
+      "path": "code/pose69train/teacher_codec.py",
+      "bytes": 5477,
+      "sha256": "3579b2ceb6167f435bf4a1ee945dd50360d9f32fe80043b487f3b9db0d7194dc"
+    },
+    {
+      "path": "code/pose69train/teacher_io.py",
+      "bytes": 21608,
+      "sha256": "ce92a22ef2ee44508911ec4e3ad76ff381ca89e4fb552f05308e56a235b084e8"
+    },
+    {
+      "path": "code/pose69train/teacher_protocol.py",
+      "bytes": 6993,
+      "sha256": "8f33742fab85d094d54b7954cc555d48c70b99cc65cac38212a1697e8b4b409e"
+    },
+    {
+      "path": "code/pose69train/teacher_sources.py",
+      "bytes": 2221,
+      "sha256": "c2b3723108dad6003c87a59c78df2cb1de3556f7618e9e46a180ef4e24fcc2ea"
+    },
+    {
+      "path": "code/pose69train/teachers.py",
+      "bytes": 17638,
+      "sha256": "a6c8f530ec22618871e9630d571892511ae7897ce3ba5504d9f18908d45dcd85"
+    },
+    {
+      "path": "code/pose69train/worker.py",
+      "bytes": 1851,
+      "sha256": "e265d613a9967a63cf735466e045a04523b98f02b74198a798c13f02e916ecf0"
+    },
+    {
+      "path": "config.json",
+      "bytes": 1322,
+      "sha256": "44e366fc4625e6072b6686ef1302ce952085309e82bea0dc940efd0a056dbe6f"
+    },
+    {
+      "path": "docs/FULL_TRAINING_MANUAL.md",
+      "bytes": 43740,
+      "sha256": "b15f40845cebf7600e6da0573fb9d32924c026905c3079c5eefdfa501b943eda"
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "bytes": 213,
+      "sha256": "98819b6b8bfeefa6b6bb11ce13931ea8b3a8d9a38d9f5edcd242d30e9669c073"
+    },
+    {
+      "path": "docs/READY_DATA.md",
+      "bytes": 213,
+      "sha256": "98819b6b8bfeefa6b6bb11ce13931ea8b3a8d9a38d9f5edcd242d30e9669c073"
+    },
+    {
+      "path": "docs/TEACHER_COLLABORATION.md",
+      "bytes": 22619,
+      "sha256": "01a6bc1db74b5f86e5ce8277e673159a92e196e653c70f56cc858fbb3da91047"
+    },
+    {
+      "path": "fix_teacher_db_lock.py",
+      "bytes": 7492,
+      "sha256": "7f30ce4a7c678edf4851538583c69ee0f5de33d6c5fda57e97ffb0f82db18bc6"
+    },
+    {
+      "path": "full_training_config.json",
+      "bytes": 1432,
+      "sha256": "c1a6889ee2582cb83628307a4637f09084a5d1051c75e64a553cf193be8ff114"
+    },
+    {
+      "path": "label_common_teachers.sh",
+      "bytes": 470,
+      "sha256": "c6c44a7f424b0d8d095aca4e1eeab0030c49f5e37c4a582d8c573a815b3a35cc"
+    },
+    {
+      "path": "label_full_teachers.sh",
+      "bytes": 776,
+      "sha256": "65c4ac9fb2d68985664c348b4d9f18bfb369036dd777cd32779e129c3c652f1b"
+    },
+    {
+      "path": "migrate_teacher_bank.py",
+      "bytes": 688,
+      "sha256": "494805868608188cc4da0f268206021671d92e99235ef4c9baa60bf600696524"
+    },
+    {
+      "path": "prepare_ready_data.sh",
+      "bytes": 172,
+      "sha256": "9502ba056d5a78615c2ea28463670e7cb86bb4fafc50b809ef3552b61d45db9c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1663,
+      "sha256": "2015a1a8c216eeedd0e031d2e929fc7b19ca1ae091ae67f555b6894c7dcd28ab"
+    },
+    {
+      "path": "requirements-teacher-onnx.txt",
+      "bytes": 183,
+      "sha256": "75221dc8e38967cd19577f49b6555fc10632060421afadd9afc6d2e0f7f1d1da"
+    },
+    {
+      "path": "requirements-teacher-sapiens.txt",
+      "bytes": 82,
+      "sha256": "b1f3dc1b429bedcf5a615a855ed1656b5af74f53824b15e5c07aecac0e4df6f1"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 67,
+      "sha256": "f358fb093dd9c75e5c4ff25a311ce3e8fd50b226f9a85f36ef784a7837450fb5"
+    },
+    {
+      "path": "run_flash_preview.sh",
+      "bytes": 463,
+      "sha256": "1219b76e5da30fd994ce6fc5b52f94fe20ac8434feaf0a05ec6c136ceb4519d8"
+    },
+    {
+      "path": "run_stage.sh",
+      "bytes": 254,
+      "sha256": "4c0436f8371b02d9db32aa9b8ff9a894ecaeeea13e111f8b7df67e5bbeda4d5c"
+    },
+    {
+      "path": "schemas/cloud_download_sources.json",
+      "bytes": 83261,
+      "sha256": "6181768b2f34fe4ea37bb828ed323762b50db5917d5394d5582d968c7dc8e249"
+    },
+    {
+      "path": "schemas/default_config.json",
+      "bytes": 1322,
+      "sha256": "44e366fc4625e6072b6686ef1302ce952085309e82bea0dc940efd0a056dbe6f"
+    },
+    {
+      "path": "schemas/reserved_eval_ids.json",
+      "bytes": 30444,
+      "sha256": "4ef28c4671e0d0f96838e2a2bcd166b91982d44d5751648fac911e71641243f7"
+    },
+    {
+      "path": "schemas/sapiens_config.json",
+      "bytes": 22055,
+      "sha256": "a7209c6229272341760ca4ef77be107e09d82ed8fc53bf10c8d225f0a3282b59"
+    },
+    {
+      "path": "schemas/sapiens_preprocessor_config.json",
+      "bytes": 476,
+      "sha256": "c63123e8d940368bb27f2011cfb45e23f5add5d0a73c10b717f114b2ec1dc858"
+    },
+    {
+      "path": "schemas/target69.json",
+      "bytes": 19320,
+      "sha256": "996b6e7a5518c947babd927c01063770323fe80c058c55c6ce675f7d992a1a71"
+    },
+    {
+      "path": "schemas/teacher_assets.json",
+      "bytes": 83016,
+      "sha256": "c23085e55c069090d8e9adfb9a029b622e0bfd28a057838b12b41e91a36beb8a"
+    },
+    {
+      "path": "schemas/teacher_plan.json",
+      "bytes": 85053,
+      "sha256": "f8624d160472beeaf8aa708f689435747f1884cac207c4597022cb0c29ed9cb2"
+    },
+    {
+      "path": "schemas/teacher_plan_v0_2_legacy.json",
+      "bytes": 70950,
+      "sha256": "0070f4695a8a38b639d79acdb7a0b406eeee69793b6198a11e2542e2fc3378ea"
+    },
+    {
+      "path": "setup_env.sh",
+      "bytes": 1622,
+      "sha256": "6b1624f94f0df5bd58c62432e1232228b50b41c0e1f348d063fe4af0e4211ff8"
+    },
+    {
+      "path": "stop_teacher_label.py",
+      "bytes": 3544,
+      "sha256": "c1d9c0ebcbd9c4a6321b1fad7596defa495fe50eb1a0cd9b4b107c0260f76f83"
+    },
+    {
+      "path": "teacher_coop.py",
+      "bytes": 2880,
+      "sha256": "d6a4ec3f51399097b46c0f6407c5eca4f3c6099d4b531fd2128d16f5722c0cb7"
+    },
+    {
+      "path": "tests/fixtures/_teachers_baseline_v1_2.py",
+      "bytes": 11484,
+      "sha256": "a869df5b7e7878ffe63200896290a6c4e07203b89625c36b998fac15ec019d2c"
+    },
+    {
+      "path": "tests/run_e2e.py",
+      "bytes": 5700,
+      "sha256": "dcb1d6771251e83a0e7dc02b9c33e208264bbf7f7d52021b9d4b7a48069a27cc"
+    },
+    {
+      "path": "tests/test_cloud_tools.py",
+      "bytes": 3537,
+      "sha256": "e086656a7454b36004d06663c1216619a38b856d5d8f316db4708560cda60b81"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 7686,
+      "sha256": "a83a6bd0a220f55af248ba46081abe96ca3a5d29193c79a2f5aed53c56c822f8"
+    },
+    {
+      "path": "tests/test_database_streaming.py",
+      "bytes": 5502,
+      "sha256": "5f6b99453bed5e8889dd91193991f32c3518dee77aee10336bc9287d1091c4cf"
+    },
+    {
+      "path": "tests/test_five_teacher_migration.py",
+      "bytes": 4166,
+      "sha256": "a5bad0dc0d2c85b1941d1c8cf88da7911dfb8853f155495b580265e37551afa8"
+    },
+    {
+      "path": "tests/test_full_protocol.py",
+      "bytes": 5638,
+      "sha256": "44ccf7758a7f2ae1dcf88a72e3c3e15941f8b13f0ca260a22b03b54647745f99"
+    },
+    {
+      "path": "tests/test_image_digest_retry.py",
+      "bytes": 6267,
+      "sha256": "7e40ace84a7461df985c1229ca297422ac82fabbd55a07b727c0adec2e3c822b"
+    },
+    {
+      "path": "tests/test_large_image_cache.py",
+      "bytes": 9749,
+      "sha256": "d03efde4ccda1ed53b20182519daaab9f66c399bcb7486f14a874e4df4c3142f"
+    },
+    {
+      "path": "tests/test_streaming.py",
+      "bytes": 7807,
+      "sha256": "6573052906cde97a3f9a274148a7821be6d358e652f23d83c4a68ff44c49b4e2"
+    },
+    {
+      "path": "tests/test_teacher_cooperation.py",
+      "bytes": 14847,
+      "sha256": "99ece94a2fa3a2fd24c1bdcc26be103c4d0f62f0d8c6591063bf8f9a564ea179"
+    },
+    {
+      "path": "tests/test_teacher_io.py",
+      "bytes": 8494,
+      "sha256": "83b35ccae917f7afe43e0446fff6f3e759a7b789319690bab70edef13d85e4b3"
+    },
+    {
+      "path": "tests/test_teacher_network.py",
+      "bytes": 9032,
+      "sha256": "2518c30b5f788911c93c7e7716ccfaa8c18a24f7837e38f4dd8f48ed22e46c5b"
+    },
+    {
+      "path": "tests/test_teacher_speed_workflow.py",
+      "bytes": 5978,
+      "sha256": "791c56a5c49acd0347ba1e03954ea223932a27680898c78968e5f08ea1747d9d"
+    },
+    {
+      "path": "train.py",
+      "bytes": 260,
+      "sha256": "3b3e2851f865fb8e10e6b9bfffb0d925d0d96127dc6d55b83ca62ad158f5d3ec"
+    }
+  ]
+}

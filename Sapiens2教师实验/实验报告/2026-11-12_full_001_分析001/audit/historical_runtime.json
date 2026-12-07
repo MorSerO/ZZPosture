@@ -1,0 +1,56 @@
+{
+  "source_run": "20261109_full_cuda_001",
+  "device": "RTX 5060 Laptop GPU",
+  "backend": "ONNX Runtime",
+  "precision": "FP32",
+  "models": [
+    {
+      "model_id": "dwpose-m-256",
+      "mean_inference_ms": 6.921512700625495,
+      "mean_pose_pipeline_ms": 7.817482946809094,
+      "p95_pose_pipeline_ms": 8.629330001713242
+    },
+    {
+      "model_id": "dwpose-l-384",
+      "mean_inference_ms": 18.977486086299667,
+      "mean_pose_pipeline_ms": 21.71314484481842,
+      "p95_pose_pipeline_ms": 23.195379997923737
+    },
+    {
+      "model_id": "rtmw-l-256",
+      "mean_inference_ms": 18.655741812355696,
+      "mean_pose_pipeline_ms": 19.560482875493772,
+      "p95_pose_pipeline_ms": 20.1729200038244
+    },
+    {
+      "model_id": "rtmw-l-384",
+      "mean_inference_ms": 29.50384141991248,
+      "mean_pose_pipeline_ms": 32.00813307170158,
+      "p95_pose_pipeline_ms": 34.18829000002006
+    },
+    {
+      "model_id": "vitpose-plus-s-133",
+      "mean_inference_ms": 3.681012843499612,
+      "mean_pose_pipeline_ms": 5.186676025680875,
+      "p95_pose_pipeline_ms": 5.404800001269905
+    },
+    {
+      "model_id": "vitpose-plus-b-133",
+      "mean_inference_ms": 6.946421048903276,
+      "mean_pose_pipeline_ms": 8.457372493742596,
+      "p95_pose_pipeline_ms": 9.07445000266307
+    },
+    {
+      "model_id": "vitpose-plus-l-133",
+      "mean_inference_ms": 18.96090192648578,
+      "mean_pose_pipeline_ms": 20.49307181593336,
+      "p95_pose_pipeline_ms": 22.24263999814866
+    },
+    {
+      "model_id": "vitpose-plus-h-133",
+      "mean_inference_ms": 36.947534248970705,
+      "mean_pose_pipeline_ms": 38.57102704241399,
+      "p95_pose_pipeline_ms": 42.356829997879686
+    }
+  ]
+}

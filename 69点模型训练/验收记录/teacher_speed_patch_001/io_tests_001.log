@@ -1,0 +1,50 @@
+test_concurrent_reservations_remain_within_limits (test_teacher_io.TeacherIOTests.test_concurrent_reservations_remain_within_limits) ... ok
+test_existing_png_cache_is_reused_without_a_download (test_teacher_io.TeacherIOTests.test_existing_png_cache_is_reused_without_a_download) ... ok
+test_http_connection_reused_and_ram_avoids_second_decode (test_teacher_io.TeacherIOTests.test_http_connection_reused_and_ram_avoids_second_decode) ... ok
+test_identical_rgb_pixels_and_metadata_removal_across_formats (test_teacher_io.TeacherIOTests.test_identical_rgb_pixels_and_metadata_removal_across_formats) ... ok
+test_image_lru_preserves_artifacts_and_changed_remote_hash_rejected (test_teacher_io.TeacherIOTests.test_image_lru_preserves_artifacts_and_changed_remote_hash_rejected) ... FAIL
+test_oversized_write_reservation_refused (test_teacher_io.TeacherIOTests.test_oversized_write_reservation_refused) ... ok
+test_threaded_prefetch_preserves_order_and_is_bounded (test_teacher_io.TeacherIOTests.test_threaded_prefetch_preserves_order_and_is_bounded) ... ok
+test_write_credits_remove_per_image_worktree_scans_and_release (test_teacher_io.TeacherIOTests.test_write_credits_remove_per_image_worktree_scans_and_release) ... ERROR
+
+======================================================================
+ERROR: test_write_credits_remove_per_image_worktree_scans_and_release (test_teacher_io.TeacherIOTests.test_write_credits_remove_per_image_worktree_scans_and_release)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\conda_envs\pose-bench\Lib\shutil.py", line 632, in _rmtree_unsafe
+    os.unlink(fullname)
+PermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'D:\\Personal Documents\\2026个人项目\\69点模型训练\\.cache\\teacher_io_tests\\tmpz_c2hcup\\work\\cache.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Personal Documents\2026个人项目\69点模型训练\训练程序\tests\test_teacher_io.py", line 20, in tearDown
+    assert self.path.resolve().is_relative_to((ROOT.parent/'.cache/teacher_io_tests').resolve());self.tmp.cleanup()
+                                                                                                 ^^^^^^^^^^^^^^^^^^
+  File "D:\conda_envs\pose-bench\Lib\tempfile.py", line 947, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "D:\conda_envs\pose-bench\Lib\tempfile.py", line 929, in _rmtree
+    _shutil.rmtree(name, onerror=onerror)
+  File "D:\conda_envs\pose-bench\Lib\shutil.py", line 787, in rmtree
+    return _rmtree_unsafe(path, onerror)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\conda_envs\pose-bench\Lib\shutil.py", line 629, in _rmtree_unsafe
+    _rmtree_unsafe(fullname, onerror)
+  File "D:\conda_envs\pose-bench\Lib\shutil.py", line 634, in _rmtree_unsafe
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "D:\conda_envs\pose-bench\Lib\tempfile.py", line 893, in onerror
+    _os.unlink(path)
+PermissionError: [WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'D:\\Personal Documents\\2026个人项目\\69点模型训练\\.cache\\teacher_io_tests\\tmpz_c2hcup\\work\\cache.sqlite'
+
+======================================================================
+FAIL: test_image_lru_preserves_artifacts_and_changed_remote_hash_rejected (test_teacher_io.TeacherIOTests.test_image_lru_preserves_artifacts_and_changed_remote_hash_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Personal Documents\2026个人项目\69点模型训练\训练程序\tests\test_teacher_io.py", line 74, in test_image_lru_preserves_artifacts_and_changed_remote_hash_rejected
+    with self.assertRaisesRegex(ValueError,'changed'):store.get(base+'/0.jpg')
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.987s
+
+FAILED (failures=1, errors=1)

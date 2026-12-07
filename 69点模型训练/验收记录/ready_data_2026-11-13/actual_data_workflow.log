@@ -1,0 +1,17 @@
+Verified data files: 2000 / 30006
+Verified data files: 4000 / 30006
+Verified data files: 6000 / 30006
+Verified data files: 8000 / 30006
+Verified data files: 10000 / 30006
+Verified data files: 12000 / 30006
+Verified data files: 14000 / 30006
+Verified data files: 16000 / 30006
+Verified data files: 18000 / 30006
+Verified data files: 20000 / 30006
+Verified data files: 22000 / 30006
+Verified data files: 24000 / 30006
+Verified data files: 26000 / 30006
+Verified data files: 28000 / 30006
+Verified data files: 30000 / 30006
+All supplied data verified: 30006
+{"date": "2026-11-13", "state": "ready", "people_by_role": {"train": 331506, "test": 6846, "val": 13937, "quality_train": 14040, "calibration_set": 4946, "quality_val": 3562, "calibration_prob": 4976}, "dataset_fingerprint": "d7faebabf575890b4d8e0983184d237a0b0a2af5efc4c1872cebc082a7f45c44", "manifest_identity": "4b1ed8dd61bf1c97491ff98f30d76b1b908d6608140fe4304aa056b365b9fe09", "images_for_coco_and_openimages_are_read_on_demand": true, "student_training_started": false}

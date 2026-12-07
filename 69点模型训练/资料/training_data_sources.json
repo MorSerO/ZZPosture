@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-13",
+  "state": "publisher_pages_reviewed_no_new_dataset_download",
+  "datasets": [
+    {
+      "id": "coco_unlabeled2017",
+      "role": "distillation",
+      "publisher_catalog_images_approx": 123000,
+      "publisher_archive_GB_approx": 19,
+      "target69_ground_truth": 0,
+      "url": "https://github.com/cocodataset/cocodataset.github.io/blob/master/dataset/download.htm",
+      "person_filtered_count_verified": false
+    },
+    {
+      "id": "openimages_v7_train",
+      "role": "distillation",
+      "all_dataset_images_approx": 9000000,
+      "all_dense_subset_images_approx": 1900000,
+      "target69_ground_truth": 0,
+      "url": "https://storage.googleapis.com/openimages/web/download_v7.html",
+      "person_filtered_count_verified": false
+    },
+    {
+      "id": "objects365_train",
+      "role": "optional_distillation_expansion",
+      "all_dataset_images_approx": 2000000,
+      "target69_ground_truth": 0,
+      "url": "https://www.objects365.org/overview.html",
+      "person_filtered_count_verified": false
+    },
+    {
+      "id": "crowdhuman_train",
+      "role": "occlusion_distillation",
+      "train_images": 15000,
+      "target69_ground_truth": 0,
+      "url": "https://www.crowdhuman.org/",
+      "person_filtered_count_verified": false
+    },
+    {
+      "id": "coco_wholebody_v1_train",
+      "role": "labeled_pose_and_reserved_reference_splits",
+      "coco_train_raw_images_approx": 118000,
+      "max_matching_target_categories": 61,
+      "each_image_complete": false,
+      "url": "https://github.com/jin-s13/COCO-WholeBody",
+      "use_conditions": "Research/non-commercial conditions stated by publisher; underlying image conditions also apply"
+    },
+    {
+      "id": "halpe136_train",
+      "role": "labeled_pose_supplement",
+      "max_candidate_matching_target_categories": 61,
+      "each_image_complete": false,
+      "training_images_source": "HICO-DET",
+      "exact_release_annotation_count_verified": false,
+      "url": "https://github.com/Fang-Haoshu/Halpe-FullBody"
+    },
+    {
+      "id": "gpa_train",
+      "role": "matching_gpa8_reference",
+      "matching_target_categories": 8,
+      "initial_training_instances_budget": [
+        20000,
+        50000
+      ],
+      "full_dataset_count_claimed": false,
+      "url": "https://wangzheallen.github.io/GPA",
+      "use_conditions": "Research/non-commercial and redistribution conditions in publisher terms"
+    },
+    {
+      "id": "ubody_optional",
+      "role": "optional_upper_body_supplement",
+      "max_candidate_matching_target_categories": 61,
+      "each_image_complete": false,
+      "annotation_quality_audit_required": true,
+      "access": "publisher application",
+      "url": "https://github.com/IDEA-Research/OSX"
+    }
+  ],
+  "method_sources": [
+    {
+      "title": "Masked Autoencoders Are Scalable Vision Learners",
+      "url": "https://github.com/facebookresearch/mae",
+      "scope": "Self-supervised pretraining method reference, not a trained project model"
+    },
+    {
+      "title": "Torchvision ConvNeXt-Small",
+      "url": "https://docs.pytorch.org/vision/main/models/generated/torchvision.models.convnext_small.html",
+      "scope": "Historical source; not applicable to the current Transformer flash",
+      "status": "archived_v0.2_CNN_only"
+    }
+  ]
+}

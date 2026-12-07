@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-14",
+  "state": "passed",
+  "existing_60100_labels_preserved": true,
+  "original_database_bytes_unchanged": true,
+  "environment_config_and_downloaded_model_unchanged": true,
+  "source_backup_created": true,
+  "idempotent": true,
+  "existing_cursor_fix_preserved": true,
+  "self_test_failure_rolls_back_sources": true,
+  "unknown_custom_source_refused": true,
+  "model_loaded_or_downloaded": false,
+  "cloud_accessed": false
+}

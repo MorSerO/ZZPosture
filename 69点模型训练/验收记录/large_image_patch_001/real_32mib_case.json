@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-14",
+  "state": "passed",
+  "source_bytes": 9509584,
+  "source_sha256": "00ab254596caf1f8c0e2799be422bd6ac3eee68ca0c901a962ef56c96299820f",
+  "standard_png_bytes": 37740279,
+  "cache_item_limit_bytes": 33554432,
+  "reference_rgb_sha256": "e088fc9f59009b65b9ebde05be6f1c457904acdd18e08b854d8a8af54975c071",
+  "cases": [
+    {
+      "path": "original_teacher",
+      "state": "reproduced_original_error",
+      "message": "Prepared image exceeds cache item limit"
+    },
+    {
+      "path": "fixed_teacher",
+      "state": "passed",
+      "rgb_sha256": "e088fc9f59009b65b9ebde05be6f1c457904acdd18e08b854d8a8af54975c071",
+      "width": 4096,
+      "height": 3072,
+      "image_file_bytes_written": 0,
+      "elapsed_seconds": 1.5197646000015084,
+      "oversized_cache_bypasses": 1
+    },
+    {
+      "path": "fixed_student",
+      "state": "passed",
+      "rgb_sha256": "e088fc9f59009b65b9ebde05be6f1c457904acdd18e08b854d8a8af54975c071",
+      "width": 4096,
+      "height": 3072,
+      "image_file_bytes_written": 0,
+      "elapsed_seconds": 1.0210762999995495
+    }
+  ],
+  "external_network_used": false,
+  "model_loaded": false,
+  "cloud_case_verified": false
+}

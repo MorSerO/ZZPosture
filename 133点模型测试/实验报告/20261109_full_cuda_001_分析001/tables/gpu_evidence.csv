@@ -1,0 +1,9 @@
+﻿model_id,code,cuda_heavy_events,cpu_heavy_events,cuda_events,cpu_control_events,state
+dwpose-m-256,M01,69,0,185,2,passed
+dwpose-l-384,M02,87,0,226,2,passed
+rtmw-l-256,M03,130,0,334,4,passed
+rtmw-l-384,M04,130,0,334,4,passed
+vitpose-plus-s-133,M05,76,0,317,81,passed
+vitpose-plus-b-133,M06,76,0,317,81,passed
+vitpose-plus-l-133,M07,148,0,617,153,passed
+vitpose-plus-h-133,M08,196,0,817,201,passed

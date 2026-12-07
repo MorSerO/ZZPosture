@@ -1,0 +1,10 @@
+{"event": "stage", "model": "dwpose-m-256", "name": "validating_dataset"}
+{"event": "stage", "model": "dwpose-m-256", "name": "loading_model"}
+{"event": "stage", "model": "dwpose-m-256", "name": "gpu_model_probe"}
+[runtime] [E:onnxruntime:Default, cudnn_fe_call.cc:38 onnxruntime::CudaErrString] [cudnn_frontend] Error: No execution plans support the graph.
+{"event": "stage", "model": "dwpose-m-256", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "dwpose-m-256", "name": "evaluating", "images": 50, "persons": 120}
+{"event": "progress", "model": "dwpose-m-256", "images": 25, "total_images": 50, "persons": 43, "total_persons": 120}
+{"event": "progress", "model": "dwpose-m-256", "images": 50, "total_images": 50, "persons": 120, "total_persons": 120}
+{"event": "stage", "model": "dwpose-m-256", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "dwpose-m-256"}

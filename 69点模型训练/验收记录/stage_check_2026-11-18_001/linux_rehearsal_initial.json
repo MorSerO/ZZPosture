@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-18",
+  "passed": true,
+  "installed_while_workspace_locked": true,
+  "original_launcher_error_preserved": true,
+  "bash_did_not_start_failed_postcheck": true,
+  "busy_state": "workspace_busy",
+  "idle_state": "launch_blocked",
+  "kernel_lock_owner_visible": false,
+  "runtime_sources_and_fixture_checkpoint_unchanged": true,
+  "bash_blocks_checked": 55,
+  "patch_sha256": "c8b0729ff7b85e07abc5b489ba989ce3adcec8e705a496fc84d10bbad55eb6d2",
+  "cloud_accessed": false
+}

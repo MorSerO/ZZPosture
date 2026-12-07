@@ -1,0 +1,1 @@
+{"date": "2026-11-18", "state": "passed", "streaming_socket_timeout_reproduced": true, "saved_optimizer_step_before_validation": 2, "failed_validation_phase_preserved": true, "first_epoch_replayed_after_resume": false, "full_validation_samples_per_epoch": 2, "second_epoch_completed": true, "validation_cache_separate": true, "actual_server_accessed": false}

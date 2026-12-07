@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-13",
+  "state": "passed",
+  "file_count": 30006,
+  "gpa_images": 30000,
+  "gpa_image_bytes": 2565253583,
+  "zip_bytes": 2739239278,
+  "zip_sha256": "880c0e6472897c75564f48970fab6557059861b01b98fd50b346a0b519de0d29",
+  "zip_crc": "passed",
+  "weights_downloaded_locally": false,
+  "old_gpa_test_images_used": false,
+  "student_training_started": false,
+  "portable_paths_verified": true
+}

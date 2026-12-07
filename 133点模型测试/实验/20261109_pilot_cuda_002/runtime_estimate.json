@@ -1,0 +1,41 @@
+{
+  "basis_images": 50,
+  "target_images": 1000,
+  "measured_models": 8,
+  "models": [
+    {
+      "model_id": "dwpose-m-256",
+      "estimated_full_seconds": 31.288315520029574
+    },
+    {
+      "model_id": "dwpose-l-384",
+      "estimated_full_seconds": 70.48397112081292
+    },
+    {
+      "model_id": "rtmw-l-256",
+      "estimated_full_seconds": 65.20572361755475
+    },
+    {
+      "model_id": "rtmw-l-384",
+      "estimated_full_seconds": 100.45399801262361
+    },
+    {
+      "model_id": "vitpose-plus-s-133",
+      "estimated_full_seconds": 23.425980723390968
+    },
+    {
+      "model_id": "vitpose-plus-b-133",
+      "estimated_full_seconds": 33.09535092013242
+    },
+    {
+      "model_id": "vitpose-plus-l-133",
+      "estimated_full_seconds": 65.49653375515682
+    },
+    {
+      "model_id": "vitpose-plus-h-133",
+      "estimated_full_seconds": 116.05131694338579
+    }
+  ],
+  "sum_estimated_seconds": 505.5011906130869,
+  "limitation": "rough extrapolation; setup, first execution, filesystem and AP evaluation may differ"
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-14",
+  "state": "passed",
+  "matching_teacher_stopped": true,
+  "other_project_and_student_untouched": true,
+  "committed_labels_retained": 1500,
+  "workspace_lock_released": true,
+  "real_user_task_stopped_by_test": false
+}

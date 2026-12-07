@@ -1,0 +1,96 @@
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.00s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *keypoints_wholebody*
+DONE (t=0.04s).
+Accumulating evaluation results...
+DONE (t=0.00s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.514
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.911
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.469
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.570
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.475
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.622
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.925
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.633
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.639
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.598
+Running per image evaluation...
+Evaluate annotation type *keypoints_body*
+DONE (t=0.03s).
+Accumulating evaluation results...
+DONE (t=0.00s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.754
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.959
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.827
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.747
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.778
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.791
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.967
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.858
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.768
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.831
+Running per image evaluation...
+Evaluate annotation type *keypoints_foot*
+DONE (t=0.03s).
+Accumulating evaluation results...
+DONE (t=0.00s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.793
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.917
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.862
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.776
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.821
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.832
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.938
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.892
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.826
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.842
+Running per image evaluation...
+Evaluate annotation type *keypoints_face*
+DONE (t=0.04s).
+Accumulating evaluation results...
+DONE (t=0.00s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.408
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.887
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.261
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.386
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.442
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.468
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.912
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.382
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.400
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.515
+Running per image evaluation...
+Evaluate annotation type *keypoints_lefthand*
+DONE (t=0.03s).
+Accumulating evaluation results...
+DONE (t=0.00s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.360
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.792
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.254
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.434
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.347
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.426
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.853
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.353
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.433
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.424
+Running per image evaluation...
+Evaluate annotation type *keypoints_righthand*
+DONE (t=0.04s).
+Accumulating evaluation results...
+DONE (t=0.00s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.441
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.849
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.357
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.422
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.461
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 20 ] =  0.492
+ Average Recall     (AR) @[ IoU=0.50      | area=   all | maxDets= 20 ] =  0.850
+ Average Recall     (AR) @[ IoU=0.75      | area=   all | maxDets= 20 ] =  0.450
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets= 20 ] =  0.436
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets= 20 ] =  0.523

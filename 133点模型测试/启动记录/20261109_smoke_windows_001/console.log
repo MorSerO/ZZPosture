@@ -1,0 +1,89 @@
+Interpreter: D:\conda_envs\pose-bench\python.exe
+Verified model files dwpose-m-256
+Verified model files dwpose-l-384
+Verified model files rtmw-l-256
+Verified model files rtmw-l-384
+Verified model files vitpose-plus-s-133
+Verified model files vitpose-plus-b-133
+Verified model files vitpose-plus-l-133
+Verified model files vitpose-plus-h-133
+Running model dwpose-m-256
+{"event": "stage", "model": "dwpose-m-256", "name": "validating_dataset"}
+{"event": "stage", "model": "dwpose-m-256", "name": "loading_model"}
+{"event": "stage", "model": "dwpose-m-256", "name": "gpu_model_probe"}
+[runtime] [E:onnxruntime:Default, cudnn_fe_call.cc:38 onnxruntime::CudaErrString] [cudnn_frontend] Error: No execution plans support the graph.
+{"event": "stage", "model": "dwpose-m-256", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "dwpose-m-256", "name": "evaluating", "images": 5, "persons": 6}
+{"event": "progress", "model": "dwpose-m-256", "images": 5, "total_images": 5, "persons": 6, "total_persons": 6}
+{"event": "stage", "model": "dwpose-m-256", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "dwpose-m-256"}
+Running model dwpose-l-384
+{"event": "stage", "model": "dwpose-l-384", "name": "validating_dataset"}
+{"event": "stage", "model": "dwpose-l-384", "name": "loading_model"}
+{"event": "stage", "model": "dwpose-l-384", "name": "gpu_model_probe"}
+{"event": "stage", "model": "dwpose-l-384", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "dwpose-l-384", "name": "evaluating", "images": 5, "persons": 6}
+{"event": "progress", "model": "dwpose-l-384", "images": 5, "total_images": 5, "persons": 6, "total_persons": 6}
+{"event": "stage", "model": "dwpose-l-384", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "dwpose-l-384"}
+Running model rtmw-l-256
+{"event": "stage", "model": "rtmw-l-256", "name": "validating_dataset"}
+{"event": "stage", "model": "rtmw-l-256", "name": "loading_model"}
+[runtime] [W:onnxruntime:, graph.cc:5337 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer '1709'. It is not used by any node and should be removed from the model.
+[runtime] [W:onnxruntime:, graph.cc:5337 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer '1701'. It is not used by any node and should be removed from the model.
+[runtime] [W:onnxruntime:, graph.cc:5337 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer '1706'. It is not used by any node and should be removed from the model.
+{"event": "stage", "model": "rtmw-l-256", "name": "gpu_model_probe"}
+{"event": "stage", "model": "rtmw-l-256", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "rtmw-l-256", "name": "evaluating", "images": 5, "persons": 6}
+{"event": "progress", "model": "rtmw-l-256", "images": 5, "total_images": 5, "persons": 6, "total_persons": 6}
+{"event": "stage", "model": "rtmw-l-256", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "rtmw-l-256"}
+Running model rtmw-l-384
+{"event": "stage", "model": "rtmw-l-384", "name": "validating_dataset"}
+{"event": "stage", "model": "rtmw-l-384", "name": "loading_model"}
+[runtime] [W:onnxruntime:, graph.cc:5337 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer '1709'. It is not used by any node and should be removed from the model.
+[runtime] [W:onnxruntime:, graph.cc:5337 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer '1701'. It is not used by any node and should be removed from the model.
+[runtime] [W:onnxruntime:, graph.cc:5337 onnxruntime::Graph::CleanUnusedInitializersAndNodeArgs] Removing initializer '1706'. It is not used by any node and should be removed from the model.
+{"event": "stage", "model": "rtmw-l-384", "name": "gpu_model_probe"}
+{"event": "stage", "model": "rtmw-l-384", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "rtmw-l-384", "name": "evaluating", "images": 5, "persons": 6}
+{"event": "progress", "model": "rtmw-l-384", "images": 5, "total_images": 5, "persons": 6, "total_persons": 6}
+{"event": "stage", "model": "rtmw-l-384", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "rtmw-l-384"}
+Running model vitpose-plus-s-133
+{"event": "stage", "model": "vitpose-plus-s-133", "name": "validating_dataset"}
+{"event": "stage", "model": "vitpose-plus-s-133", "name": "loading_model"}
+{"event": "stage", "model": "vitpose-plus-s-133", "name": "gpu_model_probe"}
+{"event": "stage", "model": "vitpose-plus-s-133", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "vitpose-plus-s-133", "name": "evaluating", "images": 5, "persons": 6}
+{"event": "progress", "model": "vitpose-plus-s-133", "images": 5, "total_images": 5, "persons": 6, "total_persons": 6}
+{"event": "stage", "model": "vitpose-plus-s-133", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "vitpose-plus-s-133"}
+Running model vitpose-plus-b-133
+{"event": "stage", "model": "vitpose-plus-b-133", "name": "validating_dataset"}
+{"event": "stage", "model": "vitpose-plus-b-133", "name": "loading_model"}
+{"event": "stage", "model": "vitpose-plus-b-133", "name": "gpu_model_probe"}
+{"event": "stage", "model": "vitpose-plus-b-133", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "vitpose-plus-b-133", "name": "evaluating", "images": 5, "persons": 6}
+{"event": "progress", "model": "vitpose-plus-b-133", "images": 5, "total_images": 5, "persons": 6, "total_persons": 6}
+{"event": "stage", "model": "vitpose-plus-b-133", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "vitpose-plus-b-133"}
+Running model vitpose-plus-l-133
+{"event": "stage", "model": "vitpose-plus-l-133", "name": "validating_dataset"}
+{"event": "stage", "model": "vitpose-plus-l-133", "name": "loading_model"}
+{"event": "stage", "model": "vitpose-plus-l-133", "name": "gpu_model_probe"}
+{"event": "stage", "model": "vitpose-plus-l-133", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "vitpose-plus-l-133", "name": "evaluating", "images": 5, "persons": 6}
+{"event": "progress", "model": "vitpose-plus-l-133", "images": 5, "total_images": 5, "persons": 6, "total_persons": 6}
+{"event": "stage", "model": "vitpose-plus-l-133", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "vitpose-plus-l-133"}
+Running model vitpose-plus-h-133
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "validating_dataset"}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "loading_model"}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "gpu_model_probe"}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "warming_up", "passes": 50}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "evaluating", "images": 5, "persons": 6}
+{"event": "progress", "model": "vitpose-plus-h-133", "images": 5, "total_images": 5, "persons": 6, "total_persons": 6}
+{"event": "stage", "model": "vitpose-plus-h-133", "name": "evaluating_official_ap"}
+{"event": "model_complete", "model": "vitpose-plus-h-133"}
+Saved experiment: D:\Personal Documents\2026个人项目\133点模型测试\实验\20261109_smoke_cuda_001

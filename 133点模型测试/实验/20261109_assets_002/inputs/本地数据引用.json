@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-09",
+  "status": "validation data acquired; fixed random subset prepared",
+  "images_relative_to_project_root": "17点模型测试/COCO2017/val2017/val2017",
+  "observed_image_count": 5000,
+  "observed_image_bytes": 807356666,
+  "images_copied_or_redownloaded": true,
+  "wholebody_annotation_relative_to_experiment": "数据/COCO-WholeBody/annotations/coco_wholebody_val_v1.0.json",
+  "old_body17_annotation_relative_to_project_root": "17点模型测试/COCO2017/annotations_trainval2017/annotations/person_keypoints_val2017.json",
+  "full_wholebody_annotation_schema_verified": true,
+  "body17_equality_verified": true,
+  "images_network_redownloaded": false,
+  "selected_images_copied": 1000,
+  "active_subset_relative_to_experiment": "数据/COCO-WholeBody/subsets/coco_wholebody_val1000_seed20261109_001",
+  "active_subset_annotation_relative_to_experiment": "数据/COCO-WholeBody/subsets/coco_wholebody_val1000_seed20261109_001/annotations.json",
+  "active_subset_images_relative_to_experiment": "数据/COCO-WholeBody/subsets/coco_wholebody_val1000_seed20261109_001/images",
+  "random_seed": 20261109
+}

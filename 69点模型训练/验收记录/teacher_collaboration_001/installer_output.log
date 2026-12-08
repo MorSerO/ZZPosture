@@ -1,6 +1,0 @@
-COOPERATION PATCH APPLIED; SELF-TEST PASSED
-Preserved label counts: {"dwpose-l-384": 60100}
-Source backup: _patch_backups/teacher-cooperation-001_001
-Re-run label_full_teachers.sh using the existing environment. No dependency installation is needed.
-
-COOPERATION PATCH ALREADY APPLIED; SELF-TEST PASSED {"portable_partial_exchange": "passed", "repeat_import_preserves_labels": "passed", "ordered_prefetch": "passed", "exact_rgb_pixels": "passed", "metadata_rows_with_checkpoints": 4096, "failed_source_does_not_abort_other_images": "passed", "teacher_and_student_overflow_bypass": "passed", "model_loaded": false, "external_network_used": false}

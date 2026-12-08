@@ -1,9 +1,0 @@
-[      0.0s] Student input ready {"image_workers": 3, "ram_cache_mib": 256}
-[      0.0s] Constructing only the selected model {"model": "flash", "stage": "pretrain", "tiny": true}
-[      1.1s] Model ready {"parameters": 408563, "optimizer": "adamw", "train_samples": 4}
-[      1.1s] Training {"epoch": 0, "samples_in_epoch": 2, "global_step": 1, "loss": 1.4159924983978271, "lr": 0.00015, "elapsed_seconds": 0.038381799997296184, "people_per_second": 51.902889689593984, "recent_people_per_second": 51.902889689593984, "input_since_log": {"local_reads": 4, "input_wait_s": 0.014, "space_scans": 0, "space_scan_s": 0.0, "cache_evictions": 0}}
-[      1.2s] Recovery checkpoint saved {"file": "artifacts\\_test\\flash\\resume\\last.pt", "step": 1, "phase": "training"}
-[      1.2s] Recovery checkpoint saved {"file": "artifacts\\_test\\flash\\resume\\last.pt", "step": 2, "phase": "validation_pending"}
-[      1.2s] Validation started {"epoch": 0, "step": 2, "role": "val", "expected_people": 2}
-ERROR: RuntimeError Input image unavailable for val sample val-slow: Source image unavailable: total_validation_deadline; attempts=1; uri_sha256=651cd50573ba5d4c620675da263e37be62c1bc3d6f85d528e8579da247865be4
-Run failed; retained records: [fixture]\work\runs\_test\2026-11-18_flash_pretrain_001

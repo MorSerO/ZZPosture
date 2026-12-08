@@ -1,0 +1,84 @@
+{
+  "workspace": "work",
+  "data_dir": "work/data",
+  "index": "source/index.sqlite",
+  "local_images": "source/local_images",
+  "gpa_images": "source/gpa_train",
+  "mae_checkpoint": "pretrained/mae_pretrain_vit_base.pth",
+  "locator_weights": null,
+  "mae_checkpoint_sha256": "aec5f0b68e5f3193a00b07bc65a37440db549c15b36b8bea242606cc40c4bc5d",
+  "seed": 20261207,
+
+  "model": {
+    "input_hw": [384, 288],
+    "patch": 16,
+    "dim": 768,
+    "layers": 12,
+    "heads": 12,
+    "drop_path": 0.2,
+    "head_channels": 256
+  },
+
+  "labels": {
+    "pseudo_weight": 0.7,
+    "review_gating": true,
+    "disagreement_norm": 0.05,
+    "heatmap_sigma": 2.0
+  },
+
+  "augment": {
+    "padding": 1.25,
+    "scale_range": [0.7, 1.3],
+    "rotate_std_deg": 30,
+    "rotate_max_deg": 60,
+    "rotate_prob": 0.6,
+    "shift": 0.08,
+    "flip_prob": 0.5,
+    "half_body_prob": 0.3,
+    "erase_prob": 0.25,
+    "color_jitter": 0.2
+  },
+
+  "metric_tune": {
+    "init": null,
+    "epochs": 3,
+    "lr": 0.00002,
+    "warmup_steps": 200,
+    "min_lr_ratio": 0.1,
+    "angle_scale_deg": 5,
+    "ratio_scale": 0.05,
+    "min_segment_px": 8,
+    "window": 6
+  },
+
+  "quality": {
+    "tolerance": 0.05,
+    "flip": true,
+    "hidden": 128,
+    "epochs": 60,
+    "batch_people": 256,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "coverage": 0.95,
+    "min_reference": 100
+  },
+
+  "train": {
+    "epochs": 30,
+    "batch_size": 16,
+    "grad_accum": 4,
+    "lr": 0.00015,
+    "layer_decay": 0.75,
+    "weight_decay": 0.1,
+    "warmup_steps": 1000,
+    "min_lr_ratio": 0.01,
+    "grad_clip": 1.0,
+    "ema_decay": 0.9998,
+    "workers": 10,
+    "log_every_steps": 20,
+    "save_every_minutes": 20,
+    "eval_batch": 16,
+    "eval_flip": true,
+    "compile": true
+  }
+}

@@ -1,8 +1,0 @@
-FIVE TEACHER PATCH APPLIED; SELF-TEST PASSED
-Original label counts: {"dwpose-l-384": 60100, "metrabs-xl-384": 32, "rtmw-l-256": 1}
-Bank migration: {"date": "2026-11-15", "protocol": "five-family-full-2d-v1", "camera_policy": "provided-intrinsics-or-default-fov55-v1", "dataset_fingerprint": "fixed-data-identity", "preserved_teachers": ["dwpose-l-384"], "archived_and_requeued_teachers": ["metrabs-xl-384", "rtmw-l-256"], "legacy_archive": "migrations\\five-teacher-001_001\\legacy_teacher_bank.sqlite", "legacy_archive_sha256": "6f44062eada85662f6536d31f92b48d221f1f08cda5dcaf803bbeeea9153e24f", "dwpose_coordinates_sha256_before": "eeec4b43db78144088e29a86384c2ccfc6cc7043466a09db9591dabdcae8c4df", "dwpose_coordinates_sha256_after": "eeec4b43db78144088e29a86384c2ccfc6cc7043466a09db9591dabdcae8c4df"}
-Source backup: _patch_backups\five-teacher-full-labels-001_001
-Resume an active teacher ID with teacher_coop.py using the existing environment.
-
-FIVE TEACHER PATCH ALREADY APPLIED; SELF-TEST PASSED {"portable_partial_exchange": "passed", "repeat_import_preserves_labels": "passed", "ordered_prefetch": "passed", "exact_rgb_pixels": "passed", "metadata_rows_with_checkpoints": 4096, "failed_source_does_not_abort_other_images": "passed", "teacher_and_student_overflow_bypass": "passed", "model_loaded": false, "external_network_used": false}
-Bank migration: {"already_current": true}

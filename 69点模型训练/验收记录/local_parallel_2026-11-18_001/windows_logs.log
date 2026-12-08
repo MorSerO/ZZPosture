@@ -1,6 +1,0 @@
-wsl: 不支持镜像网络模式： 主机上以不受支持的方式禁用了 IPv6 (HKLM\SYSTEM\CurrentControlSet\Services\Tcpip6\Parameters DisabledComponents=0xff)。
-正在回退到 NAT 网络。
-wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
-wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
-查看 flash / pretrain 的过程日志和逐步记录。
-等待匹配的训练运行创建。

@@ -1,9 +1,0 @@
-{
-  "date": "2026-11-13",
-  "source_data_sha256": "6fee6b4c883abad65cd8db5cbe1f8e6d3acf7126b14e8e3e100953d7f4c39cc0",
-  "processed": 4096,
-  "saved_records": 4096,
-  "error": null,
-  "synthetic_metadata_only": true,
-  "model_inference_executed": false
-}

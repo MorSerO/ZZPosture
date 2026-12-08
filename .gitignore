@@ -28,6 +28,7 @@ _patch_backups/
 34点模型测试/Metrabs/
 133点模型测试/数据/
 Sapiens2教师实验/data/
+Flash训练/source/
 
 # ---- 模型权重与下载原件 ----
 17点模型测试/pose_benchmark/weights/

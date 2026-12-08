@@ -1,6 +1,0 @@
-IMAGE DIGEST PATCH APPLIED; SELF-TEST PASSED
-Preserved label counts: {"vitpose-plus-h-133": 50902}
-Source backup: _patch_backups\image-digest-retry-001_001
-Re-run the same teacher command using the existing environment. No dependency installation is needed.
-
-IMAGE DIGEST PATCH ALREADY APPLIED; SELF-TEST PASSED {"transient_hash_error_recovers": "passed", "persistent_difference_rejected": "passed", "short_http_body_rejected": "passed", "ordered_prefetch": "passed", "exact_rgb_pixels": "passed", "metadata_rows_with_checkpoints": 4096, "failed_source_does_not_abort_other_images": "passed", "http_status_preserved": "passed", "model_loaded": false, "external_network_used": false}

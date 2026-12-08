@@ -1,8 +1,0 @@
-{
-  "date": "2026-11-18",
-  "training_exit": 1,
-  "training_failure": "Another process owns this workspace operation",
-  "history_created": false,
-  "checker_exit": 1,
-  "checker_failure": "missing stage best.json"
-}

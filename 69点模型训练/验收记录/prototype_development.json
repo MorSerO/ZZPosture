@@ -1,8 +1,0 @@
-{
-  "date": "2026-11-13",
-  "version": "0.2",
-  "first_check": "Tiny backward detected unused smoothing branches in an initial neck draft",
-  "correction": "Apply each level smoothing before top-down propagation so every neck branch contributes to the used features",
-  "final_check": "Both tiny variants have finite gradients on every trainable parameter",
-  "full_network_training_started": false
-}

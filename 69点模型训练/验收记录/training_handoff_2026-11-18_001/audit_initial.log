@@ -1,9 +1,0 @@
-VERIFIED dwpose-l-384 331506 records in 3.7 s
-Traceback (most recent call last):
-  File "D:\Personal Documents\2026个人项目\69点模型训练\工具\build_student_handoff.py", line 187, in <module>
-    (audit if args.command == 'audit' else package)()
-  File "D:\Personal Documents\2026个人项目\69点模型训练\工具\build_student_handoff.py", line 98, in audit
-    require(row[1] == selected and all(map(math.isfinite, coords.unpack(row[2]))) and all(map(math.isfinite, scores.unpack(row[3]))),
-  File "D:\Personal Documents\2026个人项目\69点模型训练\训练程序\cloud\student_handoff.py", line 26, in require
-    raise ValueError(message)
-ValueError: Invalid teacher point data: metrabs-xl-384/coco:1188475

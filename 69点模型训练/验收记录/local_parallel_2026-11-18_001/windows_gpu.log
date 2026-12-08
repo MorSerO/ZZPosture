@@ -1,6 +1,0 @@
-wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
-wsl: 检测到 localhost 代理配置，但未镜像到 WSL。NAT 模式下的 WSL 不支持 localhost 代理。
-{"pretrain": {"parameters": 59925491, "optimizer_updates": 2, "peak_allocated_mib": 1505.6, "peak_reserved_mib": 1588.0, "seconds": 20.965}}
-{"pose": {"parameters": 59925491, "optimizer_updates": 2, "peak_allocated_mib": 2889.9, "peak_reserved_mib": 3090.0, "seconds": 9.299}}
-{"quality": {"parameters": 59925491, "optimizer_updates": 2, "peak_allocated_mib": 281.5, "peak_reserved_mib": 312.0, "seconds": 0.329}}
-LOCAL FLASH GPU CHECK PASSED

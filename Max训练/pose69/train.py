@@ -27,11 +27,15 @@ def autocast(device):
     return torch.autocast('cuda', dtype=torch.bfloat16) if device.type == 'cuda' else torch.autocast('cpu', enabled=False)
 
 
-def signature(config):
+def signature(config, legacy_epochs=None):
     """Settings that must not change when resuming. Workers, logging, saving interval, eval batch,
-    torch.compile and gradient checkpointing only affect speed or memory, so they may change."""
-    free = ('workers', 'log_every_steps', 'save_every_minutes', 'eval_batch', 'compile', 'checkpointing')
+    torch.compile and gradient checkpointing only affect speed or memory, so they may change.
+    The number of epochs may change too: the cosine schedule is recomputed for the new total.
+    Older checkpoints included the epoch count; legacy_epochs rebuilds that form for comparison."""
+    free = ('workers', 'log_every_steps', 'save_every_minutes', 'eval_batch', 'compile', 'checkpointing', 'epochs')
     t = {k: v for k, v in config['train'].items() if k not in free}
+    if legacy_epochs is not None:
+        t['epochs'] = legacy_epochs
     build_info = read_json(resolve(config['data_dir']) / 'build.json')
     return digest({'model': config['model'], 'labels': config['labels'], 'augment': config['augment'], 'train': t,
                    'seed': config['seed'], 'data': {k: build_info[k] for k in ('index_fingerprint', 'teacher_runs_digest', 'teacher_plan_sha256', 'gating')},
@@ -112,10 +116,19 @@ def run(config, resume=False, max_steps=None, limit_train=None, limit_val=None):
     epoch = position = step = 0; best = -1.0
     if resume:
         state = torch.load(last, map_location='cpu', weights_only=False)
+        saved_epochs = None
         if state['signature'] != sig:
-            raise SystemExit('Settings or data differ from the saved checkpoint; resume refused.')
+            saved_epochs = next((e for e in range(1, 1001)
+                                 if digest([signature(config, legacy_epochs=e), limit_train, limit_val]) == state['signature']), None)
+            if saved_epochs is None:
+                raise SystemExit('Settings or data differ from the saved checkpoint; resume refused.')
+        if t['epochs'] < state['epoch']:
+            raise SystemExit(f"epochs={t['epochs']} is below the saved epoch {state['epoch']}; resume refused.")
         model.load_state_dict(state['model']); opt.load_state_dict(state['optimizer'])
         epoch, position, step, best = state['epoch'], state['position'], state['step'], state['best']
+        if saved_epochs is not None and saved_epochs != t['epochs']:
+            log('Epochs changed', saved=saved_epochs, now=t['epochs'], step=step,
+                lr_before=t['lr'] * lr_at(step, steps_per_epoch * saved_epochs, t), lr_after=t['lr'] * lr_at(step, total, t))
         ema = EMA(model, t['ema_decay']); ema.model.load_state_dict(state['ema'])
         torch.set_rng_state(state['torch_rng'])
         log('Resumed', epoch=epoch, position=position, step=step, best=best)

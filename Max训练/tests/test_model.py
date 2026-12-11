@@ -125,3 +125,27 @@ class Data(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class ResumeSignature(unittest.TestCase):
+    def test_epochs_may_change_and_old_checkpoints_still_match(self):
+        import copy, json
+        from pose69.common import digest
+        from pose69.train import signature
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / 'build.json').write_text(json.dumps({'index_fingerprint': 'a', 'teacher_runs_digest': 'b',
+                                                            'teacher_plan_sha256': 'c', 'gating': 'd'}))
+            config = load_config(); config['data_dir'] = d; config['train']['epochs'] = 12
+            # the form used before the epoch count was allowed to change
+            free = ('workers', 'log_every_steps', 'save_every_minutes', 'eval_batch', 'compile', 'checkpointing')
+            t = {k: v for k, v in config['train'].items() if k not in free}
+            old = digest({'model': config['model'], 'labels': config['labels'], 'augment': config['augment'], 'train': t,
+                          'seed': config['seed'], 'data': {'index_fingerprint': 'a', 'teacher_runs_digest': 'b',
+                                                           'teacher_plan_sha256': 'c', 'gating': 'd'},
+                          'mae': config['mae_checkpoint_sha256']})
+            self.assertEqual(signature(config, legacy_epochs=12), old)
+            longer = copy.deepcopy(config); longer['train']['epochs'] = 30
+            self.assertEqual(signature(longer), signature(config))
+            self.assertNotEqual(signature(longer, legacy_epochs=30), old)
+            other = copy.deepcopy(config); other['train']['lr'] *= 2
+            self.assertNotEqual(signature(other), signature(config))

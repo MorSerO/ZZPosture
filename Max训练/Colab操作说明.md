@@ -63,7 +63,7 @@ setup 会依次完成：
 bash colab/colab.sh exec -s max --timeout 0 -f colab/bench.py
 ```
 
-它会依次测几组设置的速度和显存：微批 8、12，微批 16 开梯度检查点，以及不编译的微批 8。根据结果选定微批和轮数，写进 `config.json`，再重新 `pack.py` 并上传。正式开训后，不要再改微批以外的训练设置。
+它会依次测几组设置的速度和显存：微批 8、12，微批 16 开梯度检查点，以及不编译的微批 8。根据结果选定微批和轮数，写进 `config.json`，再重新 `pack.py` 并上传。正式开训后，除轮数外不要再改训练设置。要加轮数时：先停看门狗，上传停止请求，等训练保存断点退出后，把新的 `config.json` 放到 `/content/max/`，再运行 `colab/train.py` 续训，日志会出现 `Epochs changed`。
 
 ### 5. 开训或续训
 

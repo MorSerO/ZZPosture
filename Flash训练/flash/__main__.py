@@ -12,6 +12,8 @@
   predict --image P [--box x,y,w,h]   69 points with calibrated confidence for one person
   metric-tune --name N --metric-weight W [--resume]   extra fine-tuning stage with the posture-measure loss (W=0: control)
   metric-eval [--role val|test]   posture-measure errors of the main best weights and every fine-tuning run
+  measure-calibrate     95% ranges of the posture measures from the point radii (calibration_prob)
+  measure-eval [--role val|test]  coverage and width of those ranges against a constant-width range
 """
 from __future__ import annotations
 import argparse, json, sys, time
@@ -23,7 +25,7 @@ from .common import load_config, read_json, resolve, workspace, write_json
 
 def main(argv=None):
     p = argparse.ArgumentParser(prog='flash')
-    p.add_argument('command', choices=['build-data', 'bench', 'train', 'resume', 'stop', 'eval', 'compare', 'quality', 'calibrate', 'predict', 'metric-tune', 'metric-eval'])
+    p.add_argument('command', choices=['build-data', 'bench', 'train', 'resume', 'stop', 'eval', 'compare', 'quality', 'calibrate', 'predict', 'metric-tune', 'metric-eval', 'measure-calibrate', 'measure-eval'])
     p.add_argument('--config'); p.add_argument('--role', default='val'); p.add_argument('--weights')
     p.add_argument('--no-flip', action='store_true'); p.add_argument('--steps', type=int, default=40)
     p.add_argument('--batch-size', type=int); p.add_argument('--checkpointing', action='store_true')
@@ -86,6 +88,28 @@ def main(argv=None):
             print(f"\n{'overall measure score':<40}" + ''.join(f"{table[n]['measure_score']:>16.3f}" for n in names))
             print(f"{'PCK@0.05 all points':<40}" + ''.join(f"{table[n]['pck05']:>16.2f}" for n in names))
             print('Saved', out)
+    elif a.command in ('measure-calibrate', 'measure-eval'):
+        from . import measure_confidence
+        from .train import device_for
+        device = device_for(config)
+        if a.command == 'measure-calibrate':
+            mc = measure_confidence.fit(config, device)
+            done = sum(r['multiplier'] is not None for r in mc['measures'])
+            print(f"Measures with a 95% range: {done} of {len(mc['measures'])} "
+                  f"(measures using GPA points or with fewer than {config['quality']['min_reference']} references get none)")
+        else:
+            result = measure_confidence.evaluate(config, a.role, device, limit=a.limit_val)
+            out = workspace(config) / 'reports' / f'measure_eval_{a.role}.json'
+            write_json(out, result)
+            print(f"{'measure (unit, people)':<40}{'coverage':>10}{'mean 95%':>10}{'constant':>10}{'const cov':>10}{'rank corr':>10}")
+            for r in result['measures']:
+                if 'coverage' not in r:
+                    print(f"{r['measure']:<40}{'no range':>10}"); continue
+                sp = r['width_error_spearman']
+                print(f"{r['measure'] + ' (' + r['unit'] + ', ' + str(r['count']) + ')':<40}{r['coverage']:>10.3f}"
+                      f"{r['mean_halfwidth']:>10.3g}{r['constant_halfwidth']:>10.3g}{r['constant_coverage']:>10.3f}"
+                      f"{(sp if sp is not None else float('nan')):>10.2f}")
+            print(json.dumps(result['summary'], indent=1)); print('Saved', out)
     elif a.command in ('quality', 'calibrate', 'predict'):
         from . import confidence
         from .train import device_for

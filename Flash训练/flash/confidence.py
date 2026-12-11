@@ -183,5 +183,10 @@ def predict_image(config, device, image_path, box=None):
                        'probability_within_tolerance': float(prob[0, j]) if has else None,
                        'radius95_px': float(radius[0, j]) if has else None,
                        'expected_error_px': float(expected[0, j]) if has else None})
-    return {'image': str(image_path), 'box_xywh': box.tolist(), 'flip_test': info['flip'],
-            'tolerance': f"{info['tolerance']} x box diagonal", 'coverage_target': cal['coverage'], 'points': points}
+    out = {'image': str(image_path), 'box_xywh': box.tolist(), 'flip_test': info['flip'],
+           'tolerance': f"{info['tolerance']} x box diagonal", 'coverage_target': cal['coverage'], 'points': points}
+    from . import measure_confidence   # posture measures with 95% ranges, once measure-calibrate has run
+    mc = measure_confidence.load_measure_calibration(config, (model, head, info, cal))
+    if mc is not None:
+        out['measures'] = measure_confidence.for_person(config, xy[0].cpu().numpy(), radius[0], box, mc)
+    return out

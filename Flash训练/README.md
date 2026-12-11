@@ -30,7 +30,7 @@
 ## 文件
 
 - `config.json`：全部设置。
-- `flash/`：程序。`model.py` 模型和 MAE 加载，`build_data.py` 从索引生成标签，`dataset.py` 裁剪和增强，`codec.py` 热图编码与 DARK 解码，`train.py` 训练循环，`evaluate.py` 评测和与教师对比，`quality.py` 逐点置信度的特征、质量头和校准算法，`confidence.py` 质量头训练、校准、带置信度的评测和单张图片预测，`posture.py` 37 个体态量（五官、头肩躯干、腰胯腿、足、上肢五组）的定义、可求导的峰值坐标和指标误差，`metric_tune.py` 体态指标微调（对照组/指标组）和各组比较。`run_metric.sh` 是体态指标微调的命令入口，与 `run.sh` 分开，以免影响正在用 `run.sh` 运行的主训练。
+- `flash/`：程序。`model.py` 模型和 MAE 加载，`build_data.py` 从索引生成标签，`dataset.py` 裁剪和增强，`codec.py` 热图编码与 DARK 解码，`train.py` 训练循环，`evaluate.py` 评测和与教师对比，`quality.py` 逐点置信度的特征、质量头和校准算法，`confidence.py` 质量头训练、校准、带置信度的评测和单张图片预测，`posture.py` 37 个体态量（五官、头肩躯干、腰胯腿、足、上肢五组）的定义、可求导的峰值坐标和指标误差，`metric_tune.py` 体态指标微调（对照组/指标组）和各组比较，`measure_confidence.py` 把点的 95% 半径传到体态量并逐项校准 95% 范围。`run_metric.sh` 是体态指标微调的命令入口，与 `run.sh` 分开，以免影响正在用 `run.sh` 运行的主训练。
 - `source/`：数据。`index.sqlite`（人工真值和五位教师的标签，原 `本地训练/work/data`）、`local_images/`（COCO 与 Open Images 本地图库）、`gpa_train/`（3 万张 GPA 图）。
 - `pretrained/mae_pretrain_vit_base.pth`：MAE ViT-B 权重，来自 https://dl.fbaipublicfiles.com/mae/pretrain/mae_pretrain_vit_base.pth （官方仓库 https://github.com/facebookresearch/mae ，CC BY-NC 4.0，仅限非商业用途），343,249,461 字节，SHA-256 写在 `config.json`。
 - `work/`：生成的标签数组、断点、日志和报告。
@@ -62,7 +62,9 @@ bash run.sh calibrate           # 校准概率和 95% 半径
 bash run.sh eval                # 用最佳权重在完整验证集上评测（默认翻转测试，校准后附带置信度指标）
 bash run.sh eval --role test    # 在测试集上评测
 bash run.sh compare             # 在 133 点固定测试集上与各教师对比
-bash run.sh predict --image 图片 --box x,y,宽,高   # 单张图片：69 点坐标和置信度
+bash run.sh measure-calibrate   # 把点置信度传到 37 个体态量，校准各体态量的 95% 范围
+bash run.sh measure-eval --role test   # 体态量范围的覆盖率和宽度（与固定范围对比）
+bash run.sh predict --image 图片 --box x,y,宽,高   # 单张图片：69 点坐标和置信度（校准后附体态量及其 95% 范围）
 bash run_metric.sh tune control 0        # 主训练后：体态指标微调的对照组
 bash run_metric.sh tune metric 0.001     # 加体态指标误差的一组
 bash run_metric.sh eval test             # 比较主训练、对照组和指标组的体态量误差
@@ -76,8 +78,10 @@ bash run_metric.sh eval test             # 比较主训练、对照组和指标�
 "/mnt/d/Personal Documents/2026个人项目/本地教师标注/.venv/bin/python" -B -m unittest discover -s tests -v
 ```
 
-共 26 项。`test_flash.py` 12 项，覆盖：热图编码后 DARK 解码的亚像素误差、翻转热图与翻转标签一致、分组损失、模型形状与参数量、位置编码与 MAE 公式一致、MAE 权重加载与形状不符时拒绝、逐层学习率、裁剪矩阵、断点续训的采样顺序、图像中的亮点与变换后的标签位置一致。
+共 33 项。`test_flash.py` 12 项，覆盖：热图编码后 DARK 解码的亚像素误差、翻转热图与翻转标签一致、分组损失、模型形状与参数量、位置编码与 MAE 公式一致、MAE 权重加载与形状不符时拒绝、逐层学习率、裁剪矩阵、断点续训的采样顺序、图像中的亮点与变换后的标签位置一致。
 
 `test_confidence.py` 6 项，在 CPU 上用小模型和合成图片运行，不涉及真实训练。覆盖：评测和置信度两条路径解码出的坐标完全一致；质量头能从特征学到误差；95% 半径在新数据上的覆盖率落在 94%–97%；温度校准能修正过度自信的概率；没有足够参考的点（含 GPA 8 点）不输出置信度；质量训练、校准、评测、预测全流程，以及换了定位权重后拒绝沿用旧的质量头和校准。
 
 `test_posture.py` 8 项：体态量的已知值（含镜像、比例、腿长差、躯干侧移、GPA 中线偏移与弯曲度等新类型）；裁剪的旋转、缩放、平移不改变预测与标签之差；角度的周期处理；缺点或线段过短时不计入；可求导峰值坐标的偏差小于 0.02 个热图像素且有梯度；指标误差在预测等于标签时为 0、偏离时梯度方向正确；对照组与指标组的完整流程、同名不覆盖和各组比较。
+
+`test_measure_confidence.py` 7 项：两点连线角度的抖动范围与解析值一致；点半径变大时身体体态量的范围随之变宽；半径为 0 时范围为 0，缺置信度的点（含 GPA）使相关体态量没有范围；同一种子结果相同；conformal 放大系数在新数据上覆盖 93%–97%；未校准的体态量不给范围；校准、评测、单张预测全流程，以及点校准变了以后拒绝沿用旧的体态量范围。

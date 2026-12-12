@@ -1,0 +1,1034 @@
+{
+ "image": "/mnt/d/Personal Documents/2026个人项目/133点模型测试/数据/COCO-WholeBody/subsets/coco_wholebody_val1000_seed20261109_001/images/000000042102.jpg",
+ "box_xywh": [
+  20.0,
+  7.0,
+  220.0,
+  622.0
+ ],
+ "flip_test": true,
+ "tolerance": "0.05 x box diagonal",
+ "coverage_target": 0.95,
+ "points": [
+  {
+   "index": 0,
+   "id": "C0",
+   "label": "鼻",
+   "x": 125.4140625,
+   "y": 60.5201301574707,
+   "heatmap_peak": 0.974609375,
+   "probability_within_tolerance": 0.9996275901794434,
+   "radius95_px": 5.180514812469482,
+   "expected_error_px": 1.2419203519821167
+  },
+  {
+   "index": 1,
+   "id": "C1",
+   "label": "左眼",
+   "x": 137.09375,
+   "y": 48.4711799621582,
+   "heatmap_peak": 0.935546875,
+   "probability_within_tolerance": 0.9989863038063049,
+   "radius95_px": 5.412338733673096,
+   "expected_error_px": 1.692131757736206
+  },
+  {
+   "index": 2,
+   "id": "C2",
+   "label": "右眼",
+   "x": 112.97265625,
+   "y": 49.6126594543457,
+   "heatmap_peak": 0.947265625,
+   "probability_within_tolerance": 0.9993168115615845,
+   "radius95_px": 4.876590728759766,
+   "expected_error_px": 1.5415323972702026
+  },
+  {
+   "index": 3,
+   "id": "C3",
+   "label": "左耳",
+   "x": 152.328125,
+   "y": 57.53959655761719,
+   "heatmap_peak": 0.96875,
+   "probability_within_tolerance": 0.9992343187332153,
+   "radius95_px": 4.5365190505981445,
+   "expected_error_px": 1.6714893579483032
+  },
+  {
+   "index": 4,
+   "id": "C4",
+   "label": "右耳",
+   "x": 97.484375,
+   "y": 58.30058670043945,
+   "heatmap_peak": 0.978515625,
+   "probability_within_tolerance": 0.9995680451393127,
+   "radius95_px": 4.849920272827148,
+   "expected_error_px": 1.645463466644287
+  },
+  {
+   "index": 5,
+   "id": "C5",
+   "label": "左肩",
+   "x": 186.3515625,
+   "y": 133.82847595214844,
+   "heatmap_peak": 0.966796875,
+   "probability_within_tolerance": 0.9992383718490601,
+   "radius95_px": 13.820699691772461,
+   "expected_error_px": 5.7494378089904785
+  },
+  {
+   "index": 6,
+   "id": "C6",
+   "label": "右肩",
+   "x": 66.25390625,
+   "y": 135.98460388183594,
+   "heatmap_peak": 0.951171875,
+   "probability_within_tolerance": 0.9992129802703857,
+   "radius95_px": 13.9551362991333,
+   "expected_error_px": 5.845796585083008
+  },
+  {
+   "index": 7,
+   "id": "C7",
+   "label": "左肘",
+   "x": 200.5703125,
+   "y": 231.10789489746094,
+   "heatmap_peak": 0.939453125,
+   "probability_within_tolerance": 0.9987854361534119,
+   "radius95_px": 14.755939483642578,
+   "expected_error_px": 5.882534980773926
+  },
+  {
+   "index": 8,
+   "id": "C8",
+   "label": "右肘",
+   "x": 51.52734375,
+   "y": 233.89817810058594,
+   "heatmap_peak": 0.9765625,
+   "probability_within_tolerance": 0.9996079802513123,
+   "radius95_px": 13.387734413146973,
+   "expected_error_px": 5.597219467163086
+  },
+  {
+   "index": 9,
+   "id": "C9",
+   "label": "左腕",
+   "x": 212.50390625,
+   "y": 315.5773620605469,
+   "heatmap_peak": 0.974609375,
+   "probability_within_tolerance": 0.999556839466095,
+   "radius95_px": 11.942398071289062,
+   "expected_error_px": 3.3339385986328125
+  },
+  {
+   "index": 10,
+   "id": "C10",
+   "label": "右腕",
+   "x": 36.419921875,
+   "y": 322.6799011230469,
+   "heatmap_peak": 1.0234375,
+   "probability_within_tolerance": 0.9996445178985596,
+   "radius95_px": 13.119369506835938,
+   "expected_error_px": 3.5701582431793213
+  },
+  {
+   "index": 11,
+   "id": "C11",
+   "label": "左髋",
+   "x": 163.75390625,
+   "y": 317.6066589355469,
+   "heatmap_peak": 0.822265625,
+   "probability_within_tolerance": 0.9926589131355286,
+   "radius95_px": 23.27222442626953,
+   "expected_error_px": 11.367109298706055
+  },
+  {
+   "index": 12,
+   "id": "C12",
+   "label": "右髋",
+   "x": 87.328125,
+   "y": 318.8749694824219,
+   "heatmap_peak": 0.8125,
+   "probability_within_tolerance": 0.9898267984390259,
+   "radius95_px": 24.044937133789062,
+   "expected_error_px": 12.08446216583252
+  },
+  {
+   "index": 13,
+   "id": "C13",
+   "label": "左膝",
+   "x": 175.94140625,
+   "y": 450.779296875,
+   "heatmap_peak": 0.939453125,
+   "probability_within_tolerance": 0.9982178807258606,
+   "radius95_px": 15.841617584228516,
+   "expected_error_px": 6.102506160736084
+  },
+  {
+   "index": 14,
+   "id": "C14",
+   "label": "右膝",
+   "x": 94.818359375,
+   "y": 447.4816589355469,
+   "heatmap_peak": 0.978515625,
+   "probability_within_tolerance": 0.9984216690063477,
+   "radius95_px": 15.264191627502441,
+   "expected_error_px": 6.087548732757568
+  },
+  {
+   "index": 15,
+   "id": "C15",
+   "label": "左踝",
+   "x": 194.984375,
+   "y": 556.8099975585938,
+   "heatmap_peak": 0.884765625,
+   "probability_within_tolerance": 0.9962220191955566,
+   "radius95_px": 14.868021011352539,
+   "expected_error_px": 3.9511382579803467
+  },
+  {
+   "index": 16,
+   "id": "C16",
+   "label": "右踝",
+   "x": 103.83203125,
+   "y": 565.94189453125,
+   "heatmap_peak": 0.935546875,
+   "probability_within_tolerance": 0.9986990690231323,
+   "radius95_px": 12.762423515319824,
+   "expected_error_px": 3.0218234062194824
+  },
+  {
+   "index": 17,
+   "id": "W17",
+   "label": "左大脚趾",
+   "x": 219.61328125,
+   "y": 608.5570678710938,
+   "heatmap_peak": 0.919921875,
+   "probability_within_tolerance": 0.9659284949302673,
+   "radius95_px": 21.512340545654297,
+   "expected_error_px": 6.7441301345825195
+  },
+  {
+   "index": 18,
+   "id": "W18",
+   "label": "左小脚趾",
+   "x": 231.546875,
+   "y": 597.3959350585938,
+   "heatmap_peak": 0.9453125,
+   "probability_within_tolerance": 0.9749736785888672,
+   "radius95_px": 20.903404235839844,
+   "expected_error_px": 7.770867824554443
+  },
+  {
+   "index": 19,
+   "id": "W19",
+   "label": "左足跟",
+   "x": 185.3359375,
+   "y": 568.9857788085938,
+   "heatmap_peak": 0.978515625,
+   "probability_within_tolerance": 0.9944342970848083,
+   "radius95_px": 13.656092643737793,
+   "expected_error_px": 3.783318519592285
+  },
+  {
+   "index": 20,
+   "id": "W20",
+   "label": "右大脚趾",
+   "x": 92.9140625,
+   "y": 619.2109375,
+   "heatmap_peak": 0.95703125,
+   "probability_within_tolerance": 0.9757674336433411,
+   "radius95_px": 16.580188751220703,
+   "expected_error_px": 7.631499767303467
+  },
+  {
+   "index": 21,
+   "id": "W21",
+   "label": "右小脚趾",
+   "x": 76.029296875,
+   "y": 611.09375,
+   "heatmap_peak": 0.904296875,
+   "probability_within_tolerance": 0.9683462381362915,
+   "radius95_px": 16.560850143432617,
+   "expected_error_px": 7.720755577087402
+  },
+  {
+   "index": 22,
+   "id": "W22",
+   "label": "右足跟",
+   "x": 112.97265625,
+   "y": 577.6103515625,
+   "heatmap_peak": 0.955078125,
+   "probability_within_tolerance": 0.9943195581436157,
+   "radius95_px": 14.434839248657227,
+   "expected_error_px": 3.4905197620391846
+  },
+  {
+   "index": 23,
+   "id": "F0",
+   "label": "下颌外形 F0",
+   "x": 98.119140625,
+   "y": 50.2468147277832,
+   "heatmap_peak": 1.001953125,
+   "probability_within_tolerance": 0.9995762705802917,
+   "radius95_px": 3.6055219173431396,
+   "expected_error_px": 1.1280540227890015
+  },
+  {
+   "index": 24,
+   "id": "F4",
+   "label": "下颌外形 F4",
+   "x": 104.0859375,
+   "y": 78.40330505371094,
+   "heatmap_peak": 0.953125,
+   "probability_within_tolerance": 0.9994251728057861,
+   "radius95_px": 4.201749324798584,
+   "expected_error_px": 1.2801942825317383
+  },
+  {
+   "index": 25,
+   "id": "F8",
+   "label": "下颌外形 F8",
+   "x": 126.17578125,
+   "y": 93.74986267089844,
+   "heatmap_peak": 0.94921875,
+   "probability_within_tolerance": 0.999464213848114,
+   "radius95_px": 5.5238237380981445,
+   "expected_error_px": 2.347910165786743
+  },
+  {
+   "index": 26,
+   "id": "F12",
+   "label": "下颌外形 F12",
+   "x": 146.7421875,
+   "y": 77.13499450683594,
+   "heatmap_peak": 0.93359375,
+   "probability_within_tolerance": 0.9990342855453491,
+   "radius95_px": 4.3118486404418945,
+   "expected_error_px": 1.439136266708374
+  },
+  {
+   "index": 27,
+   "id": "F16",
+   "label": "下颌外形 F16",
+   "x": 151.05859375,
+   "y": 48.97850036621094,
+   "heatmap_peak": 0.9453125,
+   "probability_within_tolerance": 0.9989544153213501,
+   "radius95_px": 4.779730319976807,
+   "expected_error_px": 1.528650164604187
+  },
+  {
+   "index": 28,
+   "id": "F17",
+   "label": "眉 F17",
+   "x": 103.83203125,
+   "y": 45.61748123168945,
+   "heatmap_peak": 0.970703125,
+   "probability_within_tolerance": 0.9978176355361938,
+   "radius95_px": 4.68201208114624,
+   "expected_error_px": 1.5302679538726807
+  },
+  {
+   "index": 29,
+   "id": "F21",
+   "label": "眉 F21",
+   "x": 119.06640625,
+   "y": 43.3979377746582,
+   "heatmap_peak": 0.98828125,
+   "probability_within_tolerance": 0.9982010126113892,
+   "radius95_px": 4.1130146980285645,
+   "expected_error_px": 1.151235580444336
+  },
+  {
+   "index": 30,
+   "id": "F22",
+   "label": "眉 F22",
+   "x": 130.23828125,
+   "y": 42.95402908325195,
+   "heatmap_peak": 0.974609375,
+   "probability_within_tolerance": 0.9996269941329956,
+   "radius95_px": 3.9757227897644043,
+   "expected_error_px": 1.2000079154968262
+  },
+  {
+   "index": 31,
+   "id": "F26",
+   "label": "眉 F26",
+   "x": 145.7265625,
+   "y": 43.77842712402344,
+   "heatmap_peak": 0.970703125,
+   "probability_within_tolerance": 0.9980606436729431,
+   "radius95_px": 5.437010765075684,
+   "expected_error_px": 1.8732222318649292
+  },
+  {
+   "index": 32,
+   "id": "F27",
+   "label": "鼻 F27",
+   "x": 124.65234375,
+   "y": 49.2321662902832,
+   "heatmap_peak": 0.97265625,
+   "probability_within_tolerance": 0.9995786547660828,
+   "radius95_px": 2.8458378314971924,
+   "expected_error_px": 0.7966083884239197
+  },
+  {
+   "index": 33,
+   "id": "F28",
+   "label": "鼻 F28",
+   "x": 124.90625,
+   "y": 53.35417556762695,
+   "heatmap_peak": 0.98046875,
+   "probability_within_tolerance": 0.9997585415840149,
+   "radius95_px": 2.991793155670166,
+   "expected_error_px": 0.7608299255371094
+  },
+  {
+   "index": 34,
+   "id": "F29",
+   "label": "鼻 F29",
+   "x": 125.16015625,
+   "y": 57.41276931762695,
+   "heatmap_peak": 0.97265625,
+   "probability_within_tolerance": 0.9998706579208374,
+   "radius95_px": 2.9984426498413086,
+   "expected_error_px": 0.6883829832077026
+  },
+  {
+   "index": 35,
+   "id": "F30",
+   "label": "鼻 F30",
+   "x": 125.4140625,
+   "y": 61.7884407043457,
+   "heatmap_peak": 0.96875,
+   "probability_within_tolerance": 0.9998897314071655,
+   "radius95_px": 3.500852584838867,
+   "expected_error_px": 0.7865340709686279
+  },
+  {
+   "index": 36,
+   "id": "F31",
+   "label": "鼻 F31",
+   "x": 120.08203125,
+   "y": 66.10069274902344,
+   "heatmap_peak": 0.962890625,
+   "probability_within_tolerance": 0.9996784925460815,
+   "radius95_px": 3.3114137649536133,
+   "expected_error_px": 0.8282766938209534
+  },
+  {
+   "index": 37,
+   "id": "F32",
+   "label": "鼻 F32",
+   "x": 122.875,
+   "y": 66.60801696777344,
+   "heatmap_peak": 0.970703125,
+   "probability_within_tolerance": 0.9996719360351562,
+   "radius95_px": 3.1822397708892822,
+   "expected_error_px": 0.8521052002906799
+  },
+  {
+   "index": 38,
+   "id": "F33",
+   "label": "鼻 F33",
+   "x": 125.66796875,
+   "y": 66.73484802246094,
+   "heatmap_peak": 0.978515625,
+   "probability_within_tolerance": 0.9996310472488403,
+   "radius95_px": 3.594003438949585,
+   "expected_error_px": 1.0396283864974976
+  },
+  {
+   "index": 39,
+   "id": "F34",
+   "label": "鼻 F34",
+   "x": 128.4609375,
+   "y": 66.35435485839844,
+   "heatmap_peak": 0.9609375,
+   "probability_within_tolerance": 0.9997169375419617,
+   "radius95_px": 3.372013568878174,
+   "expected_error_px": 0.9270695447921753
+  },
+  {
+   "index": 40,
+   "id": "F35",
+   "label": "鼻 F35",
+   "x": 131.0,
+   "y": 65.72019958496094,
+   "heatmap_peak": 0.935546875,
+   "probability_within_tolerance": 0.9997958540916443,
+   "radius95_px": 3.3787736892700195,
+   "expected_error_px": 0.9043508172035217
+  },
+  {
+   "index": 41,
+   "id": "F36",
+   "label": "眼轮廓 F36",
+   "x": 107.640625,
+   "y": 50.43706130981445,
+   "heatmap_peak": 0.974609375,
+   "probability_within_tolerance": 0.9983348250389099,
+   "radius95_px": 4.115760803222656,
+   "expected_error_px": 1.2234971523284912
+  },
+  {
+   "index": 42,
+   "id": "F37",
+   "label": "眼轮廓 F37",
+   "x": 110.94140625,
+   "y": 48.9785041809082,
+   "heatmap_peak": 0.9609375,
+   "probability_within_tolerance": 0.998498797416687,
+   "radius95_px": 4.010908603668213,
+   "expected_error_px": 1.3284144401550293
+  },
+  {
+   "index": 43,
+   "id": "F38",
+   "label": "眼轮廓 F38",
+   "x": 114.75,
+   "y": 48.5980110168457,
+   "heatmap_peak": 0.9609375,
+   "probability_within_tolerance": 0.9986855387687683,
+   "radius95_px": 3.8659980297088623,
+   "expected_error_px": 1.2493517398834229
+  },
+  {
+   "index": 44,
+   "id": "F39",
+   "label": "眼轮廓 F39",
+   "x": 118.05078125,
+   "y": 49.80290603637695,
+   "heatmap_peak": 0.984375,
+   "probability_within_tolerance": 0.9994656443595886,
+   "radius95_px": 3.1442999839782715,
+   "expected_error_px": 0.9046357870101929
+  },
+  {
+   "index": 45,
+   "id": "F40",
+   "label": "眼轮廓 F40",
+   "x": 114.75,
+   "y": 50.7541389465332,
+   "heatmap_peak": 0.970703125,
+   "probability_within_tolerance": 0.9990767240524292,
+   "radius95_px": 3.0896706581115723,
+   "expected_error_px": 0.9100908637046814
+  },
+  {
+   "index": 46,
+   "id": "F41",
+   "label": "眼轮廓 F41",
+   "x": 111.1953125,
+   "y": 51.0078010559082,
+   "heatmap_peak": 0.9765625,
+   "probability_within_tolerance": 0.9988049268722534,
+   "radius95_px": 3.6243855953216553,
+   "expected_error_px": 1.0368516445159912
+  },
+  {
+   "index": 47,
+   "id": "F42",
+   "label": "眼轮廓 F42",
+   "x": 131.25390625,
+   "y": 49.16875076293945,
+   "heatmap_peak": 0.962890625,
+   "probability_within_tolerance": 0.9995750784873962,
+   "radius95_px": 3.0172524452209473,
+   "expected_error_px": 0.9559205770492554
+  },
+  {
+   "index": 48,
+   "id": "F43",
+   "label": "眼轮廓 F43",
+   "x": 134.80859375,
+   "y": 47.64677810668945,
+   "heatmap_peak": 0.9609375,
+   "probability_within_tolerance": 0.9994274377822876,
+   "radius95_px": 3.792531728744507,
+   "expected_error_px": 1.236125111579895
+  },
+  {
+   "index": 49,
+   "id": "F44",
+   "label": "眼轮廓 F44",
+   "x": 138.6171875,
+   "y": 47.7101936340332,
+   "heatmap_peak": 0.93359375,
+   "probability_within_tolerance": 0.9990781545639038,
+   "radius95_px": 3.9749786853790283,
+   "expected_error_px": 1.3595209121704102
+  },
+  {
+   "index": 50,
+   "id": "F45",
+   "label": "眼轮廓 F45",
+   "x": 142.171875,
+   "y": 49.04191589355469,
+   "heatmap_peak": 0.953125,
+   "probability_within_tolerance": 0.9987645149230957,
+   "radius95_px": 4.082558631896973,
+   "expected_error_px": 1.3829938173294067
+  },
+  {
+   "index": 51,
+   "id": "F46",
+   "label": "眼轮廓 F46",
+   "x": 138.6171875,
+   "y": 49.8663215637207,
+   "heatmap_peak": 0.9375,
+   "probability_within_tolerance": 0.9991016387939453,
+   "radius95_px": 3.7001755237579346,
+   "expected_error_px": 1.2122986316680908
+  },
+  {
+   "index": 52,
+   "id": "F47",
+   "label": "眼轮廓 F47",
+   "x": 134.80859375,
+   "y": 49.8663215637207,
+   "heatmap_peak": 0.96875,
+   "probability_within_tolerance": 0.9995154142379761,
+   "radius95_px": 3.192072868347168,
+   "expected_error_px": 1.0273230075836182
+  },
+  {
+   "index": 53,
+   "id": "F48",
+   "label": "外唇 F48",
+   "x": 115.2578125,
+   "y": 74.97886657714844,
+   "heatmap_peak": 0.966796875,
+   "probability_within_tolerance": 0.9996742010116577,
+   "radius95_px": 4.186630725860596,
+   "expected_error_px": 1.2762964963912964
+  },
+  {
+   "index": 54,
+   "id": "F51",
+   "label": "外唇 F51",
+   "x": 125.921875,
+   "y": 72.18858337402344,
+   "heatmap_peak": 0.958984375,
+   "probability_within_tolerance": 0.9996951818466187,
+   "radius95_px": 4.022974491119385,
+   "expected_error_px": 1.1547821760177612
+  },
+  {
+   "index": 55,
+   "id": "F54",
+   "label": "外唇 F54",
+   "x": 135.82421875,
+   "y": 74.09104919433594,
+   "heatmap_peak": 0.96484375,
+   "probability_within_tolerance": 0.9996101260185242,
+   "radius95_px": 3.6704580783843994,
+   "expected_error_px": 1.1948423385620117
+  },
+  {
+   "index": 56,
+   "id": "F57",
+   "label": "外唇 F57",
+   "x": 126.17578125,
+   "y": 79.41795349121094,
+   "heatmap_peak": 0.955078125,
+   "probability_within_tolerance": 0.9997640252113342,
+   "radius95_px": 3.947115659713745,
+   "expected_error_px": 1.2269351482391357
+  },
+  {
+   "index": 57,
+   "id": "F60",
+   "label": "内唇 F60",
+   "x": 116.2734375,
+   "y": 74.97886657714844,
+   "heatmap_peak": 0.97265625,
+   "probability_within_tolerance": 0.9996645450592041,
+   "radius95_px": 3.916912794113159,
+   "expected_error_px": 1.125964641571045
+  },
+  {
+   "index": 58,
+   "id": "F62",
+   "label": "内唇 F62",
+   "x": 125.921875,
+   "y": 73.83738708496094,
+   "heatmap_peak": 0.962890625,
+   "probability_within_tolerance": 0.9996755123138428,
+   "radius95_px": 4.003780841827393,
+   "expected_error_px": 1.2075732946395874
+  },
+  {
+   "index": 59,
+   "id": "F64",
+   "label": "内唇 F64",
+   "x": 135.0625,
+   "y": 74.21788024902344,
+   "heatmap_peak": 0.970703125,
+   "probability_within_tolerance": 0.9996975660324097,
+   "radius95_px": 3.4255692958831787,
+   "expected_error_px": 1.0630701780319214
+  },
+  {
+   "index": 60,
+   "id": "F66",
+   "label": "内唇 F66",
+   "x": 125.921875,
+   "y": 76.37400817871094,
+   "heatmap_peak": 0.984375,
+   "probability_within_tolerance": 0.9997554421424866,
+   "radius95_px": 4.1080145835876465,
+   "expected_error_px": 1.2423269748687744
+  },
+  {
+   "index": 61,
+   "id": "G0",
+   "label": "骨盆中心节点",
+   "x": 124.65234375,
+   "y": 306.4455261230469,
+   "heatmap_peak": 0.97265625,
+   "probability_within_tolerance": null,
+   "radius95_px": null,
+   "expected_error_px": null
+  },
+  {
+   "index": 62,
+   "id": "G1",
+   "label": "躯干节点0",
+   "x": 123.63671875,
+   "y": 280.3183288574219,
+   "heatmap_peak": 1.0078125,
+   "probability_within_tolerance": null,
+   "radius95_px": null,
+   "expected_error_px": null
+  },
+  {
+   "index": 63,
+   "id": "G2",
+   "label": "躯干节点1",
+   "x": 123.3828125,
+   "y": 250.63987731933594,
+   "heatmap_peak": 1.005859375,
+   "probability_within_tolerance": null,
+   "radius95_px": null,
+   "expected_error_px": null
+  },
+  {
+   "index": 64,
+   "id": "G3",
+   "label": "躯干节点2",
+   "x": 123.12890625,
+   "y": 220.70774841308594,
+   "heatmap_peak": 0.98828125,
+   "probability_within_tolerance": null,
+   "radius95_px": null,
+   "expected_error_px": null
+  },
+  {
+   "index": 65,
+   "id": "G4",
+   "label": "躯干节点3",
+   "x": 123.63671875,
+   "y": 191.28294372558594,
+   "heatmap_peak": 0.998046875,
+   "probability_within_tolerance": null,
+   "radius95_px": null,
+   "expected_error_px": null
+  },
+  {
+   "index": 66,
+   "id": "G5",
+   "label": "颈部骨架节点",
+   "x": 125.66796875,
+   "y": 108.96958923339844,
+   "heatmap_peak": 1.00390625,
+   "probability_within_tolerance": null,
+   "radius95_px": null,
+   "expected_error_px": null
+  },
+  {
+   "index": 67,
+   "id": "G6",
+   "label": "头部骨架节点",
+   "x": 125.4140625,
+   "y": 64.83238220214844,
+   "heatmap_peak": 0.966796875,
+   "probability_within_tolerance": null,
+   "radius95_px": null,
+   "expected_error_px": null
+  },
+  {
+   "index": 68,
+   "id": "G7",
+   "label": "头顶骨架节点",
+   "x": 124.14453125,
+   "y": 14.163379669189453,
+   "heatmap_peak": 0.970703125,
+   "probability_within_tolerance": null,
+   "radius95_px": null,
+   "expected_error_px": null
+  }
+ ],
+ "measures": [
+  {
+   "measure": "eye_line",
+   "group": "face",
+   "unit": "deg",
+   "value": -2.3136287311226975,
+   "halfwidth95": 5.8542734178640305
+  },
+  {
+   "measure": "mouth_line",
+   "group": "face",
+   "unit": "deg",
+   "value": -2.471828377636005,
+   "halfwidth95": 6.2615661211837965
+  },
+  {
+   "measure": "mouth_vs_eye_line",
+   "group": "face",
+   "unit": "deg",
+   "value": -0.15819964651330265,
+   "halfwidth95": 5.773852662454005
+  },
+  {
+   "measure": "eye_width_ratio",
+   "group": "face",
+   "unit": "ratio",
+   "value": null,
+   "halfwidth95": null
+  },
+  {
+   "measure": "brow_eye_height_diff",
+   "group": "face",
+   "unit": "ratio",
+   "value": -0.00041340249686459466,
+   "halfwidth95": 0.03686148074420818
+  },
+  {
+   "measure": "nose_offset",
+   "group": "face",
+   "unit": "ratio",
+   "value": 0.0006073243795365139,
+   "halfwidth95": 0.08423758166987252
+  },
+  {
+   "measure": "chin_offset",
+   "group": "face",
+   "unit": "ratio",
+   "value": -0.014704497756346621,
+   "halfwidth95": 0.1437116826447517
+  },
+  {
+   "measure": "jaw_mirror_diff",
+   "group": "face",
+   "unit": "ratio",
+   "value": 0.034709291746590744,
+   "halfwidth95": 0.2008556340711396
+  },
+  {
+   "measure": "nose_width_balance",
+   "group": "face",
+   "unit": "ratio",
+   "value": null,
+   "halfwidth95": null
+  },
+  {
+   "measure": "shoulder_line",
+   "group": "trunk",
+   "unit": "deg",
+   "value": 178.9714723476869,
+   "halfwidth95": 4.997725644455554
+  },
+  {
+   "measure": "shoulder_vs_hip_line",
+   "group": "trunk",
+   "unit": "deg",
+   "value": -0.07777294301554712,
+   "halfwidth95": 10.542050277336582
+  },
+  {
+   "measure": "trunk_axis",
+   "group": "trunk",
+   "unit": "deg",
+   "value": -89.76194839403338,
+   "halfwidth95": 3.657049944452519
+  },
+  {
+   "measure": "trunk_shift",
+   "group": "trunk",
+   "unit": "ratio",
+   "value": -0.020747095677998605,
+   "halfwidth95": 0.15293959753695854
+  },
+  {
+   "measure": "head_offset",
+   "group": "trunk",
+   "unit": "ratio",
+   "value": -0.0014834139438474666,
+   "halfwidth95": 0.06471166833645192
+  },
+  {
+   "measure": "head_over_pelvis",
+   "group": "trunk",
+   "unit": "ratio",
+   "value": -0.021594712103613717,
+   "halfwidth95": 0.22344354669945876
+  },
+  {
+   "measure": "ear_shoulder_left",
+   "group": "trunk",
+   "unit": "deg",
+   "value": -114.03599273006934,
+   "halfwidth95": 7.115388729781764
+  },
+  {
+   "measure": "ear_shoulder_right",
+   "group": "trunk",
+   "unit": "deg",
+   "value": -68.09892437100422,
+   "halfwidth95": 7.905051317098526
+  },
+  {
+   "measure": "gpa_trunk_axis",
+   "group": "trunk",
+   "unit": "deg",
+   "value": -89.70532858875498,
+   "halfwidth95": null
+  },
+  {
+   "measure": "gpa_head_vs_upper_trunk",
+   "group": "trunk",
+   "unit": "deg",
+   "value": 2.848870782683829,
+   "halfwidth95": null
+  },
+  {
+   "measure": "gpa_trunk_bend",
+   "group": "trunk",
+   "unit": "deg",
+   "value": 2.7168090686877067,
+   "halfwidth95": null
+  },
+  {
+   "measure": "gpa_midline_offset",
+   "group": "trunk",
+   "unit": "ratio",
+   "value": -0.007948655559540623,
+   "halfwidth95": null
+  },
+  {
+   "measure": "gpa_midline_max_offset",
+   "group": "trunk",
+   "unit": "ratio",
+   "value": 0.009947225367583976,
+   "halfwidth95": null
+  },
+  {
+   "measure": "gpa_polyline_bend",
+   "group": "trunk",
+   "unit": "ratio",
+   "value": 0.0002467310785958521,
+   "halfwidth95": null
+  },
+  {
+   "measure": "hip_line",
+   "group": "hip_leg",
+   "unit": "deg",
+   "value": 179.04924529070243,
+   "halfwidth95": 8.9959330973783
+  },
+  {
+   "measure": "knee_left",
+   "group": "hip_leg",
+   "unit": "deg",
+   "value": 175.04724924940663,
+   "halfwidth95": 8.53723304198377
+  },
+  {
+   "measure": "knee_right",
+   "group": "hip_leg",
+   "unit": "deg",
+   "value": 178.9819543332245,
+   "halfwidth95": 8.820507684202402
+  },
+  {
+   "measure": "knee_offset_left",
+   "group": "hip_leg",
+   "unit": "ratio",
+   "value": 0.021372688038120837,
+   "halfwidth95": 0.0349327716868738
+  },
+  {
+   "measure": "knee_offset_right",
+   "group": "hip_leg",
+   "unit": "ratio",
+   "value": 0.004434902308984143,
+   "halfwidth95": 0.03758586944607447
+  },
+  {
+   "measure": "knee_ankle_distance_ratio",
+   "group": "hip_leg",
+   "unit": "ratio",
+   "value": 0.8862706749327749,
+   "halfwidth95": 0.16957999332317733
+  },
+  {
+   "measure": "leg_length_diff",
+   "group": "hip_leg",
+   "unit": "ratio",
+   "value": -0.025234801518184066,
+   "halfwidth95": 0.0747904559993905
+  },
+  {
+   "measure": "trunk_thigh_left",
+   "group": "hip_leg",
+   "unit": "deg",
+   "value": 167.76106184208763,
+   "halfwidth95": 8.07713876353948
+  },
+  {
+   "measure": "trunk_thigh_right",
+   "group": "hip_leg",
+   "unit": "deg",
+   "value": 176.7600928338455,
+   "halfwidth95": 10.536594166032755
+  },
+  {
+   "measure": "shank_foot_left",
+   "group": "foot",
+   "unit": "deg",
+   "value": 149.28201324029894,
+   "halfwidth95": 14.677759749213633
+  },
+  {
+   "measure": "shank_foot_right",
+   "group": "foot",
+   "unit": "deg",
+   "value": 149.90671900024807,
+   "halfwidth95": 12.71616926446552
+  },
+  {
+   "measure": "heel_stance_ratio",
+   "group": "foot",
+   "unit": "ratio",
+   "value": 0.9534137807375066,
+   "halfwidth95": 0.3472750325170599
+  },
+  {
+   "measure": "elbow_left",
+   "group": "arm",
+   "unit": "deg",
+   "value": 179.72566260049973,
+   "halfwidth95": 13.233652444741496
+  },
+  {
+   "measure": "elbow_right",
+   "group": "arm",
+   "unit": "deg",
+   "value": 178.89622677666117,
+   "halfwidth95": 10.120312475377833
+  }
+ ]
+}

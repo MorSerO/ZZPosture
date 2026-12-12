@@ -14,6 +14,7 @@
   metric-eval [--role val|test]   posture-measure errors of the main best weights and every fine-tuning run
   measure-calibrate     95% ranges of the posture measures from the point radii (calibration_prob)
   measure-eval [--role val|test]  coverage and width of those ranges against a constant-width range
+  measure-compare       posture-measure errors of Flash (main and metric-tune runs) vs the teachers on the 133-point test set
 """
 from __future__ import annotations
 import argparse, json, sys, time
@@ -25,7 +26,7 @@ from .common import load_config, read_json, resolve, workspace, write_json
 
 def main(argv=None):
     p = argparse.ArgumentParser(prog='flash')
-    p.add_argument('command', choices=['build-data', 'bench', 'train', 'resume', 'stop', 'eval', 'compare', 'quality', 'calibrate', 'predict', 'metric-tune', 'metric-eval', 'measure-calibrate', 'measure-eval'])
+    p.add_argument('command', choices=['build-data', 'bench', 'train', 'resume', 'stop', 'eval', 'compare', 'quality', 'calibrate', 'predict', 'metric-tune', 'metric-eval', 'measure-calibrate', 'measure-eval', 'measure-compare'])
     p.add_argument('--config'); p.add_argument('--role', default='val'); p.add_argument('--weights')
     p.add_argument('--no-flip', action='store_true'); p.add_argument('--steps', type=int, default=40)
     p.add_argument('--batch-size', type=int); p.add_argument('--checkpointing', action='store_true')
@@ -88,6 +89,17 @@ def main(argv=None):
             print(f"\n{'overall measure score':<40}" + ''.join(f"{table[n]['measure_score']:>16.3f}" for n in names))
             print(f"{'PCK@0.05 all points':<40}" + ''.join(f"{table[n]['pck05']:>16.2f}" for n in names))
             print('Saved', out)
+    elif a.command == 'measure-compare':
+        from . import measure_compare
+        from .train import device_for
+        result = measure_compare.compare(config, device_for(config))
+        out = workspace(config) / 'reports' / 'measure_compare_test133.json'
+        write_json(out, result)
+        groups = ['all', 'face', 'trunk', 'hip_leg', 'foot', 'arm']
+        print(f"{'model (score: capped MAE/unit, lower=better)':<34}" + ''.join(f'{g:>10}' for g in groups))
+        for name, s in sorted(result['scores'].items(), key=lambda kv: kv[1].get('all', kv[1].get('trunk', 9))):
+            print(f'{name:<34}' + ''.join(f"{s[g]:>10.3f}" if g in s else f"{'-':>10}" for g in groups))
+        print('Saved', out)
     elif a.command in ('measure-calibrate', 'measure-eval'):
         from . import measure_confidence
         from .train import device_for

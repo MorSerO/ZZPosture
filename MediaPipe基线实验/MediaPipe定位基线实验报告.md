@@ -137,7 +137,7 @@ python make_report.py
 
 ## 八、已知限制（老实说）
 
-1. **只跑了 `full` 一个模型档**。MediaPipe 还有 `lite`/`heavy`，本批未跑；三者精度/速度差异未测。
+1. **三档已全部跑完**（见附录 A）：精度随档位上升（lite 75.47% → full 77.99% → heavy 83.19%，crop 口径），但身体匹配率三档持平在 55%–57%，覆盖率不随模型变大而改善。三档计时都出自本机 CPU，未与教师同条件比较。
 2. **没有测速度**。`full` 模式 0.036 秒/张、`crop` 模式 0.1 秒/张，但这是本机 CPU(XNNPACK) 且含读图，**不能**与既有报告的纯模型延迟（ms/人体）混排。
 3. **点定义仍有系统性差异**：MediaPipe 的 eye/ear/shoulder 是它自己的 landmark 定义，与 COCO 标注规范接近但不保证完全一致；本报告已用名义映射，未做定义核对。
 4. **只有 7 点，不是 69 点**：面部细节、足部、手部未评估。
@@ -150,3 +150,42 @@ python make_report.py
 2. **不要用 MediaPipe 的可用率换指标数**：它在“能否对该人体给出可用测量”这一层只有 35%–57% 覆盖，这正是正姿“逐指标可用性/重拍”设计要解决的问题。
 3. **若要写进论文**，需在 tmy 机器上补：lite/heavy 两档、与 4 个既有前端的同清单同预处理对照、以及完整流程的端到端延迟与可用率。
 
+---
+
+## 附录 A：三档模型对比（lite / full / heavy）
+
+MediaPipe Pose Landmarker 提供 lite / full / heavy 三档。三档都按本报告同一协议跑完（同一 1,000 张图、同一 2,833 个人体、同一 PCK 口径）。
+
+| 档位 | 模型大小 | crop PCK@0.05 | crop PCK@0.10 | crop 匹配率 | full PCK@0.05 | full PCK@0.05（全体） | full 匹配率 | crop 秒/张 | full 秒/张 |
+|---|---|---|---|---|---|---|---|---|---|
+| lite | 5.5 MB | 75.47% | 85.69% | 57.04% | 72.11% | 30.54% | 36.60% | 0.147 | 0.044 |
+| full | 9.0 MB | 77.99% | 86.72% | 57.36% | 77.67% | 31.82% | 35.09% | 0.100 | 0.036 |
+| **heavy** | 29.2 MB | **83.19%** | **89.77%** | 54.78% | **79.81%** | **34.15%** | 37.06% | 0.457 | 0.121 |
+
+（计时为本机 CPU(XNNPACK) 含读图，**不能**与既有报告的纯模型延迟混排。）
+
+### 三个结论
+
+1. **精度随档位单调上升**：crop 口径上 heavy 比 full 高 5.20 个百分点，full 比 lite 高 2.52；两肩从 67.7%（lite）→ 70.5%（full）→ 75.7%（heavy）。
+2. **代价是时间**：heavy 单张耗时是 full 的 4.6 倍（crop）和 3.4 倍（full），而精度只多约 5 个百分点。
+3. **覆盖率不随模型变大而改善**：三档的身体匹配率都落在 **54.8%–57.4%**（crop）和 **35.1%–37.1%**（full），几乎持平。也就是说"只有约一半人能被匹配上"不是模型容量问题，而是 MediaPipe 的人体检测与"人体框怎么算"这条结构性约定造成的（见第五节：其 landmark 框与 COCO GT 框 IoU 中位数约 0.38）。
+
+**对项目的含义**：换更大的 MediaPipe 档位能买到点位精度，但买不到"可用覆盖"。要解决覆盖，只能靠自己的检测/框约定与逐指标可用性判断，也就是本项目"逐指标可评估 + 重拍引导"的设计方向，而不是换一个通用工具。
+
+### 复现
+
+```bash
+# 下载三档模型
+for t in lite full heavy; do
+  curl -sSLo models/pose_landmarker_$t.task \
+    https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_$t/float16/latest/pose_landmarker_$t.task
+done
+
+# 每档跑 crop（IoU>=0.3）与 full 两种口径
+for t in lite full heavy; do
+  python run_mediapipe.py --images data/val2017 --annotations data/person_keypoints_val2017.json \
+    --model models/pose_landmarker_$t.task --out out/${t}_crop --mode crop --iou 0.3
+  python run_mediapipe.py --images data/val2017 --annotations data/person_keypoints_val2017.json \
+    --model models/pose_landmarker_$t.task --out out/${t}_full --mode full --iou 0
+done
+```

@@ -13,6 +13,9 @@
 | `crop_iou03_per_image.csv` | 主口径逐图逐人逐点明细 |
 | `crop_iou0_summary.csv` / `.json` / `_per_image.csv` | 不筛框口径，用于 IoU 分层与覆盖分析 |
 | `full_iou0_summary.csv` / `.json` / `_per_image.csv` | 整图 + MediaPipe 自带检测（完整流程口径） |
+| `lite_crop_summary.*` / `lite_full_summary.*` | lite 档，crop（IoU≥0.3）与整图两种口径 |
+| `heavy_crop_summary.*` / `heavy_full_summary.*` | heavy 档，crop（IoU≥0.3）与整图两种口径 |
+| `tiers.json` | 三档 × 两口径的汇总（PCK、匹配率、秒/张、模型 SHA-256 前 12 位），由上面的 summary 派生 |
 
 ## 列定义
 

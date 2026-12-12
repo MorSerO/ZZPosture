@@ -1,0 +1,68 @@
+[
+  {
+    "tier": "lite",
+    "mode": "crop",
+    "pck05": 0.7547,
+    "pck10": 0.8569,
+    "pck05all": 0.4916,
+    "recall": 0.5704,
+    "sec": 0.147,
+    "sh": 0.6770499999999999,
+    "sha": "59929e1d1ee9"
+  },
+  {
+    "tier": "full",
+    "mode": "crop",
+    "pck05": 0.7799,
+    "pck10": 0.8672,
+    "pck05all": 0.5087,
+    "recall": 0.5736,
+    "sec": 0.1,
+    "sh": 0.7053,
+    "sha": "4eaa5eb7a983"
+  },
+  {
+    "tier": "heavy",
+    "mode": "crop",
+    "pck05": 0.8319,
+    "pck10": 0.8977,
+    "pck05all": 0.5222,
+    "recall": 0.5478,
+    "sec": 0.457,
+    "sh": 0.75715,
+    "sha": "64437af838a6"
+  },
+  {
+    "tier": "lite",
+    "mode": "full",
+    "pck05": 0.7211,
+    "pck10": 0.8314,
+    "pck05all": 0.3054,
+    "recall": 0.366,
+    "sec": 0.044,
+    "sh": 0.63335,
+    "sha": "59929e1d1ee9"
+  },
+  {
+    "tier": "full",
+    "mode": "full",
+    "pck05": 0.7767,
+    "pck10": 0.8597,
+    "pck05all": 0.3182,
+    "recall": 0.3509,
+    "sec": 0.036,
+    "sh": 0.68765,
+    "sha": "4eaa5eb7a983"
+  },
+  {
+    "tier": "heavy",
+    "mode": "full",
+    "pck05": 0.7981,
+    "pck10": 0.8606,
+    "pck05all": 0.3415,
+    "recall": 0.3706,
+    "sec": 0.121,
+    "sh": 0.7156,
+    "sha": "64437af838a6"
+  }
+]

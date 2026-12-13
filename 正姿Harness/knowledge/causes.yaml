@@ -1,0 +1,20 @@
+# 测量不准的原因。look：在照片里找什么。basis：measured 本项目实测；geometry 由几何关系推出；experience 经验，未在本项目验证。
+occluded_by_object: {name: 被东西挡住, look: 桌子、椅背、包、手机、别人或家具确实盖在这个部位前面；只是在旁边、后面或下面不算, effect: 模型只能按身体其他部分猜位置，误差可能很大, fix: 移开遮挡物再拍, basis: experience}
+occluded_by_body: {name: 被自己的身体挡住, look: 手臂垂在髋前、双手抱胸、二郎腿、侧面时远侧肢体在后面, effect: 被挡住的点只能靠猜, fix: 手臂自然放在身体两侧，不要盖住髋部, basis: experience}
+loose_clothing: {name: 衣服宽松, look: 外套、裙子、阔腿裤或宽松上衣盖住了肩、髋、膝的轮廓, effect: 看不到关节在哪里，髋和肩最受影响, fix: 换贴身衣服, basis: experience}
+hair_or_hat: {name: 头发或帽子遮挡, look: 长发盖住耳朵或肩，帽子、兜帽、耳机挡住耳朵；耳朵大部分看得见就不算, effect: 耳朵和肩的位置会偏, fix: 把头发扎起来，摘掉帽子, basis: experience}
+out_of_frame: {name: 没拍全, look: 这个部位在画面边缘或画面外, effect: 模型仍会给出一个位置，但没有依据, fix: 退远一点，从头到脚都拍进去, basis: geometry}
+body_turned: {name: 身体没有正对或侧对镜头, look: 一侧肩比另一侧明显更近或更大，胸口朝向偏离镜头, effect: 左右宽度变窄，同样的点位误差会造成更大的角度误差, fix: 正对或侧对镜头重拍, basis: measured}
+hip_has_no_landmark: {name: 髋部没有明显标志, look: 髋关节藏在体内，表面看不出准确位置；即使照片清楚也一样, effect: 髋点的误差范围通常比肩和膝大，凡是用到髋线的指标都会变宽, fix: 穿贴身衣服能改善一些，但不能完全消除, basis: measured}
+short_distance: {name: 两个点在画面里离得太近, look: 侧面时两肩或两髋几乎重合, effect: 点只差几个像素，连线方向就会变很多, fix: 换适合这个视角的指标, basis: geometry}
+left_right_confusion: {name: 左右认反, look: 叠加图里左右两点的位置对调，或两个点落在同一条腿上, effect: 数值可能完全错误，范围也反映不出来, fix: 让两条腿、两只手臂分开再拍, basis: experience}
+person_too_small: {name: 人在画面里太小, look: 人物只占画面一小部分，放大后看不清细节, effect: 一个像素对应更大的身体距离, fix: 走近一点或用更高的分辨率, basis: geometry}
+blurry: {name: 照片模糊, look: 边缘发虚、有拖影, effect: 看不清关节边界, fix: 手机固定好，人不要动, basis: experience}
+bad_light: {name: 光线不好, look: 太暗、逆光、过曝或强烈阴影, effect: 身体边界看不清, fix: 在光线均匀的地方拍，不要背对窗户, basis: experience}
+low_contrast: {name: 衣服和背景分不开, look: 衣服和背景颜色接近，或一身深色, effect: 肢体边界看不清，尤其是髋和膝, fix: 换颜色反差大的背景, basis: experience}
+camera_tilted: {name: 手机没拿平, look: 门框、墙角、地平线、柜子等本该竖直或水平的东西在画面里是斜的, effect: 所有相对水平或竖直的角度都会加上同样的偏差；误差范围里不包含它, fix: 用三脚架或打开水平仪, basis: geometry}
+camera_angle: {name: 拍摄角度偏高或偏低, look: 从上往下或从下往上拍，头或脚显得特别大, effect: 身体比例变形，躯干和腿的角度会变, fix: 手机放在肚脐高度, basis: geometry}
+wide_angle: {name: 广角畸变, look: 人靠近画面边缘，身体被拉长或向外倾, effect: 边缘的线会倾斜、弯曲, fix: 人站在画面中间，离远一点，不用超广角, basis: geometry}
+other_people: {name: 旁边有别人, look: 另一个人的肢体靠近或重叠, effect: 点可能落到别人身上, fix: 一个人单独拍, basis: experience}
+unusual_pose: {name: 姿势少见, look: 倒立、蜷缩、肢体交叉等, effect: 训练照片里少见，模型更容易出错, fix: 换自然姿势, basis: experience}
+accessory: {name: 随身物品干扰, look: 背包带、围巾、手提包、外套搭在肩上, effect: 肩的轮廓被改变；提重物还会真的让肩变低, fix: 放下物品再拍, basis: experience}

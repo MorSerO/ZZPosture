@@ -1,0 +1,120 @@
+# 姿势 × 视角 → 该看什么。primary：优先；optional：需要时再看；没列出的会被拒绝。
+# experimental：没有误差范围的探索项，只有用户问到背部曲线或头颈时才看。_clear：斜侧照里误差较小的一侧。
+# symmetry：这个场景里左右对称类指标能否以“对称”为参照。near：侧面照里只用靠近镜头的一侧。
+postures:
+  standing: {name: 站立, recognise: 双脚承重、双腿基本伸直、没有迈步；微微屈膝或重心偏一侧仍算站立}
+  sitting: {name: 坐姿, recognise: 臀部有支撑，髋和膝明显弯曲；蹲、跪不算坐姿，选 other}
+  walking: {name: 走路, recognise: 正在迈步，至少一只脚踩在地上，手臂大致伸直自然摆动}
+  running: {name: 跑步, recognise: 正在跑，常有双脚离地或大幅迈腿，手肘弯着摆臂；站着摆拍的弓步选 other}
+  other: {name: 其他姿势, recognise: 蹲、跪、躺、弯腰、跳、健身动作、瑜伽等，或看不清}
+views:
+  front: {name: 正面, recognise: 脸和胸口朝镜头，双肩宽度完全展开}
+  back: {name: 背面, recognise: 后脑和背朝镜头，双肩宽度完全展开}
+  side: {name: 侧面, recognise: 一侧肩基本挡住另一侧肩，能看到鼻子轮廓朝画面左或右}
+  oblique: {name: 斜侧, recognise: 介于正面和侧面之间，两肩都能看到但宽度明显变窄}
+scenes:
+  standing.front:
+    symmetry: true
+    primary: [shoulder_vs_hip_line, trunk_shift, shoulder_line, head_offset, trunk_axis]
+    optional: [body_lean, hip_sway, hip_line, head_over_pelvis, leg_length_diff, knee_offset_left, knee_offset_right, knee_ankle_distance_ratio, heel_stance_ratio, eye_line, mouth_line, mouth_vs_eye_line, eye_width_ratio, brow_eye_height_diff, nose_offset, chin_offset, jaw_mirror_diff, nose_width_balance]
+    experimental: [gpa_midline_offset, gpa_midline_max_offset]
+    note: 先看肩线与髋线夹角，它不受手机拍歪影响。面部指标来自放大头肩的第二遍测量，脸转向一侧时不算数。
+  standing.back:
+    symmetry: true
+    primary: [shoulder_vs_hip_line, trunk_shift, shoulder_line, trunk_axis]
+    optional: [body_lean, hip_sway, hip_line, leg_length_diff, knee_offset_left, knee_offset_right, knee_ankle_distance_ratio, heel_stance_ratio]
+    experimental: [gpa_midline_offset, gpa_midline_max_offset]
+    note: 眼睛看不见，所有用到眼睛的指标都不能用。
+  standing.side:
+    symmetry: false
+    primary: [ear_shoulder_near, trunk_axis, knee_near]
+    optional: [body_lean, hip_sway, knee_offset_near, trunk_thigh_near, shank_foot_near]
+    experimental: [gpa_trunk_axis, gpa_head_vs_upper_trunk, gpa_trunk_bend, gpa_polyline_bend]
+    note: 左右高低的指标在侧面没有意义；本项目测试中，肩线范围从正面的约 ±6° 变成侧面的约 ±30°。
+  standing.oblique:
+    symmetry: false
+    primary: [trunk_axis]
+    optional: [shoulder_vs_hip_line, knee_clear, elbow_clear]
+    note: 左右差异和前后位置混在一起，只能粗略描述。建议补拍正面和侧面。
+  sitting.side:
+    symmetry: false
+    primary: [ear_shoulder_near, trunk_axis, trunk_thigh_near, elbow_near]
+    optional: [knee_near, shank_foot_near]
+    experimental: [gpa_trunk_axis, gpa_head_vs_upper_trunk, gpa_trunk_bend, gpa_polyline_bend]
+    note: 关注头相对肩的位置、躯干前倾或后靠、髋和膝的弯曲。椅子和桌子常挡住髋部。
+  sitting.front:
+    symmetry: true
+    primary: [shoulder_line, head_offset, trunk_axis]
+    optional: [shoulder_vs_hip_line, trunk_shift, hip_line, eye_line]
+    note: 大腿朝镜头，腿的长度、膝和站距都不能评。髋部常被桌子或大腿挡住。
+  sitting.back:
+    symmetry: true
+    primary: [shoulder_line, trunk_axis]
+    optional: [shoulder_vs_hip_line, trunk_shift, hip_line]
+    note: 椅背常挡住髋部和躯干。
+  sitting.oblique:
+    symmetry: false
+    primary: [trunk_axis]
+    optional: [elbow_clear, trunk_thigh_clear, knee_clear]
+    note: 只能粗略描述。建议补拍严格侧面。
+  walking.side:
+    symmetry: false
+    primary: [trunk_axis, ear_shoulder_near]
+    optional: [knee_left, knee_right, trunk_thigh_left, trunk_thigh_right]
+    note: 一张照片只是一个瞬间，左右腿本来就不一样，不能评左右对称，也不能推断整段步态、落地方式或步频。先说清这一瞬间大致处在哪个阶段。
+  walking.front:
+    symmetry: false
+    primary: [trunk_axis, shoulder_vs_hip_line]
+    optional: [shoulder_line, hip_line, trunk_shift, knee_offset_left, knee_offset_right]
+    note: 动作中的倾斜和左右差异是正常的，只能描述这一瞬间。
+  walking.back:
+    symmetry: false
+    primary: [trunk_axis, shoulder_vs_hip_line]
+    optional: [shoulder_line, hip_line, trunk_shift, knee_offset_left, knee_offset_right]
+    note: 动作中的倾斜和左右差异是正常的，只能描述这一瞬间。
+  walking.oblique:
+    symmetry: false
+    primary: [trunk_axis]
+    optional: [knee_clear, elbow_clear]
+    note: 角度会因为斜拍而变形，只能粗略描述。
+  running.side:
+    symmetry: false
+    primary: [trunk_axis, elbow_near, knee_left, knee_right]
+    optional: [ear_shoulder_near, trunk_thigh_left, trunk_thigh_right, elbow_left, elbow_right]
+    note: 一张照片只是一个瞬间，左右腿本来就不一样，不能评左右对称，也不能推断整段步态、落地方式或步频。先说清这一瞬间大致处在哪个阶段。
+  running.front:
+    symmetry: false
+    primary: [trunk_axis, shoulder_vs_hip_line]
+    optional: [shoulder_line, hip_line, trunk_shift, knee_offset_left, knee_offset_right]
+    note: 动作中的倾斜和左右差异是正常的，只能描述这一瞬间。
+  running.back:
+    symmetry: false
+    primary: [trunk_axis, shoulder_vs_hip_line]
+    optional: [shoulder_line, hip_line, trunk_shift, knee_offset_left, knee_offset_right]
+    note: 动作中的倾斜和左右差异是正常的，只能描述这一瞬间。
+  running.oblique:
+    symmetry: false
+    primary: [trunk_axis]
+    optional: [knee_clear, elbow_clear]
+    note: 角度会因为斜拍而变形，只能粗略描述。
+  other.front: &other
+    symmetry: false
+    primary: [trunk_axis]
+    optional: [knee_left, knee_right, elbow_left, elbow_right, trunk_thigh_left, trunk_thigh_right, shoulder_line]
+    note: 没有为这种姿势准备评价标准，只描述看到的姿势和几个关节角度。
+  other.back: *other
+  other.side: *other
+  other.oblique: *other
+retake:
+  front: 手机竖直拿平，放在肚脐高度，离人约 3 米，人正对镜头自然站立，双脚与髋同宽，从头到脚都在画面里。
+  side: 手机竖直拿平，放在肚脐高度，离人约 3 米，人侧对镜头自然站立，手臂不要挡住髋部，从头到脚都在画面里。
+  clothing: 穿贴身衣服，头发扎起来露出耳朵，光线均匀，背景和衣服颜色分得开。
+# 有公开出处的建议范围。侧面的倾斜以向前为正。两端是按出处的文字换算的，不是医学标准。
+targets:
+  sitting.side:
+    elbow: {low: 90, high: 120, text: 弯 90～120 度, source: OSHA 电脑工位指南}
+    trunk_thigh: {low: 90, high: 120, text: 躯干和大腿成 90～120 度, source: OSHA 电脑工位指南}
+    trunk_axis: {low: -20, high: 5, text: 竖直或略微后靠, source: OSHA 电脑工位指南}
+  running.side:
+    elbow: {low: 75, high: 105, text: 弯 90 度左右, source: 特种外科医院（HSS）跑姿指南}
+    trunk_axis: {low: 0, high: 12, text: 略微前倾, source: HSS 跑姿指南和 PMID 25155651}

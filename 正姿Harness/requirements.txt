@@ -1,0 +1,12 @@
+# PyTorch 和 torchvision 请先按自己的显卡从 pytorch.org 安装
+torch>=2.1
+torchvision>=0.16
+numpy
+pillow>=10.1
+safetensors
+pyyaml
+jsonschema
+huggingface_hub
+mcp>=2.3,<3
+anthropic>=2.20,<3
+openai>=3.68,<4

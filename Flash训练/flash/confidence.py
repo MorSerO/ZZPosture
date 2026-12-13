@@ -185,8 +185,12 @@ def predict_image(config, device, image_path, box=None):
                        'expected_error_px': float(expected[0, j]) if has else None})
     out = {'image': str(image_path), 'box_xywh': box.tolist(), 'flip_test': info['flip'],
            'tolerance': f"{info['tolerance']} x box diagonal", 'coverage_target': cal['coverage'], 'points': points}
-    from . import measure_confidence   # posture measures with 95% ranges, once measure-calibrate has run
-    mc = measure_confidence.load_measure_calibration(config, (model, head, info, cal))
+    from . import measure_confidence, measure_head   # posture measures with 95% ranges, once measure-calibrate has run
+    loaded = (model, head, info, cal); mc = measure_confidence.load_measure_calibration(config, loaded)
     if mc is not None:
-        out['measures'] = measure_confidence.for_person(config, xy[0].cpu().numpy(), radius[0], box, mc)
+        person = xy[0].cpu().numpy(); ours = measure_head.load(config, device, loaded); hw = None   # joint head if trained
+        if ours is not None:
+            hw = measure_head.for_person(config, person, box, f.cpu(), raw, loaded, ours, device)
+        out['measure_range_method'] = 'propagation' if ours is None else 'joint'
+        out['measures'] = measure_confidence.for_person(config, person, radius[0], box, mc, hw)
     return out

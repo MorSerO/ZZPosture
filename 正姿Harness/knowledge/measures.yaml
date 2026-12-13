@@ -1,0 +1,42 @@
+# 37 个体态量。zero：左右对称时的参照值；没有 zero 的只能描述，不能说“偏离正常”。
+# camera：手机拍歪会直接改变这个数。sense：数值读法，由程序转换成“哪一侧、向哪边”。
+shoulder_line: {name: 肩线倾角, zero: 0, camera: true, sense: lower_side, what: 双肩连线相对画面水平线倾斜多少, besides: [手机没拿平, 一侧手臂抬起或提重物, 身体转向], limits: 只说明照片里两肩一高一低，不说明原因}
+hip_line: {name: 髋线倾角, zero: 0, camera: true, sense: lower_side, what: 双髋点连线相对画面水平线倾斜多少, besides: [手机没拿平, 重心放在一条腿上, 衣服盖住髋部], limits: 髋点是模型估计的关节位置，不是骨盆骨性标志，不能说明骨盆前倾或侧倾}
+shoulder_vs_hip_line: {name: 肩线与髋线夹角, zero: 0, camera: false, sense: relative_lower_side, what: 肩线和髋线之间的夹角，手机拍歪时两条线一起转，夹角不变, besides: [重心偏一侧, 手臂抬起, 身体扭转], limits: 是照片平面上的相对倾斜，不是躯干扭转角，也不能判断脊柱侧弯}
+trunk_axis: {name: 躯干倾斜, zero: 0, zero_views: [front, back], camera: true, sense: tilt, what: 髋中点到肩中点的连线偏离画面竖直方向多少, besides: [手机没拿平, 正在动作, 倚靠物体], limits: 正面看是左右倾，侧面看是前后倾，两者不能混用}
+trunk_shift: {name: 躯干侧移, zero: 0, camera: false, sense: toward_right_body, what: 肩中点相对髋中点沿髋线方向偏移多少，除以躯干长度, besides: [重心偏一侧, 身体转向], limits: 不能判断脊柱侧弯}
+head_offset: {name: 头相对肩侧偏, zero: 0, camera: false, sense: toward_right_body, what: 双眼中点相对肩中点沿肩线方向偏移多少，除以躯干长度, besides: [转头或歪头, 身体转向], limits: 用眼睛代表头的位置，转头会明显改变它}
+head_over_pelvis: {name: 头相对骨盆侧偏, zero: 0, camera: false, sense: toward_right_body, what: 双眼中点相对髋中点沿髋线方向偏移多少，除以躯干长度, besides: [重心偏一侧, 歪头], limits: 髋线稍有误差就会被躯干长度放大，范围通常很宽}
+ear_shoulder_left: {name: 左侧耳肩连线倾角, camera: true, sense: tilt, what: 左肩到左耳的连线偏离竖直方向多少；侧面看反映头相对肩的前后位置, besides: [手机没拿平, 抬头低头, 肩向前伸], limits: 不是临床的颅椎角，那需要第七颈椎和耳屏两个标志}
+ear_shoulder_right: {name: 右侧耳肩连线倾角, camera: true, sense: tilt, what: 右肩到右耳的连线偏离竖直方向多少；侧面看反映头相对肩的前后位置, besides: [手机没拿平, 抬头低头, 肩向前伸], limits: 不是临床的颅椎角，那需要第七颈椎和耳屏两个标志}
+gpa_trunk_axis: {name: 模型躯干轴倾斜, camera: true, sense: tilt, what: 模型躯干骨架从骨盆节点到颈部节点的倾斜, besides: [手机没拿平], limits: 躯干骨架点没有人工标注可验证，没有误差范围，只能参考}
+gpa_head_vs_upper_trunk: {name: 头轴与上躯干夹角, camera: false, sense: angle, what: 头部骨架方向与上段躯干方向的夹角, besides: [抬头低头], limits: 没有误差范围，只能参考；不是颈椎角度}
+gpa_trunk_bend: {name: 上下段躯干夹角, camera: false, sense: angle, what: 躯干骨架上段与下段方向的夹角, besides: [弯腰, 靠椅背], limits: 没有误差范围，只能参考；不是脊柱曲度}
+gpa_midline_offset: {name: 躯干中线平均偏移, camera: false, sense: size, what: 躯干骨架中间各点偏离首尾连线的平均距离，除以连线长度, besides: [身体转向], limits: 没有误差范围，只能参考；不是 Cobb 角}
+gpa_midline_max_offset: {name: 躯干中线最大偏移, camera: false, sense: size, what: 躯干骨架中间各点偏离首尾连线的最大距离，除以连线长度, besides: [身体转向], limits: 没有误差范围，只能参考；不是 Cobb 角}
+gpa_polyline_bend: {name: 躯干折线弯曲度, camera: false, sense: size, what: 躯干骨架折线比首尾直线长多少, besides: [弯腰], limits: 没有误差范围，只能参考}
+knee_left: {name: 左膝角度, camera: false, sense: angle, what: 左髋、左膝、左踝形成的夹角，180° 表示伸直, besides: [迈步, 重心偏一侧], limits: 照片平面上的角度；不是侧面照时会比真实弯曲小}
+knee_right: {name: 右膝角度, camera: false, sense: angle, what: 右髋、右膝、右踝形成的夹角，180° 表示伸直, besides: [迈步, 重心偏一侧], limits: 照片平面上的角度；不是侧面照时会比真实弯曲小}
+knee_offset_left: {name: 左膝偏离髋踝线, camera: false, sense: inward, what: 左膝点离左髋到左踝连线多远，除以连线长度, besides: [脚尖朝向, 屈膝, 腿部旋转], limits: 不能据此判断 X 型腿或 O 型腿}
+knee_offset_right: {name: 右膝偏离髋踝线, camera: false, sense: inward, what: 右膝点离右髋到右踝连线多远，除以连线长度, besides: [脚尖朝向, 屈膝, 腿部旋转], limits: 不能据此判断 X 型腿或 O 型腿}
+knee_ankle_distance_ratio: {name: 膝距与踝距之比, camera: false, sense: ratio, what: 两膝间距除以两踝间距, besides: [站距大小], limits: 完全取决于站距，站距不固定时没有比较意义}
+leg_length_diff: {name: 左右腿投影长度差, camera: false, sense: left_larger, what: 照片里左右腿的长度差，除以平均长度, besides: [一腿靠前, 屈膝, 身体转向], limits: 一只脚站得靠前就会显得长，不能说明真实长短腿，也不算左右差异}
+trunk_thigh_left: {name: 左侧躯干与大腿夹角, camera: false, sense: angle, what: 左肩、左髋、左膝形成的夹角, besides: [弯腰, 抬腿], limits: 照片平面上的角度}
+trunk_thigh_right: {name: 右侧躯干与大腿夹角, camera: false, sense: angle, what: 右肩、右髋、右膝形成的夹角, besides: [弯腰, 抬腿], limits: 照片平面上的角度}
+shank_foot_left: {name: 左小腿与足夹角, camera: false, sense: angle, what: 左小腿方向与左足跟到大脚趾方向的夹角, besides: [踮脚, 鞋跟高度], limits: 鞋会盖住真正的足跟和脚趾}
+shank_foot_right: {name: 右小腿与足夹角, camera: false, sense: angle, what: 右小腿方向与右足跟到大脚趾方向的夹角, besides: [踮脚, 鞋跟高度], limits: 鞋会盖住真正的足跟和脚趾}
+heel_stance_ratio: {name: 足跟间距与髋宽之比, camera: false, sense: ratio, what: 两足跟间距除以两髋点间距, besides: [站姿习惯], limits: 描述站得多宽，不是好坏}
+elbow_left: {name: 左肘角度, camera: false, sense: angle, what: 左肩、左肘、左腕形成的夹角，180° 表示伸直, besides: [手里拿东西], limits: 照片平面上的角度}
+elbow_right: {name: 右肘角度, camera: false, sense: angle, what: 右肩、右肘、右腕形成的夹角，180° 表示伸直, besides: [手里拿东西], limits: 照片平面上的角度}
+eye_line: {name: 眼线倾角, zero: 0, camera: true, sense: lower_side, what: 两外眼角连线相对画面水平线倾斜多少, besides: [手机没拿平, 歪头], limits: 不能说明眼睛结构有问题}
+mouth_line: {name: 口线倾角, zero: 0, camera: true, sense: lower_side, what: 两口角连线相对画面水平线倾斜多少, besides: [手机没拿平, 歪头, 表情], limits: 表情会改变它}
+mouth_vs_eye_line: {name: 口线与眼线夹角, zero: 0, camera: false, sense: relative_lower_side, what: 口线和眼线之间的夹角, besides: [表情, 转头], limits: 表情和转头都会改变它，不能说明病因}
+eye_width_ratio: {name: 右眼与左眼宽度比, zero: 1, camera: false, sense: ratio, what: 照片里右眼宽度除以左眼宽度, besides: [转头, 眯眼], limits: 稍微转头就会变}
+brow_eye_height_diff: {name: 左右眉眼距离差, zero: 0, camera: false, sense: left_larger, what: 左右两侧眉到眼的距离差，除以眼线长度, besides: [挑眉], limits: 表情会改变它}
+nose_offset: {name: 鼻尖侧偏, zero: 0, camera: false, sense: toward_left_body, what: 鼻尖偏离两眼中线多少，除以眼线长度, besides: [转头], limits: 稍微转头就会变，不能说明鼻中隔问题}
+chin_offset: {name: 下巴侧偏, zero: 0, camera: false, sense: toward_left_body, what: 下巴偏离两眼中线多少，除以眼线长度, besides: [转头, 张嘴], limits: 稍微转头就会变，不能说明颌骨或咬合问题}
+jaw_mirror_diff: {name: 下颌轮廓左右差, camera: false, sense: size, what: 左右下颌轮廓沿中线对折后差多远，除以眼线长度, besides: [转头, 头发遮挡], limits: 永远是正数，转头时会变大}
+nose_width_balance: {name: 鼻翼左右宽度差, zero: 0, camera: false, sense: right_larger, what: 鼻子两侧宽度的差, besides: [转头], limits: 测试数据很少，只有整体校准}
+# 下面两项不是 Flash 的 37 项，由 posture_harness/extra.py 计算。
+body_lean: {name: 全身倾斜, zero: 0, zero_views: [front, back], camera: true, sense: tilt, what: 两踝中点到两肩中点的连线偏离画面竖直方向多少, besides: [手机没拿平, 重心放在一条腿上], limits: 正面看是左右歪，侧面看是前后倾}
+hip_sway: {name: 胯的位置, zero: 0, zero_views: [front, back], camera: false, sense: sway, what: 两髋中点偏离脚踝到肩的连线多远，除以这条线的长度, besides: [重心放在一条腿上, 身体转向], limits: 髋点是模型估计的关节位置，不能说明骨盆前倾}

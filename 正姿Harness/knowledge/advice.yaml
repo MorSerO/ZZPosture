@@ -1,0 +1,130 @@
+# 坐、走、跑时的日常做法。站姿的调整和练习在 checkup.yaml 和 exercises.yaml。文字由程序写进报告，LLM 只挑选并说明为什么适合这个人。
+# when：测量结果满足任一条就可以用。is 的取值：
+#   forward/backward 侧面向前/向后超出建议范围或多数人；above/below 大于/小于建议范围或多数人；difference 左右有差异（明确或很可能）
+# see：照片里看到这种情况也可以用，LLM 必须写出看到了什么。general：适合这种姿势的所有人。
+# unless：这个指标测出来在正常范围时，不能再说“看到了”。leg：走跑侧面照里，前腿坐标要符合 measures.front_leg 的这一项。
+# described：读图（describe_photo）说到这种情况时，直接算看到了。activities：只适合在做这些事的时候。
+# note：使用时的注意事项，由本项目补充，不是出处里的内容。
+# source：已读过的公开资料。没有 source 的是常识，报告里会注明。
+
+sit_screen_up:
+  name: 把屏幕抬高
+  postures: [sitting]
+  see: 照片里真的有屏幕或手机、平板，而且头朝它低着或往前伸
+  activities: [screen_work, phone]
+  do: 让屏幕顶端和眼睛同高或略低一点，离眼睛 50～100 厘米，正对自己。笔记本可以垫高，再外接键盘和鼠标；看手机时把手抬起来，别把头低下去。
+  source: {name: OSHA 电脑工位指南·显示器, url: "https://www.osha.gov/etools/computer-workstations/components/monitors"}
+sit_back_support:
+  name: 坐到最里面，靠住椅背
+  postures: [sitting]
+  when: [{measure: trunk_axis, is: forward}, {measure: ear_shoulder, is: forward}, {measure: trunk_axis, is: backward}]
+  see: 背部悬空、弯腰前趴，或者屁股往前滑、瘫在椅子上
+  described: {contact: no_back_support}
+  do: 屁股坐到椅子最里面，后背靠住椅背，腰后空的地方垫个小靠垫。上身竖直，或者略微后靠。
+  source: {name: OSHA 电脑工位指南·坐姿, url: "https://www.osha.gov/etools/computer-workstations/positions"}
+sit_feet_flat:
+  name: 双脚踩平，大腿放平
+  postures: [sitting]
+  when: [{measure: knee, is: below}, {measure: trunk_thigh, is: below}]
+  see: 脚悬空、踮着、缩在椅子下面，或者膝盖明显高于髋部
+  do: 调椅子高度，让大腿大致水平、膝盖和髋部差不多高，脚放在膝盖稍微靠前的位置，整个脚掌踩实。够不着地就垫脚踏。
+  source: {name: OSHA 电脑工位指南·坐姿, url: "https://www.osha.gov/etools/computer-workstations/positions"}
+sit_elbows:
+  name: 手肘贴近身体
+  postures: [sitting]
+  when: [{measure: elbow, is: above}, {measure: elbow, is: below}]
+  see: 打字时手臂往前伸得很远，或者肩膀耸着
+  do: 椅子拉近桌子，上臂自然下垂、手肘贴近身体，弯成 90～120 度，前臂大致水平，肩膀放松。
+  source: {name: OSHA 电脑工位指南·坐姿, url: "https://www.osha.gov/etools/computer-workstations/positions"}
+sit_uncross:
+  name: 少跷二郎腿
+  postures: [sitting]
+  see: 一条腿架在另一条腿的膝盖上
+  described: {legs: crossed_knee}
+  do: 双脚放平。实在想交叉，就在脚踝处交叉，不要在膝盖处。
+  source: {name: Better Health Channel·体态, url: "https://www.betterhealth.vic.gov.au/health/conditionsandtreatments/posture"}
+sit_breaks:
+  name: 别一直保持一个姿势
+  postures: [sitting]
+  general: true
+  do: 经常换姿势，隔一段时间就站起来走几分钟，有些事可以站着做。坐得再标准，一动不动也不好，坐多久比坐得完不完美更重要。
+  source: {name: 剑桥大学医院·体态误区, url: "https://cuh.nhs.uk/patient-information/myth-busting-about-posture-core-stability-and-lifting"}
+
+stand_level_shoulders:
+  name: 放松肩膀，两边轮换受力
+  postures: [sitting, walking]
+  when: [{measure: shoulder_line, is: difference}, {measure: shoulder_vs_hip_line, is: difference}, {measure: head_offset, is: difference}]
+  see: 一侧肩膀耸着，或者包、重物一直挂在同一侧
+  described: {contact: load_on_one_side}
+  do: 先耸肩再完全放松，让两边肩膀自然落下。背包、提东西、抱孩子时两边轮换，别总用同一侧。
+
+run_land_under:
+  name: 让脚落在身体正下方
+  postures: [running]
+  see: 前脚落在身体前方很远的地方，膝盖几乎伸直
+  leg: reaching
+  do: 步子迈小一点、快一点，让脚落在身体重心的正下方附近，落地时膝盖保持微弯，脚步放轻。
+  source: {name: 特种外科医院（HSS）·跑姿指南, url: "https://www.hss.edu/health-library/move-better/proper-running-form"}
+run_cadence:
+  name: 步频提高一点点
+  postures: [running]
+  see: 前脚落在身体前方很远的地方，膝盖几乎伸直
+  leg: reaching
+  do: 在现在的步频上先提高约 5%，用节拍器或合适节奏的音乐练几分钟，习惯后再加。
+  source: {name: 特种外科医院（HSS）·跑姿指南, url: "https://www.hss.edu/health-library/move-better/proper-running-form"}
+  evidence: 45 名跑者的试验中，步频提高 5%～10% 时，膝关节承受的冲击明显减少（PMID 20581720）。
+run_slight_lean:
+  name: 整个身体略微前倾
+  postures: [running]
+  when: [{measure: trunk_axis, is: backward}]
+  see: 上身后仰，或者挺得笔直僵硬
+  unless: [trunk_axis]
+  do: 身体拉长，从脚踝开始整个人略微前倾，不要只弯腰，也不要挺得太直。
+  source: {name: 特种外科医院（HSS）·跑姿指南, url: "https://www.hss.edu/health-library/move-better/proper-running-form"}
+  evidence: 24 名跑者的试验中，习惯跑姿平均前倾约 7 度；适当增加前倾时，膝盖前方的压力变小（PMID 25155651）。
+run_not_bent:
+  name: 别弯着腰跑
+  postures: [running]
+  when: [{measure: trunk_axis, is: forward}]
+  see: 从腰部折下去，含胸低头
+  unless: [trunk_axis]
+  do: 想象有人从头顶往上拉，把躯干拉长。前倾从脚踝开始，不是从腰开始。
+  source: {name: 特种外科医院（HSS）·跑姿指南, url: "https://www.hss.edu/health-library/move-better/proper-running-form"}
+run_arms:
+  name: 手肘弯成 90 度左右
+  postures: [running]
+  when: [{measure: elbow, is: above}, {measure: elbow, is: below}]
+  see: 手臂横着摆过胸前，或者抱在胸口、垂得很直
+  unless: [elbow]
+  do: 手肘弯约 90 度，前后摆，不要左右横摆过胸前。手轻轻握拳，肩膀放松。
+  source: {name: 特种外科医院（HSS）·跑姿指南, url: "https://www.hss.edu/health-library/move-better/proper-running-form"}
+run_look_ahead:
+  name: 抬头看前方，肩膀放松
+  postures: [running, walking]
+  when: [{measure: ear_shoulder, is: forward}]
+  see: 低头看脚，或者耸着肩
+  described: {looking: down}
+  do: 眼睛看向远处，不要盯着脚。肩膀远离耳朵，紧张了就甩甩手臂。
+  note: 路面不平、湿滑时先看清脚下，安全第一。
+  source: {name: 特种外科医院（HSS）·跑姿指南, url: "https://www.hss.edu/health-library/move-better/proper-running-form"}
+run_strength:
+  name: 不跑步的日子练力量
+  postures: [running]
+  general: true
+  do: 跑姿主要靠练出来，不是靠跑的时候硬改。不跑步的日子练核心和臀部力量，跑前先走路、慢跑热身 10 分钟左右。
+  source: {name: 特种外科医院（HSS）·跑姿指南, url: "https://www.hss.edu/health-library/move-better/proper-running-form"}
+walk_then_look_up:
+  name: 先看清路，到了平地再抬头
+  postures: [walking]
+  activities: [walking_careful]
+  general: true
+  when: [{measure: ear_shoulder, is: forward}]
+  see: 低着头看脚下的路
+  described: {looking: down}
+  do: 路不平、湿滑或拄着手杖时，低头看路是对的，走稳最重要。走到平的地方，或者停下来歇脚时，再把头抬起来看前方，让脖子后面放松一下。
+walk_general:
+  name: 走路时身体拉长
+  postures: [walking]
+  general: true
+  do: 抬头看前方，耳朵、肩膀和髋部大致在一条直线上。偶尔耸一下肩再放下来，提醒自己别绷着。
+  source: {name: MyHealth Alberta·良好体态, url: "https://myhealth.alberta.ca/health/pages/conditions.aspx?Hwid=acn4782"}

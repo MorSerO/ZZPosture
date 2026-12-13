@@ -1,0 +1,104 @@
+# 照片里的人在做什么。LLM 先读图，选一个最接近的；程序据此提醒怎么评判、哪些偏差可能来自手上的事、哪些建议不合适。
+# postures：一般对应的姿势，对不上时请 LLM 再看一次。note：怎样评判。
+# explains：这件事会带来的偏差（指标不分左右）和原因；测出偏差时程序会一起写进报告，免得当成平时的习惯。
+# skip：不适合这件事的建议。依据：由动作本身推出的常识，没有在本项目验证，也没有专业人员审核。
+resting:
+  name: 自然地站着或坐着，没有在忙别的
+  postures: [standing, sitting]
+  note: 最接近平时的样子，可以按日常体态来评。
+posing:
+  name: 摆好姿势拍照
+  postures: [standing, sitting, other]
+  note: 手脚和头可能是为了拍照摆的，重点看肩、髋和躯干。
+  explains:
+    head_offset: 拍照时常会歪头或转头
+    head_over_pelvis: 拍照时常会歪头或转头
+    trunk_shift: 摆姿势时常把重心放到一条腿上
+talking:
+  name: 和人说话、讲解
+  postures: [standing, sitting]
+  note: 头会转向对方，手会比动作；重点看躯干、背有没有靠住、腿怎么放。
+  explains:
+    ear_shoulder: 说话时头会往对方那边凑
+    head_offset: 说话时头会转向对方
+    elbow: 手正在比动作或拿着东西
+screen_work:
+  name: 用电脑
+  postures: [sitting, standing]
+  note: 这种姿势一保持就很久，重点看头、背、手肘和屏幕高低。
+phone:
+  name: 看手机或平板
+  postures: [standing, sitting, walking]
+  note: 低头看手机往往是长期习惯，重点看头和上背。
+reading_writing:
+  name: 看书、写字、看纸质材料
+  postures: [sitting, standing]
+  note: 重点看头低了多少、背有没有靠住、桌子高低。
+waiting:
+  name: 坐着或站着等待、歇脚
+  postures: [standing, sitting]
+  note: 重点看背有没有靠住、重心有没有压在一边。
+eating:
+  name: 吃东西或喝东西
+  postures: [sitting, standing]
+  note: 低头和抬手是在吃东西，不当成平时的坐姿。
+  explains:
+    ear_shoulder: 吃东西时会低头凑近食物
+    trunk_axis: 吃东西时会往前凑
+    elbow: 手正在往嘴边送
+walking_daily:
+  name: 平常走路
+  postures: [walking]
+  note: 重点看头和躯干，左右腿一前一后是正常的。
+walking_careful:
+  name: 小心地走，例如拄手杖、路不平、下台阶
+  postures: [walking, standing]
+  note: 看清脚下比姿势好看更重要，不要劝他别看路。
+  explains:
+    ear_shoulder: 路不平或拄手杖时需要低头看清脚下
+    trunk_axis: 拄手杖或路不平时，身体会往支撑的一边靠
+  skip: [run_look_ahead, walk_general]
+running:
+  name: 跑步锻炼或跑步比赛
+  postures: [running]
+  note: 可以按跑姿来评；冲刺时手肘弯得更紧、步子更大很常见。
+ball_sport:
+  name: 打球、踢球等对抗或追球的运动
+  postures: [running, walking, standing, other]
+  note: 动作跟着球和对手走，不能按长跑的跑姿要求他。
+  explains:
+    trunk_axis: 追球、变向时身体会跟着倾
+    ear_shoulder: 眼睛跟着球，头会往前或往下
+    elbow: 手臂在帮忙保持平衡
+  skip: [run_arms, run_cadence, run_land_under, run_slight_lean]
+carrying:
+  name: 拿、背、抱、扶着比较大或比较重的东西
+  postures: [standing, walking, sitting, other]
+  note: 一侧受力会带来左右差异，先说明是东西造成的。
+  explains:
+    shoulder_line: 一侧拿着或扶着东西，两边肩膀会不一样高
+    shoulder_vs_hip_line: 一侧拿着或扶着东西，上身会跟着歪
+    hip_line: 一侧受力，髋会跟着偏
+    trunk_shift: 身体会往另一边让，来平衡手上的东西
+    trunk_axis: 身体会往另一边让，来平衡手上的东西
+    head_offset: 头会给手上的东西让位置
+manual_work:
+  name: 干活，例如做饭、修东西、做手工
+  postures: [standing, sitting, other]
+  note: 弯腰和低头是为了手上的活，重点看台面高低和是不是长时间保持。
+  explains:
+    ear_shoulder: 要低头看手上的活
+    trunk_axis: 要弯腰靠近手上的活
+exercise:
+  name: 做健身、瑜伽、舞蹈等动作
+  postures: [other, standing, sitting]
+  note: 这是专门的动作，不能按日常站姿坐姿评，只描述。
+  explains:
+    trunk_axis: 动作本身要求这样
+    ear_shoulder: 动作本身要求这样
+    shoulder_line: 动作本身要求这样
+    hip_line: 动作本身要求这样
+other:
+  name: 其他，或看不出来
+  postures: [standing, sitting, walking, running, other]
+  note: 在 doing 里写清楚看到了什么，按看到的情况评。

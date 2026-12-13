@@ -151,9 +151,10 @@ class Stage(unittest.TestCase):
             self.assertFalse(r0['stopped']); self.assertFalse(r1['stopped'])
             with self.assertRaises(SystemExit):
                 metric_tune.run(c, 'metric', 0.001)            # existing run is not overwritten
-            table = metric_tune.compare_runs(c, 'val', torch.device('cpu'))
+            table, differences = metric_tune.compare_runs(c, 'val', torch.device('cpu'))
             self.assertEqual(set(table), {'main_best', 'control', 'metric'})
             self.assertEqual(set(table['metric']['measures']), set(posture.NAMES))
+            self.assertIn('pck05_body17', differences['metric']['control'])
 
 
 if __name__ == '__main__':

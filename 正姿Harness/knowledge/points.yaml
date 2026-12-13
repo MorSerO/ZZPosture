@@ -1,0 +1,21 @@
+# 69 个点。where：在身体上的位置；hard：为什么容易不准；causes：先检查哪些原因。
+parts:
+  nose: {ids: [C0], name: 鼻, where: 鼻尖附近, hard: 背面照看不见时仍会输出一个猜测位置, causes: [occluded_by_body, out_of_frame]}
+  eyes: {ids: [C1, C2], name: 眼, where: 眼睛中心, hard: 背面、低头、墨镜或头发遮挡时是猜的, causes: [hair_or_hat, occluded_by_object, out_of_frame]}
+  ears: {ids: [C3, C4], name: 耳, where: 耳朵中心；不是耳屏这个精确标志, hard: 常被头发、帽子盖住；侧面时另一侧的耳朵一定看不见, causes: [hair_or_hat, occluded_by_body, person_too_small]}
+  shoulders: {ids: [C5, C6], name: 肩, where: 肩关节中心，在肩膀外缘稍内侧；不是肩峰最高点, hard: 宽松外套、垫肩和长发会盖住轮廓；手臂抬起时位置会变, causes: [loose_clothing, accessory, hair_or_hat, body_turned, occluded_by_object]}
+  elbows: {ids: [C7, C8], name: 肘, where: 肘关节中心, hard: 手臂在身体前后重叠时看不清, causes: [occluded_by_body, loose_clothing, out_of_frame]}
+  wrists: {ids: [C9, C10], name: 腕, where: 手腕中心, hard: 插兜、拿东西、被袖子盖住时不准, causes: [occluded_by_object, occluded_by_body, blurry]}
+  hips: {ids: [C11, C12], name: 髋, where: 大腿根部的髋关节中心；不是腰，也不是骨盆前上方的骨头, hard: 体表没有明显标志，是身体点里最难的；裤子、裙子、上衣下摆和手都会盖住它, causes: [hip_has_no_landmark, loose_clothing, occluded_by_body, occluded_by_object, low_contrast]}
+  knees: {ids: [C13, C14], name: 膝, where: 膝关节中心, hard: 长裙、阔腿裤会盖住；坐着正对镜头时前后重叠, causes: [loose_clothing, occluded_by_object, occluded_by_body, out_of_frame]}
+  ankles: {ids: [C15, C16], name: 踝, where: 踝关节中心, hard: 长裤、高帮鞋会盖住；常在画面外, causes: [out_of_frame, loose_clothing, occluded_by_object, left_right_confusion]}
+  big_toes: {ids: [W17, W20], name: 大脚趾, where: 大脚趾尖；穿鞋时只能估计, hard: 鞋盖住脚趾, causes: [loose_clothing, out_of_frame, person_too_small]}
+  small_toes: {ids: [W18, W21], name: 小脚趾, where: 小脚趾尖；穿鞋时只能估计, hard: 鞋盖住脚趾, causes: [loose_clothing, out_of_frame, person_too_small]}
+  heels: {ids: [W19, W22], name: 足跟, where: 足跟后缘；穿鞋时是鞋跟, hard: 正面照看不见足跟, causes: [occluded_by_body, out_of_frame, person_too_small]}
+  face_outline: {ids: [F0, F4, F8, F12, F16], name: 脸部轮廓, where: 两侧耳前到下巴的轮廓, hard: 头发、口罩、转头都会影响, causes: [hair_or_hat, occluded_by_object, person_too_small]}
+  brows: {ids: [F17, F21, F22, F26], name: 眉, where: 两条眉毛的两端, hard: 刘海和帽子会盖住, causes: [hair_or_hat, person_too_small]}
+  nose_detail: {ids: [F27, F28, F29, F30, F31, F32, F33, F34, F35], name: 鼻梁和鼻翼, where: 鼻梁到鼻底, hard: 脸小或转头时不准, causes: [person_too_small, body_turned]}
+  eye_outline: {ids: [F36, F37, F38, F39, F40, F41, F42, F43, F44, F45, F46, F47], name: 眼睛轮廓, where: 两眼的眼角和眼睑；F36 到 F41 是本人右眼，F42 到 F47 是本人左眼, hard: 眼镜反光、眯眼、脸小时不准, causes: [person_too_small, occluded_by_object, blurry]}
+  mouth: {ids: [F48, F51, F54, F57, F60, F62, F64, F66], name: 嘴唇, where: 外唇和内唇；F48 是本人右侧口角，F54 是本人左侧口角, hard: 口罩、胡须、表情都会影响, causes: [occluded_by_object, person_too_small]}
+  trunk_chain: {ids: [G0, G1, G2, G3, G4, G5], name: 躯干骨架点, where: 从骨盆中心沿躯干到颈部的 6 个模型节点；不是某一节椎骨, hard: 没有人工标注可以验证，所以没有置信度和误差范围, causes: [loose_clothing, body_turned]}
+  head_chain: {ids: [G6, G7], name: 头部骨架点, where: 头部中心和头顶节点, hard: 没有人工标注可以验证，所以没有置信度和误差范围, causes: [hair_or_hat]}

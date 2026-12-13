@@ -1,0 +1,825 @@
+{
+ "date": "2026-12-11",
+ "locator_sha256": "8cec9fd723d7016286016e99a7ce5e93cbc1e70791e57577743874c1725f7fea",
+ "quality_sha256": "faaca982266a49299578a724f6b016cf23fe4b19f94bc60ce25c3ba3610eb6d3",
+ "flip": true,
+ "tolerance": 0.05,
+ "coverage": 0.95,
+ "min_reference": 100,
+ "probability": [
+  {
+   "point": 0,
+   "count": 1463,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.013154512636022131,
+   "brier_calibrated": 0.013204615625097239
+  },
+  {
+   "point": 1,
+   "count": 1267,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.0122956847026313,
+   "brier_calibrated": 0.012381674170409305
+  },
+  {
+   "point": 2,
+   "count": 1291,
+   "temperature": 0.9278424754944854,
+   "brier_raw": 0.010197555441569445,
+   "brier_calibrated": 0.010263835052377657
+  },
+  {
+   "point": 3,
+   "count": 1120,
+   "temperature": 0.8937403696414927,
+   "brier_raw": 0.020534837768439524,
+   "brier_calibrated": 0.02047440631746949
+  },
+  {
+   "point": 4,
+   "count": 1151,
+   "temperature": 0.8292502770175191,
+   "brier_raw": 0.01973668131657798,
+   "brier_calibrated": 0.019754540956829336
+  },
+  {
+   "point": 5,
+   "count": 1925,
+   "temperature": 0.8292502770175191,
+   "brier_raw": 0.060627924499301086,
+   "brier_calibrated": 0.05995951579390737
+  },
+  {
+   "point": 6,
+   "count": 1944,
+   "temperature": 0.8292502770175191,
+   "brier_raw": 0.06084211278863217,
+   "brier_calibrated": 0.0603500334309824
+  },
+  {
+   "point": 7,
+   "count": 1526,
+   "temperature": 0.7987718483269121,
+   "brier_raw": 0.06269594507165498,
+   "brier_calibrated": 0.06142939599112148
+  },
+  {
+   "point": 8,
+   "count": 1598,
+   "temperature": 0.6876560219336322,
+   "brier_raw": 0.06493852283845816,
+   "brier_calibrated": 0.06113368522424234
+  },
+  {
+   "point": 9,
+   "count": 1405,
+   "temperature": 0.8608916593317348,
+   "brier_raw": 0.07102403737641041,
+   "brier_calibrated": 0.07023435042219661
+  },
+  {
+   "point": 10,
+   "count": 1467,
+   "temperature": 0.7987718483269121,
+   "brier_raw": 0.07170266779112061,
+   "brier_calibrated": 0.070365095784302
+  },
+  {
+   "point": 11,
+   "count": 1676,
+   "temperature": 0.7694136298324227,
+   "brier_raw": 0.12660465880592806,
+   "brier_calibrated": 0.12406473792842532
+  },
+  {
+   "point": 12,
+   "count": 1674,
+   "temperature": 0.7694136298324227,
+   "brier_raw": 0.13046817995913484,
+   "brier_calibrated": 0.12918554520257428
+  },
+  {
+   "point": 13,
+   "count": 1257,
+   "temperature": 0.7987718483269121,
+   "brier_raw": 0.0830614316756289,
+   "brier_calibrated": 0.08145446232523794
+  },
+  {
+   "point": 14,
+   "count": 1279,
+   "temperature": 0.7987718483269121,
+   "brier_raw": 0.08575625923879558,
+   "brier_calibrated": 0.08479505167937784
+  },
+  {
+   "point": 15,
+   "count": 1046,
+   "temperature": 1.1188931752082893,
+   "brier_raw": 0.08160962544370265,
+   "brier_calibrated": 0.08132096474476139
+  },
+  {
+   "point": 16,
+   "count": 1065,
+   "temperature": 1.0381566134991442,
+   "brier_raw": 0.07396726844641656,
+   "brier_calibrated": 0.07392605873322747
+  },
+  {
+   "point": 17,
+   "count": 198,
+   "temperature": 1.400766911793268,
+   "brier_raw": 0.06976951776557368,
+   "brier_calibrated": 0.06735431812075722
+  },
+  {
+   "point": 18,
+   "count": 185,
+   "temperature": 1.2059085510306964,
+   "brier_raw": 0.06588891251592723,
+   "brier_calibrated": 0.06536841850119691
+  },
+  {
+   "point": 19,
+   "count": 196,
+   "temperature": 1.2059085510306964,
+   "brier_raw": 0.07050270903897463,
+   "brier_calibrated": 0.06957886902296782
+  },
+  {
+   "point": 20,
+   "count": 185,
+   "temperature": 1.1615863496415422,
+   "brier_raw": 0.06175004485610706,
+   "brier_calibrated": 0.06124870308078281
+  },
+  {
+   "point": 21,
+   "count": 188,
+   "temperature": 1.2519219375276875,
+   "brier_raw": 0.07074908101331431,
+   "brier_calibrated": 0.06849951136681012
+  },
+  {
+   "point": 22,
+   "count": 188,
+   "temperature": 1.2059085510306964,
+   "brier_raw": 0.04618663689139578,
+   "brier_calibrated": 0.04712982938314437
+  },
+  {
+   "point": 23,
+   "count": 749,
+   "temperature": 0.9278424754944854,
+   "brier_raw": 0.004584174690159619,
+   "brier_calibrated": 0.0045872497287874296
+  },
+  {
+   "point": 24,
+   "count": 750,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.005719015823261508,
+   "brier_calibrated": 0.0057502765221111906
+  },
+  {
+   "point": 25,
+   "count": 750,
+   "temperature": 0.8937403696414927,
+   "brier_raw": 0.005089884929294002,
+   "brier_calibrated": 0.005122528382470086
+  },
+  {
+   "point": 26,
+   "count": 750,
+   "temperature": 1.0,
+   "brier_raw": 0.007686629076845011,
+   "brier_calibrated": 0.007686629076845011
+  },
+  {
+   "point": 27,
+   "count": 749,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.005805894103234326,
+   "brier_calibrated": 0.005821730096842236
+  },
+  {
+   "point": 28,
+   "count": 749,
+   "temperature": 1.0777691541520114,
+   "brier_raw": 0.006063888797305789,
+   "brier_calibrated": 0.006033323925845593
+  },
+  {
+   "point": 29,
+   "count": 749,
+   "temperature": 1.1188931752082893,
+   "brier_raw": 0.005476552987835615,
+   "brier_calibrated": 0.00544549406530253
+  },
+  {
+   "point": 30,
+   "count": 749,
+   "temperature": 0.8937403696414927,
+   "brier_raw": 0.0029540466803107093,
+   "brier_calibrated": 0.0029956522678099063
+  },
+  {
+   "point": 31,
+   "count": 749,
+   "temperature": 1.0,
+   "brier_raw": 0.005257516380325741,
+   "brier_calibrated": 0.005257516380325741
+  },
+  {
+   "point": 32,
+   "count": 749,
+   "temperature": 1.0381566134991442,
+   "brier_raw": 0.0030066024232083773,
+   "brier_calibrated": 0.0029869648710344502
+  },
+  {
+   "point": 33,
+   "count": 749,
+   "temperature": 1.0,
+   "brier_raw": 0.002648276297657307,
+   "brier_calibrated": 0.002648276297657307
+  },
+  {
+   "point": 34,
+   "count": 749,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.0025825741425384205,
+   "brier_calibrated": 0.0025896205214211336
+  },
+  {
+   "point": 35,
+   "count": 749,
+   "temperature": 0.9278424754944854,
+   "brier_raw": 0.003092574058458294,
+   "brier_calibrated": 0.0031372843277483013
+  },
+  {
+   "point": 36,
+   "count": 749,
+   "temperature": 1.0381566134991442,
+   "brier_raw": 0.0031421934101042615,
+   "brier_calibrated": 0.0031219380524805944
+  },
+  {
+   "point": 37,
+   "count": 749,
+   "temperature": 1.0381566134991442,
+   "brier_raw": 0.0028670641543705492,
+   "brier_calibrated": 0.002852583442076822
+  },
+  {
+   "point": 38,
+   "count": 749,
+   "temperature": 1.0,
+   "brier_raw": 0.0027534532282116214,
+   "brier_calibrated": 0.0027534532282116214
+  },
+  {
+   "point": 39,
+   "count": 749,
+   "temperature": 1.0,
+   "brier_raw": 0.00259001199682309,
+   "brier_calibrated": 0.00259001199682309
+  },
+  {
+   "point": 40,
+   "count": 749,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.0025534317058458224,
+   "brier_calibrated": 0.002561513341457353
+  },
+  {
+   "point": 41,
+   "count": 749,
+   "temperature": 1.1188931752082893,
+   "brier_raw": 0.005038790180972873,
+   "brier_calibrated": 0.004941174992503531
+  },
+  {
+   "point": 42,
+   "count": 749,
+   "temperature": 1.0777691541520114,
+   "brier_raw": 0.00503271134302567,
+   "brier_calibrated": 0.004970700904633987
+  },
+  {
+   "point": 43,
+   "count": 749,
+   "temperature": 1.0777691541520114,
+   "brier_raw": 0.004486688838506509,
+   "brier_calibrated": 0.0044555199566929625
+  },
+  {
+   "point": 44,
+   "count": 749,
+   "temperature": 1.0381566134991442,
+   "brier_raw": 0.003163292918025226,
+   "brier_calibrated": 0.0031448440638898166
+  },
+  {
+   "point": 45,
+   "count": 749,
+   "temperature": 1.1188931752082893,
+   "brier_raw": 0.004526353580414215,
+   "brier_calibrated": 0.004465808068515774
+  },
+  {
+   "point": 46,
+   "count": 749,
+   "temperature": 1.1188931752082893,
+   "brier_raw": 0.005019696647453146,
+   "brier_calibrated": 0.0049162249874604835
+  },
+  {
+   "point": 47,
+   "count": 749,
+   "temperature": 1.0,
+   "brier_raw": 0.002860278048446317,
+   "brier_calibrated": 0.002860278048446317
+  },
+  {
+   "point": 48,
+   "count": 749,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.0029116591380135633,
+   "brier_calibrated": 0.0029210359432189064
+  },
+  {
+   "point": 49,
+   "count": 749,
+   "temperature": 1.0,
+   "brier_raw": 0.0038602537543761654,
+   "brier_calibrated": 0.0038602537543761654
+  },
+  {
+   "point": 50,
+   "count": 749,
+   "temperature": 1.0381566134991442,
+   "brier_raw": 0.004064604330406255,
+   "brier_calibrated": 0.004026663276993924
+  },
+  {
+   "point": 51,
+   "count": 749,
+   "temperature": 1.0381566134991442,
+   "brier_raw": 0.003959963704973398,
+   "brier_calibrated": 0.00392355637992776
+  },
+  {
+   "point": 52,
+   "count": 749,
+   "temperature": 1.0,
+   "brier_raw": 0.0028458416240712218,
+   "brier_calibrated": 0.0028458416240712218
+  },
+  {
+   "point": 53,
+   "count": 750,
+   "temperature": 0.9278424754944854,
+   "brier_raw": 0.0034054001066598314,
+   "brier_calibrated": 0.0034658336966659872
+  },
+  {
+   "point": 54,
+   "count": 750,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.002886659899476532,
+   "brier_calibrated": 0.002900764910979156
+  },
+  {
+   "point": 55,
+   "count": 750,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.0033490027213235515,
+   "brier_calibrated": 0.0033745881637317894
+  },
+  {
+   "point": 56,
+   "count": 750,
+   "temperature": 0.9278424754944854,
+   "brier_raw": 0.003336303810808084,
+   "brier_calibrated": 0.0033863382857314763
+  },
+  {
+   "point": 57,
+   "count": 750,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.0034534412238285458,
+   "brier_calibrated": 0.0034850309827062715
+  },
+  {
+   "point": 58,
+   "count": 750,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.003031159047748311,
+   "brier_calibrated": 0.0030500848139138298
+  },
+  {
+   "point": 59,
+   "count": 750,
+   "temperature": 0.9632458022200177,
+   "brier_raw": 0.00332493774888117,
+   "brier_calibrated": 0.0033499558208666767
+  },
+  {
+   "point": 60,
+   "count": 750,
+   "temperature": 0.9278424754944854,
+   "brier_raw": 0.0031396479878109396,
+   "brier_calibrated": 0.003183112020065927
+  },
+  {
+   "point": 61,
+   "count": 0,
+   "temperature": null
+  },
+  {
+   "point": 62,
+   "count": 0,
+   "temperature": null
+  },
+  {
+   "point": 63,
+   "count": 0,
+   "temperature": null
+  },
+  {
+   "point": 64,
+   "count": 0,
+   "temperature": null
+  },
+  {
+   "point": 65,
+   "count": 0,
+   "temperature": null
+  },
+  {
+   "point": 66,
+   "count": 0,
+   "temperature": null
+  },
+  {
+   "point": 67,
+   "count": 0,
+   "temperature": null
+  },
+  {
+   "point": 68,
+   "count": 0,
+   "temperature": null
+  }
+ ],
+ "radius": [
+  {
+   "point": 0,
+   "count": 1433,
+   "multiplier": 1.089590072631836
+  },
+  {
+   "point": 1,
+   "count": 1246,
+   "multiplier": 0.9975973963737488
+  },
+  {
+   "point": 2,
+   "count": 1242,
+   "multiplier": 0.9728496074676514
+  },
+  {
+   "point": 3,
+   "count": 1157,
+   "multiplier": 0.7979499101638794
+  },
+  {
+   "point": 4,
+   "count": 1105,
+   "multiplier": 0.8433732986450195
+  },
+  {
+   "point": 5,
+   "count": 1935,
+   "multiplier": 0.8240479826927185
+  },
+  {
+   "point": 6,
+   "count": 1930,
+   "multiplier": 0.8257730007171631
+  },
+  {
+   "point": 7,
+   "count": 1565,
+   "multiplier": 0.8800819516181946
+  },
+  {
+   "point": 8,
+   "count": 1541,
+   "multiplier": 0.8073424100875854
+  },
+  {
+   "point": 9,
+   "count": 1459,
+   "multiplier": 0.915622889995575
+  },
+  {
+   "point": 10,
+   "count": 1450,
+   "multiplier": 0.9385427236557007
+  },
+  {
+   "point": 11,
+   "count": 1717,
+   "multiplier": 0.8948031663894653
+  },
+  {
+   "point": 12,
+   "count": 1729,
+   "multiplier": 0.8811818957328796
+  },
+  {
+   "point": 13,
+   "count": 1371,
+   "multiplier": 0.8266634941101074
+  },
+  {
+   "point": 14,
+   "count": 1350,
+   "multiplier": 0.8044087886810303
+  },
+  {
+   "point": 15,
+   "count": 1162,
+   "multiplier": 1.1349682807922363
+  },
+  {
+   "point": 16,
+   "count": 1155,
+   "multiplier": 1.115387201309204
+  },
+  {
+   "point": 17,
+   "count": 229,
+   "multiplier": 1.475080132484436
+  },
+  {
+   "point": 18,
+   "count": 233,
+   "multiplier": 1.2391165494918823
+  },
+  {
+   "point": 19,
+   "count": 237,
+   "multiplier": 1.2028404474258423
+  },
+  {
+   "point": 20,
+   "count": 213,
+   "multiplier": 1.0550882816314697
+  },
+  {
+   "point": 21,
+   "count": 210,
+   "multiplier": 0.9665282368659973
+  },
+  {
+   "point": 22,
+   "count": 241,
+   "multiplier": 1.2367832660675049
+  },
+  {
+   "point": 23,
+   "count": 778,
+   "multiplier": 0.87449049949646
+  },
+  {
+   "point": 24,
+   "count": 777,
+   "multiplier": 0.9209099411964417
+  },
+  {
+   "point": 25,
+   "count": 777,
+   "multiplier": 0.8262073397636414
+  },
+  {
+   "point": 26,
+   "count": 777,
+   "multiplier": 0.8866267204284668
+  },
+  {
+   "point": 27,
+   "count": 778,
+   "multiplier": 0.9495657682418823
+  },
+  {
+   "point": 28,
+   "count": 778,
+   "multiplier": 0.9550479054450989
+  },
+  {
+   "point": 29,
+   "count": 778,
+   "multiplier": 1.0262209177017212
+  },
+  {
+   "point": 30,
+   "count": 778,
+   "multiplier": 0.9522173404693604
+  },
+  {
+   "point": 31,
+   "count": 778,
+   "multiplier": 0.946401834487915
+  },
+  {
+   "point": 32,
+   "count": 778,
+   "multiplier": 0.9243391752243042
+  },
+  {
+   "point": 33,
+   "count": 778,
+   "multiplier": 0.9757583737373352
+  },
+  {
+   "point": 34,
+   "count": 777,
+   "multiplier": 1.0266927480697632
+  },
+  {
+   "point": 35,
+   "count": 777,
+   "multiplier": 1.07351815700531
+  },
+  {
+   "point": 36,
+   "count": 777,
+   "multiplier": 0.9687067866325378
+  },
+  {
+   "point": 37,
+   "count": 777,
+   "multiplier": 0.9126992225646973
+  },
+  {
+   "point": 38,
+   "count": 777,
+   "multiplier": 0.8734177947044373
+  },
+  {
+   "point": 39,
+   "count": 777,
+   "multiplier": 0.9104639291763306
+  },
+  {
+   "point": 40,
+   "count": 777,
+   "multiplier": 0.9350864887237549
+  },
+  {
+   "point": 41,
+   "count": 778,
+   "multiplier": 0.9825592637062073
+  },
+  {
+   "point": 42,
+   "count": 778,
+   "multiplier": 0.909214198589325
+  },
+  {
+   "point": 43,
+   "count": 778,
+   "multiplier": 0.906592845916748
+  },
+  {
+   "point": 44,
+   "count": 778,
+   "multiplier": 0.9216118454933167
+  },
+  {
+   "point": 45,
+   "count": 778,
+   "multiplier": 0.9153095483779907
+  },
+  {
+   "point": 46,
+   "count": 778,
+   "multiplier": 0.9733401536941528
+  },
+  {
+   "point": 47,
+   "count": 778,
+   "multiplier": 0.8513551950454712
+  },
+  {
+   "point": 48,
+   "count": 778,
+   "multiplier": 0.9031058549880981
+  },
+  {
+   "point": 49,
+   "count": 778,
+   "multiplier": 0.8968576788902283
+  },
+  {
+   "point": 50,
+   "count": 778,
+   "multiplier": 0.8944125175476074
+  },
+  {
+   "point": 51,
+   "count": 778,
+   "multiplier": 0.8849695920944214
+  },
+  {
+   "point": 52,
+   "count": 778,
+   "multiplier": 0.8595932126045227
+  },
+  {
+   "point": 53,
+   "count": 777,
+   "multiplier": 0.9310379028320312
+  },
+  {
+   "point": 54,
+   "count": 777,
+   "multiplier": 0.946936845779419
+  },
+  {
+   "point": 55,
+   "count": 777,
+   "multiplier": 0.8656284213066101
+  },
+  {
+   "point": 56,
+   "count": 777,
+   "multiplier": 0.9583316445350647
+  },
+  {
+   "point": 57,
+   "count": 777,
+   "multiplier": 0.9621322751045227
+  },
+  {
+   "point": 58,
+   "count": 777,
+   "multiplier": 0.929945707321167
+  },
+  {
+   "point": 59,
+   "count": 777,
+   "multiplier": 0.8896945118904114
+  },
+  {
+   "point": 60,
+   "count": 777,
+   "multiplier": 0.9354706406593323
+  },
+  {
+   "point": 61,
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "point": 62,
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "point": 63,
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "point": 64,
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "point": 65,
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "point": 66,
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "point": 67,
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "point": 68,
+   "count": 0,
+   "multiplier": null
+  }
+ ]
+}

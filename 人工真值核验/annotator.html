@@ -95,6 +95,7 @@
 
 // 点定义必须与教师原生定义一致（教师按 COCO 关键点定义输出）。
 // 不要自行细化为"外眼角/耳垂/肩峰"等更细标志，否则比的不是同一个点，核验会作废。
+const TARGET_BOXES = {};
 const DEFAULT_POINTS = [
   { id: "left_eye",       name: "左眼（眼睛中心，COCO）", need: true },
   { id: "right_eye",      name: "右眼（眼睛中心，COCO）", need: true },
@@ -134,6 +135,9 @@ function saveLocal() {
   } catch (e) { /* ignore quota */ }
 }
 function loadLocal() {
+  state.annotations = {};
+  state.history = [];
+  state.activePoint = 0;
   try {
     const raw = localStorage.getItem(LS_KEY());
     if (!raw) return;
@@ -207,9 +211,13 @@ function renderList() {
 function goto(i) {
   if (i < 0 || i >= state.images.length) return;
   state.idx = i;
+  state.imgEl = null;
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  state.activePoint = 0;
   const im = state.images[i];
   const img = new Image();
   img.onload = () => {
+    if (state.images[state.idx] !== im) return;
     state.imgEl = img;
     // 等比缩放到合适宽度
     const maxW = Math.min(1100, Math.max(480, $("stage").clientWidth - 4));
@@ -234,6 +242,17 @@ function draw() {
   ctx.drawImage(im, 0, 0, cv.width, cv.height);
   const rec = state.annotations[curName()] || {};
   const s = parseFloat(cv.dataset.scale) || 1;
+  const box = TARGET_BOXES[curName()];
+  if (Array.isArray(box)) {
+    ctx.save();
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = "#00e5ff";
+    ctx.shadowColor = "black";
+    ctx.shadowBlur = 3;
+    ctx.setLineDash([7, 4]);
+    ctx.strokeRect(...box.map(v => v * s));
+    ctx.restore();
+  }
   state.points.forEach((p, i) => {
     const v = rec[p.id];
     ctx.lineWidth = 2;
@@ -263,7 +282,8 @@ cv.addEventListener("click", (e) => {
   const s = parseFloat(cv.dataset.scale) || 1;
   const cx = (e.clientX - rect.left) * (cv.width / rect.width);
   const cy = (e.clientY - rect.top) * (cv.height / rect.height);
-  const ox = Math.round(cx / s), oy = Math.round(cy / s);
+  const ox = Math.max(0, Math.min(state.imgEl.naturalWidth - 1, Math.round(cx / s)));
+  const oy = Math.max(0, Math.min(state.imgEl.naturalHeight - 1, Math.round(cy / s)));
   const p = state.points[state.activePoint];
   if (!p) return;
   const n = curName();
@@ -309,12 +329,16 @@ $("btnReset").onclick = () => {
 };
 
 $("btnExport").onclick = () => {
+  if (!$("annotator").value.trim() || !state.images.length) {
+    alert("请先填写标注者并载入图片。");
+    return;
+  }
   const out = {
     points_def: state.points,
     annotator: $("annotator").value.trim(),
     created_at: new Date().toISOString(),
     coordinate_space: "original_pixel_xy",
-    annotations: state.annotations
+    annotations: Object.fromEntries(state.images.filter(im => state.annotations[im.name]).map(im => [im.name, state.annotations[im.name]]))
   };
   const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
@@ -354,7 +378,7 @@ $("filePoints").onchange = async (e) => {
   }
 };
 
-$("annotator").onchange = () => { loadLocal(); renderPoints(); renderList(); };
+$("annotator").onchange = () => { loadLocal(); renderPoints(); renderList(); draw(); };
 
 /* ---------- 键盘 ---------- */
 document.addEventListener("keydown", (e) => {

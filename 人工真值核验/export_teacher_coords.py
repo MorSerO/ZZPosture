@@ -231,7 +231,10 @@ def main():
                                         float(r["bbox_w"]), float(r["bbox_h"])])
             except Exception:
                 pass
-        rec["teachers"].setdefault(str(teacher), {})[point] = [float(x), float(y)]
+        points = rec["teachers"].setdefault(str(teacher), {})
+        if point in points:
+            raise SystemExit(f"{fn} {teacher} {point} 重复，需按任务清单筛选同一人体后再导出")
+        points[point] = [float(x), float(y)]
         n_used += 1
 
     con.close()

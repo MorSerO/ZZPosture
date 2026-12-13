@@ -81,10 +81,13 @@ def bbox_diag(bbox):
     return max(1e-6, (bbox[2] ** 2 + bbox[3] ** 2) ** 0.5)
 
 
-def coco_samples(coco_path, points):
+def coco_samples(coco_path, points, pilot=False):
     """从 COCO json 生成候选样本：每个 annotation 一条人体记录。"""
     with open(coco_path, "r", encoding="utf-8") as f:
         d = json.load(f)
+    if pilot:
+        from collections import Counter
+        counts = Counter(a["image_id"] for a in d["annotations"])
     imgs = {im["id"]: im for im in d.get("images", [])}
     samples = []
     for ann in d.get("annotations", []):
@@ -92,6 +95,8 @@ def coco_samples(coco_path, points):
             continue
         bbox = ann.get("bbox")
         if not bbox or bbox[2] <= 0 or bbox[3] <= 0:
+            continue
+        if pilot and (counts[ann["image_id"]] != 1 or bbox[3] < 220):
             continue
         kps = ann.get("keypoints")
         if not kps:
@@ -106,6 +111,10 @@ def coco_samples(coco_path, points):
             nneed += 1
             if kps[idx * 3 + 2] > 0:
                 nvis += 1
+        if pilot:
+            nvis = sum(kps[i * 3 + 2] == 2 for i in range(7))
+            if nvis < 5:
+                continue
         if nneed == 0:
             continue
         ratio = nvis / nneed
@@ -144,6 +153,27 @@ def plain_samples(image_dir, points):
             "layer": "unknown",
         })
     return out
+
+
+def available_targets(samples, images):
+    """当前网页按文件名存点，每图取最大可用人体框。"""
+    targets = {}
+    for item in samples:
+        name = item["file_name"]
+        if os.path.basename(name) != name:
+            raise ValueError(f"需要扁平图片目录，发现嵌套路径 {name}")
+        key = name.casefold()
+        if key not in targets:
+            if os.path.isfile(os.path.join(images, name)):
+                targets[key] = item
+            continue
+        old = targets[key]
+        if old["file_name"] != name:
+            raise ValueError(f"图片名称仅大小写不同 {name}")
+        box, prior = item["bbox"], old["bbox"]
+        if box and prior and box[2] * box[3] > prior[2] * prior[3]:
+            targets[key] = item
+    return list(targets.values())
 
 
 def stratified_pick(samples, limit, seed, person_field="person_id"):
@@ -207,7 +237,7 @@ README_TMPL = """标注任务包 · 正姿项目人工真值核验
   右上角「标注者」填你的名字缩写（如 lyc）。
 
 第 5 步：开始标点
-  * 先在左侧点选一个点（如 1. 左眼外眼角），然后在图片对应位置单击。
+  * 先在左侧点选一个点（如 1. 左眼中心），然后在图片对应位置单击。
   * 标完一个点会自动跳到下一个未标点。
   * 快捷键：1-9 选点，Enter 下一张，N 标为不可标注，Ctrl+Z 撤销。
 
@@ -215,7 +245,7 @@ README_TMPL = """标注任务包 · 正姿项目人工真值核验
   1) 点被遮挡 / 太模糊 / 图中没有这个人 → 点「标为不可标注」，不要瞎猜。
   2) 按 points.json 里每点的定义统一口径，组内一致。
   3) 不要旋转、裁剪、放大导出图片。
-  4) 如果界面里出现其他参考点，只作参考，标在"你认为对"的位置。
+  4) 多人图只标青色虚线框指定的人。无法确定目标时请反馈给分配者。
 
 第 6 步：提交
   全部完成后点右上角「导出标注 JSON」，把下载的 annotations_*.json 发回给任务分配者。
@@ -241,7 +271,12 @@ def main():
     ap.add_argument("--annotator-html", default=None, help="annotator.html 路径（默认与脚本同目录）")
     ap.add_argument("--exclude-out", default=None,
                     help="训练排除清单输出路径（默认 <out>/exclude_from_training.txt）")
+    ap.add_argument("--pilot", action="store_true", help="生成 20 张头肩互检练习包")
     args = ap.parse_args()
+    if args.pilot:
+        if not args.coco or args.points or os.path.exists(args.out):
+            ap.error("--pilot 需要 --coco、默认七点和未创建的输出目录")
+        args.limit = 20
 
     if not os.path.isdir(args.images):
         raise SystemExit("图片目录不存在: " + args.images)
@@ -251,31 +286,45 @@ def main():
     if args.coco:
         if not os.path.isfile(args.coco):
             raise SystemExit("coco json 不存在: " + args.coco)
-        samples = coco_samples(args.coco, points)
+        samples = coco_samples(args.coco, points, args.pilot)
         print("[i] COCO 候选人体记录: %d" % len(samples))
     else:
         samples = plain_samples(args.images, points)
         print("[i] 候选图片: %d" % len(samples))
 
-    picked = stratified_pick(samples, args.limit, args.seed, args.person_field)
+    pool = available_targets(samples, args.images)
+    print(f"[i] 可用且文件名唯一的图片 {len(pool)} 张")
+    if not pool or args.limit <= 0:
+        ap.error("需要可用图片和正数抽样量")
+    if args.pilot:
+        rng = random.Random(args.seed)
+        picked = []
+        for layer, size in (("full", 12), ("partial", 8)):
+            group = [s for s in pool if s["layer"] == layer]
+            if len(group) < size:
+                ap.error(f"{layer} 只有 {len(group)} 张，需要 {size} 张")
+            picked.extend(rng.sample(group, size))
+        rng.shuffle(picked)
+        if len({s["file_name"] for s in picked}) != 20:
+            ap.error("图片文件名重复")
+    else:
+        picked = stratified_pick(pool, args.limit, args.seed, args.person_field)
     print("[i] 抽样: %d 条" % len(picked))
 
     out = args.out
     out_img = os.path.join(out, "images")
+    if os.path.isdir(out_img) and os.listdir(out_img):
+        ap.error("输出图片目录非空，请指定新目录以免混入旧任务")
     os.makedirs(out_img, exist_ok=True)
 
-    copied, missing = 0, []
+    copied = 0
     for s in picked:
         src = os.path.join(args.images, s["file_name"])
         if not os.path.isfile(src):
-            missing.append(s["file_name"])
-            continue
+            ap.error(f"抽样后图片已不存在 {src}")
         shutil.copy2(src, os.path.join(out_img, s["file_name"]))
         copied += 1
-    print("[i] 复制图片: %d，缺失: %d" % (copied, len(missing)))
-    if missing:
-        print("[!] 缺失示例:", missing[:5])
-
+    print(f"[i] 实际复制 {copied} 张，目标 {args.limit} 张")
     with open(os.path.join(out, "points.json"), "w", encoding="utf-8") as f:
         json.dump({"points_def": points}, f, ensure_ascii=False, indent=2)
 
@@ -286,17 +335,24 @@ def main():
         "points_count": len(points),
         "images_source": os.path.abspath(args.images),
         "coco_source": os.path.abspath(args.coco) if args.coco else None,
-        "n_requested": len(picked),
+        "n_requested": args.limit,
         "n_copied": copied,
-        "n_missing": len(missing),
-        "missing": missing[:50],
+        "n_missing": 0,
+        "missing": [],
         "samples": picked,
         "note": "本批为人工真值批次：不得进入训练/校准，只用于核验教师标签与最终独立测试。",
     }
+    if args.pilot:
+        manifest["note"] = "仅供双人互检练习，不能作为独立测试或校准数据。"
+        manifest.pop("images_source")
+        manifest.pop("coco_source")
+        manifest["created_at"] = manifest["created_at"][:10]
     with open(os.path.join(out, "task_manifest.json"), "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=2)
 
     with open(os.path.join(out, "README.txt"), "w", encoding="utf-8") as f:
+        if args.pilot:
+            f.write("仅供口径练习。两人使用不同代号独立完成，每图七点，遮挡选不可标。不能用于独立测试。\n")
         f.write(README_TMPL.format(n=copied))
 
     # 训练排除清单：这批图片已用于人工真值，必须从训练池排除，保证"独立"
@@ -311,7 +367,15 @@ def main():
     # 附带标注器
     html_src = args.annotator_html or os.path.join(os.path.dirname(os.path.abspath(__file__)), "annotator.html")
     if os.path.isfile(html_src):
-        shutil.copy2(html_src, os.path.join(out, "annotator.html"))
+        with open(html_src, encoding="utf-8") as f:
+            html = f.read()
+        boxes = {s["file_name"]: s["bbox"] for s in picked if s["bbox"]}
+        marker = "const TARGET_BOXES = {};"
+        if boxes and marker not in html:
+            print("[!] 自定义标注器没有目标框，请先确认多人图标注对象")
+        payload = json.dumps(boxes).replace("<", r"\u003c")
+        with open(os.path.join(out, "annotator.html"), "w", encoding="utf-8") as f:
+            f.write(html.replace(marker, f"const TARGET_BOXES = {payload};"))
         print("[i] 已附带 annotator.html")
     else:
         print("[!] 未找到 annotator.html，请手动复制：", html_src)

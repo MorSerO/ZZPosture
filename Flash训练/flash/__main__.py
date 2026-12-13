@@ -14,6 +14,8 @@
   metric-eval [--role val|test]   posture-measure errors of the main best weights and every fine-tuning run
   measure-calibrate     95% ranges of the posture measures from the point radii (calibration_prob)
   measure-eval [--role val|test]  coverage and width of those ranges against a constant-width range
+  joint-train           network that predicts each measure's error range from all its points together (quality_train), then calibrates it
+  joint-eval [--role val|test]   joint ranges vs independent propagation vs a constant range
   measure-compare       posture-measure errors of Flash (main and metric-tune runs) vs the teachers on the 133-point test set
 """
 from __future__ import annotations
@@ -26,7 +28,7 @@ from .common import load_config, read_json, resolve, workspace, write_json
 
 def main(argv=None):
     p = argparse.ArgumentParser(prog='flash')
-    p.add_argument('command', choices=['build-data', 'bench', 'train', 'resume', 'stop', 'eval', 'compare', 'quality', 'calibrate', 'predict', 'metric-tune', 'metric-eval', 'measure-calibrate', 'measure-eval', 'measure-compare'])
+    p.add_argument('command', choices=['build-data', 'bench', 'train', 'resume', 'stop', 'eval', 'compare', 'quality', 'calibrate', 'predict', 'metric-tune', 'metric-eval', 'measure-calibrate', 'measure-eval', 'joint-train', 'joint-eval', 'measure-compare'])
     p.add_argument('--config'); p.add_argument('--role', default='val'); p.add_argument('--weights')
     p.add_argument('--no-flip', action='store_true'); p.add_argument('--steps', type=int, default=40)
     p.add_argument('--batch-size', type=int); p.add_argument('--checkpointing', action='store_true')
@@ -67,9 +69,10 @@ def main(argv=None):
             print(metric_tune.run(config, a.name, a.metric_weight, resume=a.resume, max_steps=a.max_steps,
                                   limit_train=a.limit_train, limit_val=a.limit_val))
         else:
-            table = metric_tune.compare_runs(config, a.role, device_for(config), limit=a.limit_val)
+            table, differences = metric_tune.compare_runs(config, a.role, device_for(config), limit=a.limit_val)
             out = workspace(config) / 'reports' / f'metric_eval_{a.role}.json'
-            write_json(out, {'role': a.role, 'flip_test': config['train']['eval_flip'], 'runs': table})
+            write_json(out, {'role': a.role, 'flip_test': config['train']['eval_flip'], 'runs': table,
+                             'differences': differences})
             names = list(table)
             if not names:
                 raise SystemExit('No weights to compare yet.')
@@ -77,7 +80,7 @@ def main(argv=None):
             head = f"{'measure (unit, people)':<40}" + ''.join(f'{n[:14]:>16}' for n in names)
 
             def mae(n, name):
-                v = table[n]['measures'][name]['mae']
+                v = table[n]['measures'][name]['capped_mae']
                 return float('nan') if v is None else v
             for group in GROUP_NAMES:
                 print(f'\n[{group}]'); print(head)
@@ -100,6 +103,27 @@ def main(argv=None):
         for name, s in sorted(result['scores'].items(), key=lambda kv: kv[1].get('all', kv[1].get('trunk', 9))):
             print(f'{name:<34}' + ''.join(f"{s[g]:>10.3f}" if g in s else f"{'-':>10}" for g in groups))
         print('Saved', out)
+    elif a.command in ('joint-train', 'joint-eval'):
+        from . import measure_head
+        from .train import device_for
+        device = device_for(config)
+        if a.command == 'joint-train':
+            info = measure_head.fit(config, device)
+            print(json.dumps(info['members'], indent=1))
+            print(f"Measures with a joint 95% range: {sum(r['multiplier'] is not None for r in info['measures'])} of {len(info['measures'])}")
+        else:
+            result = measure_head.evaluate(config, a.role, device, limit=a.limit_val)
+            out = workspace(config) / 'reports' / f'joint_eval_{a.role}.json'
+            write_json(out, result); stats = ('coverage', 'width', 'interval', 'spearman', 'keep50', 'low_coverage')
+            print(f"{'method (mean over measures)':<40}" + ''.join(f'{s:>14}' for s in stats))
+            for name, s in result['summary'].items():
+                print(f'{name:<40}' + ''.join(f'{s[k]:>14.3f}' for k in stats))
+            print(f"\n{'measure (people)':<40}{'coverage':>14}{'median 95%':>14}{'(propagated)':>14}{'rank corr':>14}{'(propagated)':>14}")
+            for r in result['measures']:
+                j, q = r['methods']['joint'], r['methods']['propagation']
+                print(f"{r['measure'] + ' (' + r['unit'] + ', ' + str(r['count']) + ')':<40}{j['coverage']:>14.3f}{j['median_halfwidth']:>14.3g}"
+                      f"{q['median_halfwidth']:>14.3g}{j['spearman']:>14.2f}{q['spearman']:>14.2f}")
+            print('Saved', out)
     elif a.command in ('measure-calibrate', 'measure-eval'):
         from . import measure_confidence
         from .train import device_for

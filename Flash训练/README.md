@@ -64,6 +64,8 @@ bash run.sh eval --role test    # 在测试集上评测
 bash run.sh compare             # 在 133 点固定测试集上与各教师对比
 bash run.sh measure-calibrate   # 把点置信度传到 37 个体态量，校准各体态量的 95% 范围
 bash run.sh measure-eval --role test   # 体态量范围的覆盖率和宽度（与固定范围对比）
+bash run.sh joint-train                # 联合不确定度：把一个体态量的所有点放在一起预测误差范围并校准
+bash run.sh joint-eval --role test     # 与独立传播、固定范围对比
 bash run.sh predict --image 图片 --box x,y,宽,高   # 单张图片：69 点坐标和置信度（校准后附体态量及其 95% 范围）
 bash run_metric.sh tune control 0        # 主训练后：体态指标微调的对照组
 bash run_metric.sh tune metric 0.001     # 加体态指标误差的一组
@@ -78,7 +80,7 @@ bash run_metric.sh eval test             # 比较主训练、对照组和指标�
 "/mnt/d/Personal Documents/2026个人项目/本地教师标注/.venv/bin/python" -B -m unittest discover -s tests -v
 ```
 
-共 33 项。`test_flash.py` 12 项，覆盖：热图编码后 DARK 解码的亚像素误差、翻转热图与翻转标签一致、分组损失、模型形状与参数量、位置编码与 MAE 公式一致、MAE 权重加载与形状不符时拒绝、逐层学习率、裁剪矩阵、断点续训的采样顺序、图像中的亮点与变换后的标签位置一致。
+共 42 项。`test_flash.py` 12 项，覆盖：热图编码后 DARK 解码的亚像素误差、翻转热图与翻转标签一致、分组损失、模型形状与参数量、位置编码与 MAE 公式一致、MAE 权重加载与形状不符时拒绝、逐层学习率、裁剪矩阵、断点续训的采样顺序、图像中的亮点与变换后的标签位置一致。
 
 `test_confidence.py` 6 项，在 CPU 上用小模型和合成图片运行，不涉及真实训练。覆盖：评测和置信度两条路径解码出的坐标完全一致；质量头能从特征学到误差；95% 半径在新数据上的覆盖率落在 94%–97%；温度校准能修正过度自信的概率；没有足够参考的点（含 GPA 8 点）不输出置信度；质量训练、校准、评测、预测全流程，以及换了定位权重后拒绝沿用旧的质量头和校准。
 

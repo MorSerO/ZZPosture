@@ -173,11 +173,12 @@ def evaluate(config, role, device, data=None, limit=None):
     return {'role': role, 'people': g['people'], 'coverage_target': mc['coverage'], 'summary': summary, 'measures': rows}
 
 
-def for_person(config, xy, radius, bbox, mc):
-    """Measures with calibrated 95% ranges for one person (used by predict). xy (69,2), radius (69,), bbox (4,)."""
-    s = settings(config)
-    raw = raw_halfwidth(xy[None], radius[None], s['samples'], s['seed'])[0]
-    hw = halfwidths(raw[None], mc)[0]
+def for_person(config, xy, radius, bbox, mc, hw=None):
+    """Measures with calibrated 95% ranges for one person (used by predict). xy (69,2), radius (69,), bbox (4,).
+    hw: half-widths (M,) already computed by the joint head; by default they are propagated from the point radii."""
+    if hw is None:
+        s = settings(config)
+        hw = halfwidths(raw_halfwidth(xy[None], radius[None], s['samples'], s['seed']), mc)[0]
     pts = torch.as_tensor(np.asarray(xy, np.float64))[None]
     values = posture.compute(pts)[0].numpy()
     ok, _ = posture.valid(pts, torch.ones(1, 69, dtype=torch.float64), torch.as_tensor(min_segment_px(config, np.asarray(bbox)[None])))

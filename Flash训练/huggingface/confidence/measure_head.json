@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-12",
+ "locator_sha256": "8cec9fd723d7016286016e99a7ce5e93cbc1e70791e57577743874c1725f7fea",
+ "quality_sha256": "faaca982266a49299578a724f6b016cf23fe4b19f94bc60ce25c3ba3610eb6d3",
+ "calibration_sha256": "c2cdbb3a303b788e20a92321d842f264d0589246b77a3f31f6793e136ee10d7d",
+ "weights_sha256": "ca8c167eeeea9adb0b6371c47ff2ff3c4e168c9be04c76c048e1360b9ab7e553",
+ "settings": {
+  "epochs": 40,
+  "batch_people": 256,
+  "lr": 0.001,
+  "weight_decay": 0.05,
+  "hidden": 192,
+  "image_dim": 64,
+  "dropout": 0.3,
+  "folds": 5,
+  "members": 5,
+  "image_features": true
+ },
+ "image_in": 256,
+ "members": [
+  {
+   "member": 0,
+   "best_epoch": 23,
+   "val_loss": 0.26520615816116333,
+   "val_loss_start": 0.5367414355278015,
+   "train_loss_last": 0.2617204487323761
+  },
+  {
+   "member": 1,
+   "best_epoch": 34,
+   "val_loss": 0.2653103172779083,
+   "val_loss_start": 0.5367414355278015,
+   "train_loss_last": 0.2729502022266388
+  },
+  {
+   "member": 2,
+   "best_epoch": 34,
+   "val_loss": 0.2655692994594574,
+   "val_loss_start": 0.5367414355278015,
+   "train_loss_last": 0.27431994676589966
+  },
+  {
+   "member": 3,
+   "best_epoch": 34,
+   "val_loss": 0.26500871777534485,
+   "val_loss_start": 0.5367414355278015,
+   "train_loss_last": 0.27351200580596924
+  },
+  {
+   "member": 4,
+   "best_epoch": 27,
+   "val_loss": 0.2663079500198364,
+   "val_loss_start": 0.5367414355278015,
+   "train_loss_last": 0.2630870044231415
+  }
+ ],
+ "role": "calibration_prob",
+ "people": 2229,
+ "train_people": 5974,
+ "val_people": 1465,
+ "coverage": 0.95,
+ "measures": [
+  {
+   "measure": "eye_line",
+   "group": "face",
+   "unit": "deg",
+   "count": 722,
+   "multiplier": 1.0818924824607667
+  },
+  {
+   "measure": "mouth_line",
+   "group": "face",
+   "unit": "deg",
+   "count": 656,
+   "multiplier": 1.0166234594053165
+  },
+  {
+   "measure": "mouth_vs_eye_line",
+   "group": "face",
+   "unit": "deg",
+   "count": 655,
+   "multiplier": 0.8835799659288064
+  },
+  {
+   "measure": "eye_width_ratio",
+   "group": "face",
+   "unit": "ratio",
+   "count": 283,
+   "multiplier": 0.7191421296010488
+  },
+  {
+   "measure": "brow_eye_height_diff",
+   "group": "face",
+   "unit": "ratio",
+   "count": 722,
+   "multiplier": 0.892862678410531
+  },
+  {
+   "measure": "nose_offset",
+   "group": "face",
+   "unit": "ratio",
+   "count": 722,
+   "multiplier": 0.9565465530265306
+  },
+  {
+   "measure": "chin_offset",
+   "group": "face",
+   "unit": "ratio",
+   "count": 722,
+   "multiplier": 0.924465136977568
+  },
+  {
+   "measure": "jaw_mirror_diff",
+   "group": "face",
+   "unit": "ratio",
+   "count": 722,
+   "multiplier": 0.9850847159025573
+  },
+  {
+   "measure": "nose_width_balance",
+   "group": "face",
+   "unit": "ratio",
+   "count": 75,
+   "multiplier": null
+  },
+  {
+   "measure": "shoulder_line",
+   "group": "trunk",
+   "unit": "deg",
+   "count": 1817,
+   "multiplier": 0.8909812382075982
+  },
+  {
+   "measure": "shoulder_vs_hip_line",
+   "group": "trunk",
+   "unit": "deg",
+   "count": 1499,
+   "multiplier": 0.9402257654755576
+  },
+  {
+   "measure": "trunk_axis",
+   "group": "trunk",
+   "unit": "deg",
+   "count": 1534,
+   "multiplier": 0.8452718937418827
+  },
+  {
+   "measure": "trunk_shift",
+   "group": "trunk",
+   "unit": "ratio",
+   "count": 1506,
+   "multiplier": 0.9394144748127792
+  },
+  {
+   "measure": "head_offset",
+   "group": "trunk",
+   "unit": "ratio",
+   "count": 821,
+   "multiplier": 0.8217609081968275
+  },
+  {
+   "measure": "head_over_pelvis",
+   "group": "trunk",
+   "unit": "ratio",
+   "count": 816,
+   "multiplier": 1.065175731705666
+  },
+  {
+   "measure": "ear_shoulder_left",
+   "group": "trunk",
+   "unit": "deg",
+   "count": 1084,
+   "multiplier": 0.9253620550587635
+  },
+  {
+   "measure": "ear_shoulder_right",
+   "group": "trunk",
+   "unit": "deg",
+   "count": 1112,
+   "multiplier": 0.8706644720755854
+  },
+  {
+   "measure": "gpa_trunk_axis",
+   "group": "trunk",
+   "unit": "deg",
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "measure": "gpa_head_vs_upper_trunk",
+   "group": "trunk",
+   "unit": "deg",
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "measure": "gpa_trunk_bend",
+   "group": "trunk",
+   "unit": "deg",
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "measure": "gpa_midline_offset",
+   "group": "trunk",
+   "unit": "ratio",
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "measure": "gpa_midline_max_offset",
+   "group": "trunk",
+   "unit": "ratio",
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "measure": "gpa_polyline_bend",
+   "group": "trunk",
+   "unit": "ratio",
+   "count": 0,
+   "multiplier": null
+  },
+  {
+   "measure": "hip_line",
+   "group": "hip_leg",
+   "unit": "deg",
+   "count": 1594,
+   "multiplier": 1.0442008465496455
+  },
+  {
+   "measure": "knee_left",
+   "group": "hip_leg",
+   "unit": "deg",
+   "count": 1007,
+   "multiplier": 1.0637782175493764
+  },
+  {
+   "measure": "knee_right",
+   "group": "hip_leg",
+   "unit": "deg",
+   "count": 1025,
+   "multiplier": 0.9236537815528026
+  },
+  {
+   "measure": "knee_offset_left",
+   "group": "hip_leg",
+   "unit": "ratio",
+   "count": 1007,
+   "multiplier": 0.988575905616783
+  },
+  {
+   "measure": "knee_offset_right",
+   "group": "hip_leg",
+   "unit": "ratio",
+   "count": 1025,
+   "multiplier": 0.9858284966192544
+  },
+  {
+   "measure": "knee_ankle_distance_ratio",
+   "group": "hip_leg",
+   "unit": "ratio",
+   "count": 939,
+   "multiplier": 0.874742532858682
+  },
+  {
+   "measure": "leg_length_diff",
+   "group": "hip_leg",
+   "unit": "ratio",
+   "count": 934,
+   "multiplier": 0.9034173625722568
+  },
+  {
+   "measure": "trunk_thigh_left",
+   "group": "hip_leg",
+   "unit": "deg",
+   "count": 1189,
+   "multiplier": 0.9707784428432142
+  },
+  {
+   "measure": "trunk_thigh_right",
+   "group": "hip_leg",
+   "unit": "deg",
+   "count": 1203,
+   "multiplier": 0.9481746919983117
+  },
+  {
+   "measure": "shank_foot_left",
+   "group": "foot",
+   "unit": "deg",
+   "count": 177,
+   "multiplier": 0.8598831343623894
+  },
+  {
+   "measure": "shank_foot_right",
+   "group": "foot",
+   "unit": "deg",
+   "count": 163,
+   "multiplier": 0.8815339123338358
+  },
+  {
+   "measure": "heel_stance_ratio",
+   "group": "foot",
+   "unit": "ratio",
+   "count": 158,
+   "multiplier": 1.4083493417704673
+  },
+  {
+   "measure": "elbow_left",
+   "group": "arm",
+   "unit": "deg",
+   "count": 1270,
+   "multiplier": 1.0195397650924658
+  },
+  {
+   "measure": "elbow_right",
+   "group": "arm",
+   "unit": "deg",
+   "count": 1349,
+   "multiplier": 0.9057733443175418
+  }
+ ]
+}

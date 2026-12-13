@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-11",
+ "locator_sha256": "8cec9fd723d7016286016e99a7ce5e93cbc1e70791e57577743874c1725f7fea",
+ "quality_sha256": "faaca982266a49299578a724f6b016cf23fe4b19f94bc60ce25c3ba3610eb6d3",
+ "flip": true,
+ "tolerance": 0.05,
+ "hidden": 128,
+ "features": [
+  "pooled_head_256",
+  "peak",
+  "log_mass",
+  "entropy",
+  "spread_x",
+  "spread_y",
+  "second_peak",
+  "border",
+  "flip_gap",
+  "log_size"
+ ],
+ "in_dim": 265,
+ "best_epoch": 21,
+ "val_loss": 0.7204554080963135,
+ "train_people": 5974,
+ "val_people": 1465,
+ "val_uncalibrated_brier": 0.034827787429094315
+}

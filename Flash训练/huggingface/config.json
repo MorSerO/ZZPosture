@@ -1,0 +1,33 @@
+{
+ "model_type": "zzposture-flash",
+ "points": 69,
+ "parameters": 90191429,
+ "model": {
+  "input_hw": [
+   384,
+   288
+  ],
+  "patch": 16,
+  "dim": 768,
+  "layers": 12,
+  "heads": 12,
+  "drop_path": 0.2,
+  "head_channels": 256
+ },
+ "labels": {
+  "heatmap_sigma": 2.0
+ },
+ "augment": {
+  "padding": 1.25
+ },
+ "metric_tune": {
+  "angle_scale_deg": 5,
+  "ratio_scale": 0.05,
+  "min_segment_px": 8
+ },
+ "propagation": {
+  "samples": 256,
+  "seed": 0
+ },
+ "weights_sha256": "8cec9fd723d7016286016e99a7ce5e93cbc1e70791e57577743874c1725f7fea"
+}

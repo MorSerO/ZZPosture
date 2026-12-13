@@ -1,5 +1,7 @@
 # Flash 训练（v2，重写版）
 
+训练好的模型：**[huggingface.co/MorSerO/ZZPosture-Flash](https://huggingface.co/MorSerO/ZZPosture-Flash)**（推理代码、主权重、置信度和误差范围；CC BY-NC 4.0）。发布包由 `build_huggingface.py` 生成在 `huggingface/`，权重文件不进 Git。
+
 更新日期：2026-12-08
 
 这是重新写过的 flash 训练程序，替代原来的 `本地训练`（已删除）。目标是让 flash 尽量接近教师模型的精度。

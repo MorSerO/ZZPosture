@@ -1,0 +1,267 @@
+# 从头到脚的体态检查单。报告的主要内容按这里的顺序生成。
+# items：程序测量的项目。
+#   mode zero：以“左右对称、竖直”为准，按偏多少分级；mode others：侧面没有统一标准，和同类站立照里的人比。
+#   grades：到第一个数算轻微，第二个算有些，第三个算明显；小于第一个数算端正。数值和指标同单位（度或百分比），是本项目按肉眼能不能看出来定的，不是医学标准。
+#   min：mode others 用，偏差小于这个数就算端正。
+#   same_as：和另一项往同一边偏时，只留更明显的一项。
+#   postures：适用的姿势，没写就是只看站立。face：脸转向一侧时不算数。
+#   outcomes：每种偏法的说法（says）、马上能做的调整（fix）、常见情况（often）和练习（train，按优先排）。<side>/<other> 是偏向的一侧和另一侧。
+# look：没有可靠测量、只能由 LLM 看图回答的项目。
+# 哪种偏差练哪些动作，是健身里的常见思路，没有在本项目验证，也没有专业人员审核。
+parts: [头颈, 五官, 肩, 躯干, 腰胯, 腿膝, 脚]
+items:
+  head_tilt:
+    postures: [standing, sitting]
+    part: 头颈
+    name: 头正不正
+    measure: eye_line
+    mode: zero
+    grades: [1.5, 4, 8]
+    views: [front]
+    ok: 头是正的
+    outcomes:
+      side: {says: 头往<side>歪, fix: 对着镜子，把两只眼睛放到一样高，<side>耳朵离开肩膀一点, often: 常见于总用一侧接电话、托腮、侧着看屏幕, train: [neck_side_stretch, chin_tuck], focus: 颈侧拉伸时，头往<other>边歪，多拉<side>侧的脖子}
+  head_shift:
+    postures: [standing, sitting]
+    part: 头颈
+    name: 头在不在两肩中间
+    measure: head_offset
+    mode: zero
+    grades: [3, 7, 12]
+    views: [front]
+    ok: 头在两肩中间
+    outcomes:
+      side: {says: 头偏向<side>边, fix: 下巴微收，把头水平移回两肩中间, often: 常和歪头、高低肩一起出现, train: [neck_side_stretch, chin_tuck, shoulder_blades]}
+  head_forward:
+    postures: [standing, sitting, walking]
+    part: 头颈
+    name: 头有没有往前探
+    measure: ear_shoulder_near
+    mode: others
+    min: 0
+    views: [side]
+    ok: 头基本在肩膀上方
+    outcomes:
+      forward: {says: 头往前探, fix: 下巴水平往后收，让耳朵回到肩膀正上方, often: 常见于长时间低头看手机、看电脑, train: [chin_tuck, wall_angel, shoulder_blades, standing_row]}
+  eyes_mouth:
+    part: 五官
+    name: 眼睛和嘴平不平行
+    measure: mouth_vs_eye_line
+    mode: zero
+    grades: [1.5, 3, 5]
+    views: [front]
+    face: true
+    ok: 眼睛和嘴是平行的
+    outcomes:
+      side: {says: 嘴角<side>边低一点（以眼睛为准）, fix: 放松脸，闭嘴自然看镜头，再拍一张对比, often: 说话、笑、咬牙时很常见，很多人天生也有一点, train: []}
+  nose:
+    part: 五官
+    name: 鼻子正不正
+    measure: nose_offset
+    mode: zero
+    grades: [4, 9, 16]
+    views: [front]
+    face: true
+    ok: 鼻子在脸的中间
+    outcomes:
+      side: {says: 鼻尖偏向<side>边, fix: 把脸正对镜头再拍一张；如果每次都偏同一边，多半是天生的, often: 脸稍微转一点就会这样，很多人天生也有一点, train: []}
+  chin:
+    part: 五官
+    name: 下巴正不正
+    measure: chin_offset
+    mode: zero
+    grades: [5, 10, 18]
+    views: [front]
+    face: true
+    ok: 下巴在脸的中间
+    outcomes:
+      side: {says: 下巴偏向<side>边, fix: 牙齿轻轻合上、脸正对镜头再拍一张对比, often: 脸稍微转一点、张嘴时会这样，很多人天生也有一点, train: []}
+  shoulders:
+    postures: [standing, sitting]
+    part: 肩
+    name: 两肩平不平
+    measure: shoulder_line
+    mode: zero
+    grades: [1.5, 3, 6]
+    views: [front, back]
+    ok: 两肩一样高
+    outcomes:
+      side: {says: 高低肩，<side>肩低、<other>肩高, fix: 先耸肩再完全放松，让两边肩膀自然落平, often: 常见于总用一侧背包、提东西，或写字打字时一边肩膀架着, train: [neck_side_stretch, standing_row, shoulder_blades, side_plank], focus: 颈侧拉伸多拉偏高的<other>侧}
+  trunk_lean:
+    same_as: whole_lean
+    postures: [standing, sitting]
+    part: 躯干
+    name: 上身直不直
+    measure: trunk_axis
+    mode: zero
+    grades: [1, 2.5, 5]
+    views: [front, back]
+    ok: 上身是竖直的
+    outcomes:
+      side: {says: 没站直，上身往<side>歪, fix: 想象头顶有根线往上提，把胸口移回肚脐正上方, often: 常见于把重心压在一条腿上、总往一边靠, train: [side_plank, bird_dog, wall_check]}
+  trunk_shift:
+    same_as: trunk_lean
+    part: 躯干
+    name: 上身有没有往一边挪
+    measure: trunk_shift
+    mode: zero
+    grades: [4, 8, 13]
+    views: [front, back]
+    ok: 上身在骨盆正上方
+    outcomes:
+      side: {says: 上身整体往<side>边挪, fix: 两脚平均踩地，把肋骨移回骨盆正上方, often: 常见于习惯单腿站, train: [side_plank, bird_dog, wall_check]}
+  trunk_pitch:
+    same_as: whole_pitch
+    part: 躯干
+    name: 上身前倾还是后仰
+    measure: trunk_axis
+    mode: others
+    min: 0
+    views: [side]
+    ok: 上身前后是直的
+    outcomes:
+      forward: {says: 上身往前倾, fix: 胸口打开，把肩膀移回胯的正上方, often: 常见于久坐后直接站起来、弯腰干活, train: [bird_dog, hip_bridge, hip_flexor_stretch]}
+      backward: {says: 上身往后仰, fix: 肋骨往下收，肚子微微用力，把肩膀移回胯的正上方, often: 常见于挺着肚子、腰往后靠着站, train: [abdominal_brace, plank, hip_bridge]}
+  whole_lean:
+    part: 躯干
+    name: 整个人直不直
+    measure: body_lean
+    mode: zero
+    grades: [1, 2.5, 5]
+    views: [front, back]
+    ok: 从脚到肩是一条竖直线
+    outcomes:
+      side: {says: 整个人往<side>斜, fix: 两脚同宽站稳，体重平均分到两只脚, often: 常见于重心压在一条腿上, train: [single_leg_balance, side_plank, wall_check]}
+  whole_pitch:
+    part: 躯干
+    name: 整个人前倾还是后仰
+    measure: body_lean
+    mode: others
+    min: 0
+    views: [side]
+    ok: 从脚到肩前后是直的
+    outcomes:
+      forward: {says: 整个人往前倾, fix: 重心往脚跟移一点，落在脚掌中间, often: 重心太靠前脚掌时会这样, train: [calf_stretch, bird_dog, wall_check]}
+      backward: {says: 整个人往后仰, fix: 重心往前移一点，落在脚掌中间, often: 重心太靠脚跟、腰往后靠时会这样, train: [abdominal_brace, plank, wall_check]}
+  hips:
+    part: 腰胯
+    name: 两边胯平不平
+    measure: hip_line
+    mode: zero
+    grades: [1.5, 3, 6]
+    views: [front, back]
+    ok: 两边胯一样高
+    outcomes:
+      side: {says: 胯不平，<side>边低、<other>边高, fix: 两膝都伸直但别锁死，体重平均分到两只脚, often: 常见于重心总压在同一条腿上, train: [hip_abduction, side_plank, single_leg_balance]}
+  hip_side:
+    part: 腰胯
+    name: 胯有没有往一边顶
+    measure: hip_sway
+    mode: zero
+    grades: [2, 3.5, 6]
+    views: [front, back]
+    ok: 胯在正中间
+    outcomes:
+      side: {says: 胯往<side>边顶出去, fix: 把胯收回两脚中间，两只脚踩得一样实, often: 常见于“稍息”那样单腿站, train: [hip_abduction, side_plank, single_leg_balance]}
+  hip_forward:
+    part: 腰胯
+    name: 胯有没有往前顶
+    measure: hip_sway
+    mode: others
+    min: 0
+    views: [side]
+    ok: 胯的前后位置正常
+    outcomes:
+      forward: {says: 胯往前顶, fix: 臀部和肚子轻轻收紧，把胯收回脚踝正上方, often: 常见于挺着肚子、靠腰撑着站, train: [abdominal_brace, hip_bridge, hip_flexor_stretch]}
+      backward: {says: 臀部往后坐, fix: 把胯往前送一点，回到脚踝正上方, often: 常见于弯着腰站、重心太靠后, train: [hip_flexor_stretch, hip_bridge, wall_check]}
+  knee_left: &knee
+    part: 腿膝
+    name: 左膝直不直
+    measure: knee_offset_left
+    mode: zero
+    grades: [2.5, 5, 9]
+    views: [front, back]
+    ok: 左膝对着脚踝
+    outcomes:
+      inward: {says: 左膝往里扣, fix: 膝盖对准第二根脚趾，足弓轻轻提起来, often: 臀部外侧没力气、脚往里塌时常见；脚尖朝向和站姿也会影响, train: [clamshell, hip_abduction, half_squat]}
+      outward: {says: 左膝往外撇, fix: 两脚与胯同宽，脚尖朝前，膝盖对准脚尖, often: 站得太开、脚尖朝外时会这样；骨头本身的弯曲锻炼改不了, train: [hip_adduction, half_squat, calf_stretch]}
+  knee_right:
+    <<: *knee
+    name: 右膝直不直
+    measure: knee_offset_right
+    ok: 右膝对着脚踝
+    outcomes:
+      inward: {says: 右膝往里扣, fix: 膝盖对准第二根脚趾，足弓轻轻提起来, often: 臀部外侧没力气、脚往里塌时常见；脚尖朝向和站姿也会影响, train: [clamshell, hip_abduction, half_squat]}
+      outward: {says: 右膝往外撇, fix: 两脚与胯同宽，脚尖朝前，膝盖对准脚尖, often: 站得太开、脚尖朝外时会这样；骨头本身的弯曲锻炼改不了, train: [hip_adduction, half_squat, calf_stretch]}
+  knee_side:
+    part: 腿膝
+    name: 膝盖有没有伸直或往后顶
+    measure: knee_offset_near
+    mode: others
+    min: 1.5
+    views: [side]
+    ok: 膝盖自然伸直
+    outcomes:
+      forward: {says: 膝盖没伸直, fix: 站直时把大腿前侧轻轻收紧，膝盖伸直但别锁死, often: 大腿后侧或小腿紧时常见，也可能只是当时放松地站着, train: [hamstring_stretch, calf_stretch, half_squat]}
+      backward: {says: 膝盖往后顶, fix: 膝盖微微松开一点，别锁死，重心放到脚掌中间, often: 习惯把膝盖锁死站着时常见, train: [hamstring_curl, half_squat, calf_stretch]}
+look:
+  rounded_shoulders:
+    postures: [standing, sitting]
+    part: 肩
+    views: [side, oblique, front]
+    ask: 肩膀往前扣、胸口含着，手背朝前
+    says: 圆肩含胸，肩膀往前扣
+    fix: 胸口打开，两边肩胛骨往后往下收，手掌贴着裤缝
+    often: 常见于久坐、看屏幕时肩膀往前缩
+    train: [wall_angel, shoulder_blades, standing_row]
+  hunched_back:
+    postures: [standing, sitting]
+    part: 躯干
+    views: [side, oblique]
+    ask: 上背明显往后拱、驼着背
+    says: 上背拱着，有点驼背
+    fix: 想象头顶有根线往上提，胸口往前上方打开
+    often: 常见于久坐低头
+    train: [wall_angel, standing_row, bird_dog]
+  belly_forward:
+    part: 腰胯
+    views: [side, oblique]
+    ask: 肚子往前挺、腰往里塌
+    says: 挺着肚子、腰往里塌
+    fix: 肋骨往下收，肚子和臀部轻轻收紧
+    often: 常见于久坐后大腿根前侧紧、腹部和臀部用不上力
+    train: [abdominal_brace, hip_bridge, hip_flexor_stretch]
+  one_leg:
+    part: 腰胯
+    views: [front, back, oblique, side]
+    ask: 重心明显压在一条腿上，另一条腿松着
+    says: 重心压在一条腿上
+    fix: 两只脚踩得一样实，久站时两边轮换
+    often: 很多人的习惯站法，久了容易一边更累
+    train: [hip_abduction, single_leg_balance, side_plank]
+  toes_out:
+    part: 脚
+    views: [front, back, oblique]
+    ask: 两只脚的脚尖都明显朝外，像外八
+    says: 脚尖朝外
+    fix: 站的时候让脚尖大致朝前
+    often: 和髋部活动习惯、天生结构都有关系
+    train: [single_leg_balance, calf_stretch, half_squat]
+  toes_in:
+    part: 脚
+    views: [front, back, oblique]
+    ask: 脚尖明显朝里，像内八
+    says: 脚尖朝里
+    fix: 站的时候让脚尖大致朝前，膝盖对准脚尖
+    often: 和髋部活动习惯、天生结构都有关系
+    train: [clamshell, hip_abduction, single_leg_balance]
+  high_heels:
+    part: 脚
+    views: [front, back, side, oblique]
+    ask: 穿着高跟鞋
+    says: 穿着高跟鞋，身体重心被推向前
+    fix: 想看平时的体态，换平底鞋或光脚再拍；日常尽量选舒服的低跟鞋
+    often: 高跟鞋会让人改变站和走的方式
+    train: [calf_stretch, single_leg_balance]
+# 没有明显偏差时的基础练习
+base: [wall_check, chin_tuck, wall_angel, bird_dog, hip_bridge]

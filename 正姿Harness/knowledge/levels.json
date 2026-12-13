@@ -1,0 +1,789 @@
+{
+ "date": "2026-12-13",
+ "note": "系数乘以 95% 范围得到 80% 和 50% 范围；在 calibration_prob 上求，在 test 上检验",
+ "measures": {
+  "eye_line": {
+   "f80": 0.4594,
+   "f50": 0.2319,
+   "test": {
+    "n": 991,
+    "coverage95": 0.958,
+    "coverage80": 0.766,
+    "coverage50": 0.505,
+    "error_median": 0.0194,
+    "error_median_without_zoom": 0.0282
+   }
+  },
+  "mouth_line": {
+   "f80": 0.4584,
+   "f50": 0.2379,
+   "test": {
+    "n": 986,
+    "coverage95": 0.98,
+    "coverage80": 0.803,
+    "coverage50": 0.506,
+    "error_median": 0.0318,
+    "error_median_without_zoom": 0.0392
+   }
+  },
+  "mouth_vs_eye_line": {
+   "f80": 0.5539,
+   "f50": 0.2736,
+   "test": {
+    "n": 983,
+    "coverage95": 0.961,
+    "coverage80": 0.798,
+    "coverage50": 0.485,
+    "error_median": 0.0336,
+    "error_median_without_zoom": 0.0354
+   }
+  },
+  "eye_width_ratio": {
+   "f80": 0.7199,
+   "f50": 0.3551,
+   "test": {
+    "n": 823,
+    "coverage95": 0.944,
+    "coverage80": 0.835,
+    "coverage50": 0.512,
+    "error_median": 0.0436,
+    "error_median_without_zoom": 0.047
+   }
+  },
+  "brow_eye_height_diff": {
+   "f80": 0.504,
+   "f50": 0.2485,
+   "test": {
+    "n": 991,
+    "coverage95": 0.968,
+    "coverage80": 0.775,
+    "coverage50": 0.478,
+    "error_median": 0.0136,
+    "error_median_without_zoom": 0.0142
+   }
+  },
+  "nose_offset": {
+   "f80": 0.5293,
+   "f50": 0.2583,
+   "test": {
+    "n": 991,
+    "coverage95": 0.951,
+    "coverage80": 0.816,
+    "coverage50": 0.496,
+    "error_median": 0.0219,
+    "error_median_without_zoom": 0.0273
+   }
+  },
+  "chin_offset": {
+   "f80": 0.5431,
+   "f50": 0.2535,
+   "test": {
+    "n": 991,
+    "coverage95": 0.962,
+    "coverage80": 0.821,
+    "coverage50": 0.479,
+    "error_median": 0.0375,
+    "error_median_without_zoom": 0.0448
+   }
+  },
+  "jaw_mirror_diff": {
+   "f80": 0.5054,
+   "f50": 0.2199,
+   "test": {
+    "n": 991,
+    "coverage95": 0.967,
+    "coverage80": 0.809,
+    "coverage50": 0.472,
+    "error_median": 0.0426,
+    "error_median_without_zoom": 0.0523
+   }
+  },
+  "shoulder_line": {
+   "f80": 0.5818,
+   "f50": 0.2921,
+   "test": {
+    "n": 2482,
+    "coverage80": 0.787,
+    "coverage50": 0.487,
+    "coverage80_front": 0.784,
+    "coverage80_back": 0.904,
+    "coverage80_side": 0.748,
+    "coverage80_oblique": 0.734
+   }
+  },
+  "shoulder_vs_hip_line": {
+   "f80": 0.5461,
+   "f50": 0.2606,
+   "test": {
+    "n": 2106,
+    "coverage80": 0.787,
+    "coverage50": 0.47,
+    "coverage80_front": 0.783,
+    "coverage80_back": 0.798,
+    "coverage80_side": 0.781,
+    "coverage80_oblique": 0.758
+   }
+  },
+  "trunk_axis": {
+   "f80": 0.6089,
+   "f50": 0.3151,
+   "test": {
+    "n": 2135,
+    "coverage80": 0.785,
+    "coverage50": 0.49,
+    "coverage80_front": 0.768,
+    "coverage80_back": 0.837,
+    "coverage80_side": 0.735,
+    "coverage80_oblique": 0.783
+   }
+  },
+  "trunk_shift": {
+   "f80": 0.5472,
+   "f50": 0.2527,
+   "test": {
+    "n": 2115,
+    "coverage80": 0.801,
+    "coverage50": 0.476,
+    "coverage80_front": 0.797,
+    "coverage80_back": 0.798,
+    "coverage80_side": 0.783,
+    "coverage80_oblique": 0.803
+   }
+  },
+  "head_offset": {
+   "f80": 0.5948,
+   "f50": 0.298,
+   "test": {
+    "n": 1151,
+    "coverage80": 0.76,
+    "coverage50": 0.473,
+    "coverage80_front": 0.756,
+    "coverage80_oblique": 0.725
+   }
+  },
+  "head_over_pelvis": {
+   "f80": 0.4865,
+   "f50": 0.2252,
+   "test": {
+    "n": 1150,
+    "coverage80": 0.798,
+    "coverage50": 0.48,
+    "coverage80_front": 0.81,
+    "coverage80_oblique": 0.809
+   }
+  },
+  "ear_shoulder_left": {
+   "f80": 0.5819,
+   "f50": 0.2752,
+   "test": {
+    "n": 1498,
+    "coverage80": 0.801,
+    "coverage50": 0.49,
+    "coverage80_front": 0.773,
+    "coverage80_back": 0.763,
+    "coverage80_side": 0.855,
+    "coverage80_oblique": 0.781
+   }
+  },
+  "ear_shoulder_right": {
+   "f80": 0.6166,
+   "f50": 0.3189,
+   "test": {
+    "n": 1448,
+    "coverage80": 0.784,
+    "coverage50": 0.501,
+    "coverage80_front": 0.751,
+    "coverage80_back": 0.841,
+    "coverage80_side": 0.805,
+    "coverage80_oblique": 0.772
+   }
+  },
+  "hip_line": {
+   "f80": 0.5146,
+   "f50": 0.2461,
+   "test": {
+    "n": 2226,
+    "coverage80": 0.799,
+    "coverage50": 0.506,
+    "coverage80_front": 0.79,
+    "coverage80_back": 0.81,
+    "coverage80_side": 0.746,
+    "coverage80_oblique": 0.788
+   }
+  },
+  "knee_left": {
+   "f80": 0.5237,
+   "f50": 0.2257,
+   "test": {
+    "n": 1487,
+    "coverage80": 0.811,
+    "coverage50": 0.51,
+    "coverage80_front": 0.809,
+    "coverage80_back": 0.732,
+    "coverage80_side": 0.828,
+    "coverage80_oblique": 0.798
+   }
+  },
+  "knee_right": {
+   "f80": 0.559,
+   "f50": 0.2639,
+   "test": {
+    "n": 1478,
+    "coverage80": 0.796,
+    "coverage50": 0.498,
+    "coverage80_front": 0.785,
+    "coverage80_back": 0.797,
+    "coverage80_side": 0.825,
+    "coverage80_oblique": 0.802
+   }
+  },
+  "knee_offset_left": {
+   "f80": 0.571,
+   "f50": 0.2669,
+   "test": {
+    "n": 1487,
+    "coverage80": 0.815,
+    "coverage50": 0.521,
+    "coverage80_front": 0.789,
+    "coverage80_back": 0.746,
+    "coverage80_side": 0.856,
+    "coverage80_oblique": 0.823
+   }
+  },
+  "knee_offset_right": {
+   "f80": 0.5357,
+   "f50": 0.2644,
+   "test": {
+    "n": 1478,
+    "coverage80": 0.801,
+    "coverage50": 0.509,
+    "coverage80_front": 0.809,
+    "coverage80_back": 0.826,
+    "coverage80_side": 0.819,
+    "coverage80_oblique": 0.811
+   }
+  },
+  "knee_ankle_distance_ratio": {
+   "f80": 0.5769,
+   "f50": 0.2864,
+   "test": {
+    "n": 1359,
+    "coverage80": 0.798,
+    "coverage50": 0.519,
+    "coverage80_front": 0.783,
+    "coverage80_back": 0.812,
+    "coverage80_side": 0.823,
+    "coverage80_oblique": 0.782
+   }
+  },
+  "leg_length_diff": {
+   "f80": 0.5648,
+   "f50": 0.2925,
+   "test": {
+    "n": 1348,
+    "coverage80": 0.777,
+    "coverage50": 0.494,
+    "coverage80_front": 0.777,
+    "coverage80_back": 0.862,
+    "coverage80_side": 0.758,
+    "coverage80_oblique": 0.781
+   }
+  },
+  "trunk_thigh_left": {
+   "f80": 0.5564,
+   "f50": 0.2867,
+   "test": {
+    "n": 1712,
+    "coverage80": 0.789,
+    "coverage50": 0.501,
+    "coverage80_front": 0.779,
+    "coverage80_back": 0.75,
+    "coverage80_side": 0.824,
+    "coverage80_oblique": 0.785
+   }
+  },
+  "trunk_thigh_right": {
+   "f80": 0.573,
+   "f50": 0.2731,
+   "test": {
+    "n": 1716,
+    "coverage80": 0.805,
+    "coverage50": 0.488,
+    "coverage80_front": 0.781,
+    "coverage80_back": 0.826,
+    "coverage80_side": 0.826,
+    "coverage80_oblique": 0.847
+   }
+  },
+  "shank_foot_left": {
+   "f80": 0.5197,
+   "f50": 0.2307,
+   "test": {
+    "n": 231,
+    "coverage80": 0.801,
+    "coverage50": 0.472,
+    "coverage80_front": 0.725,
+    "coverage80_oblique": 0.847
+   }
+  },
+  "shank_foot_right": {
+   "f80": 0.6043,
+   "f50": 0.2428,
+   "test": {
+    "n": 237,
+    "coverage80": 0.84,
+    "coverage50": 0.464,
+    "coverage80_front": 0.827,
+    "coverage80_oblique": 0.836
+   }
+  },
+  "heel_stance_ratio": {
+   "f80": 0.3351,
+   "f50": 0.1673,
+   "test": {
+    "n": 224,
+    "coverage80": 0.777,
+    "coverage50": 0.46,
+    "coverage80_front": 0.785,
+    "coverage80_oblique": 0.791
+   }
+  },
+  "elbow_left": {
+   "f80": 0.5096,
+   "f50": 0.2426,
+   "test": {
+    "n": 1806,
+    "coverage80": 0.806,
+    "coverage50": 0.514,
+    "coverage80_front": 0.807,
+    "coverage80_back": 0.797,
+    "coverage80_side": 0.822,
+    "coverage80_oblique": 0.819
+   }
+  },
+  "elbow_right": {
+   "f80": 0.5596,
+   "f50": 0.2628,
+   "test": {
+    "n": 1833,
+    "coverage80": 0.823,
+    "coverage50": 0.525,
+    "coverage80_front": 0.823,
+    "coverage80_back": 0.726,
+    "coverage80_side": 0.83,
+    "coverage80_oblique": 0.835
+   }
+  },
+  "body_lean": {
+   "f80": 0.5924,
+   "f50": 0.299
+  },
+  "hip_sway": {
+   "f80": 0.5875,
+   "f50": 0.2822
+  }
+ },
+ "direction": {
+  "shoulder_line": {
+   "people": 634,
+   "95": {
+    "share": 0.391,
+    "n": 248,
+    "same_direction": 0.988
+   },
+   "80_to_95": {
+    "share": 0.202,
+    "n": 128,
+    "same_direction": 0.883
+   },
+   "50_to_80": {
+    "share": 0.188,
+    "n": 119,
+    "same_direction": 0.807
+   },
+   "below_50": {
+    "share": 0.215,
+    "n": 136,
+    "same_direction": 0.574
+   }
+  },
+  "hip_line": {
+   "people": 553,
+   "95": {
+    "share": 0.139,
+    "n": 77,
+    "same_direction": 0.974
+   },
+   "80_to_95": {
+    "share": 0.212,
+    "n": 117,
+    "same_direction": 0.897
+   },
+   "50_to_80": {
+    "share": 0.257,
+    "n": 142,
+    "same_direction": 0.725
+   },
+   "below_50": {
+    "share": 0.38,
+    "n": 210,
+    "same_direction": 0.424
+   }
+  },
+  "shoulder_vs_hip_line": {
+   "people": 547,
+   "95": {
+    "share": 0.124,
+    "n": 68,
+    "same_direction": 0.956
+   },
+   "80_to_95": {
+    "share": 0.176,
+    "n": 96,
+    "same_direction": 0.844
+   },
+   "50_to_80": {
+    "share": 0.285,
+    "n": 156,
+    "same_direction": 0.705
+   },
+   "below_50": {
+    "share": 0.415,
+    "n": 227,
+    "same_direction": 0.493
+   }
+  },
+  "trunk_axis": {
+   "people": 548,
+   "95": {
+    "share": 0.498,
+    "n": 273,
+    "same_direction": 0.993
+   },
+   "80_to_95": {
+    "share": 0.161,
+    "n": 88,
+    "same_direction": 0.932
+   },
+   "50_to_80": {
+    "share": 0.133,
+    "n": 73,
+    "same_direction": 0.822
+   },
+   "below_50": {
+    "share": 0.208,
+    "n": 114,
+    "same_direction": 0.64
+   }
+  },
+  "trunk_shift": {
+   "people": 547,
+   "95": {
+    "share": 0.115,
+    "n": 63,
+    "same_direction": 1.0
+   },
+   "80_to_95": {
+    "share": 0.185,
+    "n": 101,
+    "same_direction": 0.911
+   },
+   "50_to_80": {
+    "share": 0.289,
+    "n": 158,
+    "same_direction": 0.734
+   },
+   "below_50": {
+    "share": 0.411,
+    "n": 225,
+    "same_direction": 0.551
+   }
+  },
+  "head_offset": {
+   "people": 395,
+   "95": {
+    "share": 0.567,
+    "n": 224,
+    "same_direction": 0.996
+   },
+   "80_to_95": {
+    "share": 0.144,
+    "n": 57,
+    "same_direction": 0.93
+   },
+   "50_to_80": {
+    "share": 0.137,
+    "n": 54,
+    "same_direction": 0.87
+   },
+   "below_50": {
+    "share": 0.152,
+    "n": 60,
+    "same_direction": 0.6
+   }
+  },
+  "head_over_pelvis": {
+   "people": 395,
+   "95": {
+    "share": 0.182,
+    "n": 72,
+    "same_direction": 1.0
+   },
+   "80_to_95": {
+    "share": 0.301,
+    "n": 119,
+    "same_direction": 0.916
+   },
+   "50_to_80": {
+    "share": 0.266,
+    "n": 105,
+    "same_direction": 0.838
+   },
+   "below_50": {
+    "share": 0.251,
+    "n": 99,
+    "same_direction": 0.677
+   }
+  },
+  "leg_length_diff": {
+   "people": 156,
+   "95": {
+    "share": 0.263,
+    "n": 41,
+    "same_direction": 1.0
+   },
+   "80_to_95": {
+    "share": 0.16,
+    "n": 25,
+    "same_direction": 1.0
+   },
+   "50_to_80": {
+    "share": 0.186,
+    "n": 29,
+    "same_direction": 0.897
+   },
+   "below_50": {
+    "share": 0.391,
+    "n": 61,
+    "same_direction": 0.574
+   }
+  }
+ },
+ "extra": {
+  "body_lean": {
+   "f95": 0.5093,
+   "people": 449,
+   "front_back": {
+    "n": 155,
+    "coverage95": 0.981,
+    "error_median": 0.3826,
+    "halfwidth95_median": 1.4965
+   },
+   "side": {
+    "n": 94,
+    "coverage95": 0.926,
+    "error_median": 0.5713,
+    "halfwidth95_median": 1.6364
+   },
+   "side_view": {
+    "people": 71,
+    "f95": 0.659,
+    "f80": 0.574,
+    "f50": 0.294
+   }
+  },
+  "hip_sway": {
+   "f95": 0.4167,
+   "people": 447,
+   "front_back": {
+    "n": 155,
+    "coverage95": 0.968,
+    "error_median": 0.0061,
+    "halfwidth95_median": 0.025
+   },
+   "side": {
+    "n": 94,
+    "coverage95": 0.947,
+    "error_median": 0.0159,
+    "halfwidth95_median": 0.0289
+   },
+   "side_view": {
+    "people": 70,
+    "f95": 0.549,
+    "f80": 0.673,
+    "f50": 0.277
+   }
+  }
+ },
+ "face_note": "脸部指标的系数按“放大头肩再测一遍”求得",
+ "direction_by_confidence": {
+  "eye_line": {
+   "sure": {
+    "n": 230,
+    "same_direction": 1.0
+   },
+   "likely": {
+    "n": 80,
+    "same_direction": 0.963
+   },
+   "possible": {
+    "n": 30,
+    "same_direction": 0.9
+   }
+  },
+  "mouth_vs_eye_line": {
+   "sure": {
+    "n": 20,
+    "same_direction": 1.0
+   },
+   "likely": {
+    "n": 85,
+    "same_direction": 0.929
+   },
+   "possible": {
+    "n": 115,
+    "same_direction": 0.687
+   }
+  },
+  "nose_offset": {
+   "sure": {
+    "n": 249,
+    "same_direction": 0.996
+   },
+   "likely": {
+    "n": 50,
+    "same_direction": 1.0
+   },
+   "possible": {
+    "n": 38,
+    "same_direction": 0.842
+   }
+  },
+  "chin_offset": {
+   "sure": {
+    "n": 192,
+    "same_direction": 0.995
+   },
+   "likely": {
+    "n": 83,
+    "same_direction": 0.928
+   },
+   "possible": {
+    "n": 54,
+    "same_direction": 0.759
+   }
+  },
+  "shoulder_line": {
+   "sure": {
+    "n": 56,
+    "same_direction": 1.0
+   },
+   "likely": {
+    "n": 47,
+    "same_direction": 0.83
+   },
+   "possible": {
+    "n": 46,
+    "same_direction": 0.761
+   }
+  },
+  "hip_line": {
+   "sure": {
+    "n": 19,
+    "same_direction": 1.0
+   },
+   "likely": {
+    "n": 35,
+    "same_direction": 0.8
+   },
+   "possible": {
+    "n": 57,
+    "same_direction": 0.772
+   }
+  },
+  "trunk_axis": {
+   "sure": {
+    "n": 79,
+    "same_direction": 1.0
+   },
+   "likely": {
+    "n": 30,
+    "same_direction": 0.933
+   },
+   "possible": {
+    "n": 31,
+    "same_direction": 0.806
+   }
+  },
+  "trunk_shift": {
+   "sure": {
+    "n": 3,
+    "same_direction": 1.0
+   },
+   "likely": {
+    "n": 25,
+    "same_direction": 0.88
+   },
+   "possible": {
+    "n": 56,
+    "same_direction": 0.696
+   }
+  },
+  "head_offset": {
+   "sure": {
+    "n": 56,
+    "same_direction": 0.982
+   },
+   "likely": {
+    "n": 26,
+    "same_direction": 0.885
+   },
+   "possible": {
+    "n": 25,
+    "same_direction": 0.8
+   }
+  },
+  "knee_offset_left": {
+   "sure": {
+    "n": 22,
+    "same_direction": 1.0
+   },
+   "likely": {
+    "n": 27,
+    "same_direction": 0.926
+   },
+   "possible": {
+    "n": 52,
+    "same_direction": 0.75
+   }
+  },
+  "knee_offset_right": {
+   "sure": {
+    "n": 17,
+    "same_direction": 1.0
+   },
+   "likely": {
+    "n": 35,
+    "same_direction": 0.914
+   },
+   "possible": {
+    "n": 41,
+    "same_direction": 0.78
+   }
+  },
+  "body_lean": {
+   "sure": {
+    "n": 107,
+    "same_direction": 1.0
+   },
+   "likely": {
+    "n": 12,
+    "same_direction": 0.917
+   },
+   "possible": {
+    "n": 20,
+    "same_direction": 0.8
+   }
+  }
+ }
+}

@@ -1,0 +1,163 @@
+# 正姿和健身练习。做法、组数、天数由程序写进报告；LLM 只挑选并说明为什么适合这个人。
+# 动作做法和组数取自 source 里已读过的公开资料。“哪种偏差练哪个动作”是健身里的常见思路（见 checkup.yaml），
+# 本项目没有验证，也没有专业人员审核。kind：stretch 拉伸，strength 力量，posture 姿势感觉。
+neck_side_stretch:
+  name: 颈侧拉伸
+  kind: stretch
+  works: 脖子两侧和上肩
+  do: 坐直，肩膀放松往下沉。头慢慢歪向一边，感到另一侧脖子被拉开，停 15～30 秒。想拉得多一点，就用手轻轻带一下头。
+  dose: 每侧 2～4 次
+  days: 每天
+  source: {name: HealthLink BC·颈部拉伸, url: "https://www.healthlinkbc.ca/healthwise/stretches-ease-neck-aches-and-fatigue"}
+chin_tuck:
+  name: 收下巴
+  kind: posture
+  works: 脖子前侧深层的肌肉
+  do: 坐直或站直，眼睛平视，下巴水平向后滑一小段，不抬头也不低头。停 5 秒，放松。
+  dose: 重复 5 次左右，一天做几组
+  days: 每天
+  source: {name: UMass Memorial Health·收下巴练习, url: "https://www.ummhealth.org/health-library/chin-tuck-posture-and-strength"}
+  evidence: 汇总 7 个随机试验、627 人的分析发现，锻炼能改善头前伸的角度（PMID 30107937）。
+wall_angel:
+  name: 贴墙开肩
+  kind: posture
+  works: 胸前拉开，上背收紧
+  do: 背靠墙站直，头轻轻往后收。两手举起、掌心朝前，手臂贴着墙慢慢往下拉，同时把肩胛骨往下往后夹。停约 6 秒，放松 10 秒。
+  dose: 重复 8～12 次
+  days: 每天
+  source: {name: HealthLink BC·胸肩拉伸, url: "https://www.healthlinkbc.ca/healthwise/chest-and-shoulder-stretch"}
+shoulder_blades:
+  name: 夹肩胛骨
+  kind: posture
+  works: 上背中间
+  do: 坐直或站直，肩膀别耸起来，把两边肩胛骨往下、往中间夹。停约 6 秒，放松。
+  dose: 重复 8～12 次
+  days: 每天
+  source: {name: Kaiser Permanente·肩部练习, url: "https://healthy.kaiserpermanente.org/health-wellness/health-encyclopedia/he.Thoracic-Outlet-Syndrome-Exercises.zp4453"}
+standing_row:
+  name: 弹力带划船
+  kind: strength
+  works: 上背和肩后侧
+  do: 弹力带固定在门把手等稳固的地方，手肘弯着贴近身体，慢慢往后拉，同时夹紧肩胛骨，再慢慢放回去。
+  dose: 3 组，每组 8 次，轻松后加到 12 次
+  days: 每周 3 天
+  source: &aaos_shoulder {name: AAOS·肩部训练方案, url: "https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/"}
+side_plank:
+  name: 侧平板支撑
+  kind: strength
+  works: 腰侧和躯干两边
+  do: 侧躺，下面的腿微弯，手肘在肩膀正下方。收紧肚子，把胯抬离地面，身体成一条直线，停 15 秒。
+  dose: 每侧 5 次
+  days: 每天
+  source: &aaos_spine {name: AAOS·脊柱训练方案, url: "https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/"}
+plank:
+  name: 平板支撑
+  kind: strength
+  works: 腹部、背部和臀部
+  do: 前臂撑地，手肘在肩膀正下方。收紧肚子和臀部，身体成一条直线，停 30 秒，休息 30 秒。撑不住就把膝盖放下来做。腰别往下塌。
+  dose: 5 次
+  days: 每天
+  source: *aaos_spine
+bird_dog:
+  name: 鸟狗式
+  kind: strength
+  works: 背部和臀部
+  do: 双手双膝撑地，收紧肚子。一只手往前伸平，再把另一侧的腿往后伸平，停 15 秒，然后换边。背要平，别晃。
+  dose: 每侧 5 次
+  days: 每天
+  source: *aaos_spine
+hip_bridge:
+  name: 臀桥
+  kind: strength
+  works: 臀部、大腿后侧和下背
+  do: 仰卧屈膝，脚踩地。收紧肚子和臀部，把胯抬到肩、胯、膝成一条直线，停 15 秒，慢慢放下。
+  dose: 5 次
+  days: 每天
+  source: *aaos_spine
+abdominal_brace:
+  name: 收腹贴地
+  kind: strength
+  works: 腹部
+  do: 仰卧屈膝，收紧肚子，让下背轻轻贴住地面，停 15 秒，放松。
+  dose: 5 次
+  days: 每天
+  source: *aaos_spine
+hip_flexor_stretch:
+  name: 跪姿屈髋肌拉伸
+  kind: stretch
+  works: 大腿根前侧
+  do: 一条腿跪地，另一条腿在前面踩实。背挺直，胯慢慢往前送，感到跪着那条腿的大腿根被拉开，停 15～30 秒，再换边。膝盖不舒服就垫条毛巾。
+  dose: 每侧 2～4 次
+  days: 每天
+  source: {name: HealthLink BC·屈髋肌拉伸, url: "https://www.healthlinkbc.ca/healthwise/hip-flexor-stretch-kneeling"}
+hip_abduction:
+  name: 侧卧抬腿
+  kind: strength
+  works: 臀部外侧
+  do: 侧躺，下面的腿弯着。上面的腿伸直，慢慢抬到约 45 度，停 5 秒，慢慢放下。脚尖别往上转。
+  dose: 每侧 8 次，轻松后加到 12 次
+  days: 每周 2～3 天
+  source: &aaos_hip {name: AAOS·髋部训练方案, url: "https://orthoinfo.aaos.org/en/recovery/hip-conditioning-program/"}
+clamshell:
+  name: 蚌式开合
+  kind: strength
+  works: 臀部外侧
+  do: 侧躺，膝盖弯约 90 度，两脚并拢。脚不分开，慢慢抬起上面的膝盖，骨盆别跟着转，停 5 秒，再慢慢放下。
+  dose: 每侧 10～15 次
+  days: 每天
+  source: *aaos_hip
+hip_adduction:
+  name: 侧卧内侧抬腿
+  kind: strength
+  works: 大腿内侧
+  do: 侧躺，上面的腿弯着跨到前面。下面的腿伸直，抬离地面 15～20 厘米，停 5 秒，慢慢放下。
+  dose: 每侧 8 次，轻松后加到 12 次
+  days: 每周 2～3 天
+  source: *aaos_hip
+half_squat:
+  name: 半蹲
+  kind: strength
+  works: 大腿前后侧和臀部
+  do: 两脚与肩同宽，挺胸，像坐椅子那样慢慢下蹲约 25 厘米，重心放在脚跟，停 5 秒再站起来。膝盖对准脚尖，别往里扣。
+  dose: 3 组，每组 10 次
+  days: 每周 4～5 天
+  source: &aaos_knee {name: AAOS·膝部训练方案, url: "https://orthoinfo.aaos.org/en/recovery/knee-conditioning-program/"}
+hamstring_curl:
+  name: 站姿勾腿
+  kind: strength
+  works: 大腿后侧
+  do: 扶着椅背站，一条腿往后弯，脚跟抬向臀部，停 5 秒，放下。两膝靠近。
+  dose: 每侧 3 组，每组 10 次
+  days: 每周 4～5 天
+  source: *aaos_knee
+hamstring_stretch:
+  name: 仰卧大腿后侧拉伸
+  kind: stretch
+  works: 大腿后侧
+  do: 仰卧，抱住一条腿的大腿后面，把腿慢慢伸直，拉到大腿后侧有感觉，停 30～60 秒。别直接拉膝盖。
+  dose: 每侧 2～3 次
+  days: 每周 4～5 天
+  source: *aaos_knee
+calf_stretch:
+  name: 小腿拉伸
+  kind: stretch
+  works: 小腿
+  do: 面对墙，一脚在前微弯，另一脚在后伸直、脚跟踩地。胯往墙的方向送，停 30 秒，放松 30 秒。别塌腰。
+  dose: 每侧 2 组，每组 4 次
+  days: 每周 6～7 天
+  source: *aaos_knee
+single_leg_balance:
+  name: 单脚站
+  kind: posture
+  works: 脚踝和小腿，练稳定
+  do: 站在椅背或台面旁边，抬起一只脚，用另一只脚站稳。手放在旁边，晃了就扶。
+  dose: 每侧 3～5 次
+  days: 每周 6～7 天
+  source: {name: AAOS·足踝训练方案, url: "https://orthoinfo.aaos.org/en/recovery/foot-and-ankle-conditioning-program/"}
+wall_check:
+  name: 靠墙站，找站直的感觉
+  kind: posture
+  works: 全身
+  do: 后脑、上背、臀部轻轻靠墙，脚跟离墙几厘米。下巴微收，两肩放平，两脚平均受力，站 1 分钟，然后走开，尽量保持这个感觉。
+  dose: 1～2 次
+  days: 每天

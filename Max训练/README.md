@@ -27,7 +27,7 @@ Max 是 69 点姿态模型的大号版本，在 Colab 的 L4 上训练。训练�
   - 在本机 WSL 里运行：`colab.sh`（CLI 包装）、`watchdog.sh`（看门狗）、`watch.sh`（实时查看状态）。
 - `pack.py`：打包程序为 `upload/max_code.zip`，并记录标签数组的 SHA-256（`upload/SUMS.json`）。
 - `upload_data.sh`：把标签数组传到 Drive。
-- `tests/`：离线测试。`python -m unittest discover -s tests`（26 项），`bash tests/test_watchdog.sh`（8 项）。
+- `tests/`：离线测试。`python -m unittest discover -s tests`（32 项），`bash tests/test_watchdog.sh`（8 项）。
 
 ## 数据
 

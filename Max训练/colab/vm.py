@@ -13,7 +13,8 @@ Layout on the VM
 Google Drive (pose69_max/)
   images/, base/gpa_datasets.tar, pretrained/   inputs, only read here
   data/                           label arrays and SUMS.json (uploaded once from the PC with upload_data.sh)
-  state/                          resume point and best weights, synced during training so a new session can continue
+  state/                          resume point and best weights, copied right after each checkpoint save so a new
+                                  session can continue (the Drive mount then uploads them in the background)
 """
 from __future__ import annotations
 import gc, hashlib, json, os, shutil, signal, subprocess, sys, tarfile, time
@@ -29,7 +30,8 @@ SESSION_LOG = Path('/content/max_session.log'); STOP = Path('/content/max_stop.r
 SETUP_MARK = Path('/content/max_setup_ok.json')
 MAE_NAME = 'mae_pretrain_vit_large.pth'; MAE_BYTES = 1213314565
 GPA_COUNT = 30000
-SYNC_MINUTES = 20
+POLL_SECONDS = 15           # how often the supervisor looks for a new checkpoint
+FALLBACK_SYNC_MINUTES = 30  # safety net in case a save is missed; a sync with nothing new only compares file stats
 PY = sys.executable
 
 
@@ -292,6 +294,41 @@ def sync_state(reason='periodic'):
     say('Drive sync', reason, 'changed:', changed or 'nothing new', 'in', round(time.time() - started), 's')
 
 
+class SaveWatch:
+    """Notices new "Checkpoint saved" lines in the current run's train.log, reading only the bytes added since last time.
+
+    The trainer writes that line only after last.pt has been atomically replaced, so a new line means a complete
+    checkpoint is on disk. Lines already in the log when the watch starts are not counted.
+    """
+
+    def __init__(self):
+        self.log = self._current_log()
+        self.offset = self.log.stat().st_size if self.log is not None and self.log.is_file() else 0
+        self.tail = b''
+
+    @staticmethod
+    def _current_log():
+        try:
+            return WORK / read_json(WORK / 'latest_run.json')['run'] / 'train.log'
+        except (OSError, ValueError, KeyError, TypeError):
+            return None
+
+    def new_saves(self):
+        log = self._current_log()
+        if log is None:
+            return 0
+        if log != self.log:                       # the trainer started a new run folder
+            self.log, self.offset, self.tail = log, 0, b''
+        try:
+            with open(log, 'rb') as f:
+                f.seek(self.offset); data = f.read()
+        except OSError:
+            return 0
+        self.offset += len(data)
+        *complete, self.tail = (self.tail + data).split(b'\n')
+        return sum(b'"Checkpoint saved"' in line for line in complete)
+
+
 def _latest_line():
     pointer = WORK / 'latest_run.json'
     if not pointer.is_file():
@@ -322,7 +359,8 @@ def _write_status(label, process, last_sync, note=''):
 
 
 def supervise(args, label):
-    """Run one `python -m pose69` command while this kernel stays busy; write status and sync Drive periodically.
+    """Run one `python -m pose69` command while this kernel stays busy; write status, and copy each new checkpoint
+    to Drive as soon as the trainer has saved it (plus a fallback sync every FALLBACK_SYNC_MINUTES).
 
     To stop cleanly, upload any file to /content/max_stop.request: it is passed on as work/STOP, so the
     trainer saves a checkpoint after the current step and exits.
@@ -332,15 +370,18 @@ def supervise(args, label):
     STOP.unlink(missing_ok=True); (WORK / 'STOP').unlink(missing_ok=True)
     console = open(CONSOLE, 'a', encoding='utf-8')
     say('Starting', label, ':', ' '.join(args))
+    watch = SaveWatch()
     process = subprocess.Popen([PY, '-u', '-B', '-m', 'pose69', *args], cwd=ROOT, stdout=console, stderr=subprocess.STDOUT)
-    last_sync = 'never'; next_sync = time.time() + SYNC_MINUTES * 60; note = ''
+    last_sync = 'never'; next_sync = time.time() + FALLBACK_SYNC_MINUTES * 60; note = ''
     try:
         while process.poll() is None:
-            time.sleep(15)
+            time.sleep(POLL_SECONDS)
             if STOP.is_file() and not note:
                 (WORK / 'STOP').write_text('stop\n'); note = 'stop requested; the trainer saves a checkpoint and exits'; say(note)
-            if time.time() >= next_sync:
-                sync_state(); last_sync = time.strftime('%H:%M:%SZ', time.gmtime()); next_sync = time.time() + SYNC_MINUTES * 60
+            saved = watch.new_saves()
+            if saved or time.time() >= next_sync:
+                sync_state('after save' if saved else 'fallback')
+                last_sync = time.strftime('%H:%M:%SZ', time.gmtime()); next_sync = time.time() + FALLBACK_SYNC_MINUTES * 60
             _write_status(label, process, last_sync, note)
     except KeyboardInterrupt:
         say('Kernel interrupt received; asking the trainer to save and exit.')

@@ -73,7 +73,7 @@ bash colab/colab.sh exec -s max --timeout 0 -f colab/train.py
 
 - 有断点时自动续训，没有时从 MAE 权重开始。
 - 这个命令要一直挂着，最好放在一个不关的终端里，或用后台方式运行。
-- 训练期间每 20 分钟把断点和最佳权重同步到 Drive `pose69_max/state/checkpoints/`。
+- 训练程序每 20 分钟存一次断点；每存好一次（约 15 秒内发现），就把断点和最佳权重复制到 Drive `pose69_max/state/checkpoints/`，复制约 30 秒。复制完后由 Drive 挂载在后台上传到服务器，约需几分钟。另有每 30 分钟一次的兜底同步，没有新文件时只比对大小和修改时间。
 
 ### 6. 看门狗（另开一个 WSL 终端）
 

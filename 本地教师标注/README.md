@@ -14,3 +14,5 @@
 本机教师输出保存在此目录的 `work/`。学生训练使用平行的[本地训练](../本地训练/README.md)，基于五个已完成教师的独立标签快照，模型权重、日志和断点留在学生目录。运行命令见[完整手册第22节](../69点模型训练/完整训练操作手册.md#22-本机并行训练)。
 
 MeTRAbs现为所有训练记录生成8点，无需用户提供相机内参。旧不兼容/空记录已先归档到work/migrations，DWPose有效坐标保持。`.qa/`是隔离验收，没有把测试标签混入正式库，也未自动开始正式学生训练。
+
+2026-12-16起，本机`work/`下的`data`、`input`、`manifests`、`exchange`、`migrations`和图片缓存已删除。标签库在Google Drive的`pose69_max/base/index.sqlite`，原始标注、清单和交换包分别在同目录的`annotations/`、`manifests/`、`teacher_exchange/`、`teacher_migrations/`。标注已全部完成，平常不需要恢复；如要重新运行教师，先把这些文件下载回`work/`的原位置。

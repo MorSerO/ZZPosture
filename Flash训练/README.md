@@ -33,9 +33,9 @@
 
 - `config.json`：全部设置。
 - `flash/`：程序。`model.py` 模型和 MAE 加载，`build_data.py` 从索引生成标签，`dataset.py` 裁剪和增强，`codec.py` 热图编码与 DARK 解码，`train.py` 训练循环，`evaluate.py` 评测和与教师对比，`quality.py` 逐点置信度的特征、质量头和校准算法，`confidence.py` 质量头训练、校准、带置信度的评测和单张图片预测，`posture.py` 37 个体态量（五官、头肩躯干、腰胯腿、足、上肢五组）的定义、可求导的峰值坐标和指标误差，`metric_tune.py` 体态指标微调（对照组/指标组）和各组比较，`measure_confidence.py` 把点的 95% 半径传到体态量并逐项校准 95% 范围。`run_metric.sh` 是体态指标微调的命令入口，与 `run.sh` 分开，以免影响正在用 `run.sh` 运行的主训练。
-- `source/`：数据。`index.sqlite`（人工真值和五位教师的标签，原 `本地训练/work/data`）、`local_images/`（COCO 与 Open Images 本地图库）、`gpa_train/`（3 万张 GPA 图）。
+- `source/`：数据。`index.sqlite`（人工真值和五位教师的标签，原 `本地训练/work/data`）、`local_images/`（COCO 与 Open Images 本地图库）、`gpa_train/`（3 万张 GPA 图）。2026-12-16 起本机已删除，只保存在 Google Drive 的 `pose69_max/` 下，需要时按[训练操作手册](训练操作手册.md)第 2 节恢复。
 - `pretrained/mae_pretrain_vit_base.pth`：MAE ViT-B 权重，来自 https://dl.fbaipublicfiles.com/mae/pretrain/mae_pretrain_vit_base.pth （官方仓库 https://github.com/facebookresearch/mae ，CC BY-NC 4.0，仅限非商业用途），343,249,461 字节，SHA-256 写在 `config.json`。
-- `work/`：生成的标签数组、断点、日志和报告。
+- `work/`：断点、日志和报告。标签数组 `work/data/` 同样只保存在 Drive 的 `pose69_max/data/`。
 - `tests/test_flash.py`、`tests/test_confidence.py`、`tests/test_posture.py`：离线测试。
 
 ## 实测（RTX 5060 Laptop，8 GB）

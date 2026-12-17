@@ -1,6 +1,6 @@
 # 正姿项目全局记忆
 
-最后更新：2026-12-13。后续在本目录工作时先读取本文件，核对实际文件；区分提案、用户决定、建议和实测结果。用户新指令优先，重大进展后更新记忆，不把未运行的事项写成完成。
+最后更新：2026-12-16。后续在本目录工作时先读取本文件，核对实际文件；区分提案、用户决定、建议和实测结果。用户新指令优先，重大进展后更新记忆，不把未运行的事项写成完成。
 
 ## 0. 全项目强制规则
 
@@ -13,6 +13,8 @@
 - 这是一项持续生效的项目约束；只有用户后续明确修改要求时才调整，不因模型切换、文档生成或实验留档自动放宽。
 
 ## 1. 最新任务与当前状态
+
+2026-12-16 本机 Flash 训练结束后，按用户要求把训练数据只保留在 Google Drive 的`pose69_max/`下，并删除本机副本。删除前逐项核对：图片包清单指纹与本机一致（100,743 张），`download_state`记录 0 差异，本机`work/data`的 8 个文件（7 个标签数组和`build.json`）与 Drive`data/SUMS.json`一致，3 万张 GPA 图与`base/gpa_datasets.tar`逐张一致；新上传的`base/index.sqlite`（来自`Flash训练/source`）、`base/gpa_train_records`、`base/manifests`、`base/annotations`（原`本地教师标注/work/input`）、`base/teacher_exchange`、`base/teacher_migrations`用`rclone check`核对均 0 差异。`本地教师标注/work/data/index.sqlite`与 Flash 的标签库 SHA-256 相同，没有另传。经用户确认删除了`Flash训练/source/`下的`local_images`、`gpa_train`、`index.sqlite`，`Flash训练/work/data`，以及`本地教师标注/work/`下的`data`、`input`、`manifests`、`exchange`、`migrations`、`cache`、`cache.sqlite`；D 盘可用空间从约 11.8 GB 增加到约 48.5 GB。代码、环境、权重、断点、运行日志、各实验测试集和 Harness 照片未动。本机要重新生成 Flash 标签、续训或评测时，按`Flash训练/训练操作手册.md`第 2.0 节从 Drive 恢复（命令已过语法检查，尚未完整运行）；Max 在 Colab 上直接读 Drive，不受影响。根目录、`Flash训练`和`本地教师标注`的 README 已同步说明。
 
 2026-12-13按用户确认的计划完成`正姿Harness/`第一版（用户决定：开发的是harness，LLM由用户自己接入，不打包；API与MCP两种接入都做；LLM看原图，必须先同意用户协议；联调用用户自己的API密钥）。结构：`posture_harness/`程序、`knowledge/`资料（69点、37指标、4姿势×4视角场景表、19种测不准的原因，均标依据是本项目实测/几何推导/经验未验证）和系统提示词、`tests/`36项离线测试。LLM工具共8个：inspect_photo、set_scene、measure、diagnose、reject_points、view_region、lookup、submit_report，MCP另有list_photos和start_analysis。规则：场景与点的几何线索矛盾、或身体点紧贴画面边缘时要求LLM再看一次；不适合场景的指标由程序拒绝；状态（有明显差异/分辨不出/只能描述/不适用/不可用）由程序定，只有左右对称类有参照；写原因前必须放大看过主要误差来源的点；报告中数字只能用占位符由程序填入，拦截疾病诊断，连续5次不合格改用固定模板。用户协议须本人在终端输入“同意”，按协议文本SHA绑定，LLM无工具可代办。密钥只从环境变量或隐藏输入读取，不落盘。用Flash测试集3,000人做了一次推理（未训练），按预测点估计的视角统计误差与95%范围覆盖率，存`knowledge/evidence.json`：各视角覆盖率0.88–1.00，肩线范围中位正面±6.4°、背面±6.1°、斜侧±9.5°、侧面±30.4°；双腿伸直的正背面照肩线±6.2°、髋线±9.5°。真实照片演练发现：部位没拍进画面时（如脚踝），Flash仍可能把点放在画面内并给出0.98的概率，置信度只在人能标注的点上校准过，管不到这种情况；因此增加贴边提醒和`reject_points`。找人用torchvision Faster R-CNN MobileNetV3（BSD，78 MB，SHA-256 fb6a3cc7…），检测框未框住可信的手脚时自动扩框重测。环境`正姿Harness/.venv`约97 MB，通过.pth复用`本地教师标注/.venv`的PyTorch，未改原环境；D盘余约2.4 GB。36项离线测试通过（含本机假接口核对Anthropic和OpenAI请求格式、MCP服务经stdio走完流程），Windows入口`posture.ps1`实际运行过check/measure，MCP服务经wsl.exe启动并列出工具。联调样例在`正姿Harness/photos/examples/`（POLAR公开照片，不进Git）。同日用户同意协议并用自己的DeepSeek密钥（模型`deepseek-flash`，`config.json`只存地址和环境变量名）跑了6次5张样例：全部交出通过检查的报告，场景6/6正确，脚踝未拍进去均被发现，每次8–12轮、约30–75秒、输入4.9–9.8万token（约85%–92%命中缓存）。对照原图人工核对，“照片中看到”的原因约28条中6条不成立，其中2条是程序给了误导性候选（躯干倾斜用两髋中点，却提示两髋重合）；另有把裙子说成裤子、跑步前后手臂说反、漏看仍可见的左脚踝并因此选了较不清楚的右侧、写出与协议相反的重拍建议、方向分辨不出却说后倾等。已改：四肢前后和近侧由坐标给出、斜侧只提供误差较小的一侧、看不见的部位可分左右且与高把握点矛盾时要求再看、倾斜方向与测量不符则打回、重拍建议改为选项由程序给文字、原因最多两条且限定编号、躯干骨架指标移到探索项并不再给方向；43项离线测试通过，并用日志重放确认新规则能拦下上述程序可查的问题。改动后尚未再接真实LLM；衣物种类、遮挡关系等看图细节程序仍查不了。本轮未做网页界面、历史趋势、锻炼建议和疾病分级，未改Flash/Max，未提交Git。
 

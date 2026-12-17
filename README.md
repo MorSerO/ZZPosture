@@ -71,18 +71,21 @@
 
 | 内容 | 位置 |
 |---|---|
-| 标签库 `index.sqlite`（人工真值和 5 位教师的伪标签） | `Flash训练/source/` |
-| COCO 与 Open Images 图库 `local_images/`、3 万张 GPA 图 `gpa_train/` | `Flash训练/source/` |
+| 标签库 `index.sqlite`（人工真值和 5 位教师的伪标签） | Google Drive 的 `pose69_max/base/index.sqlite` |
+| COCO 与 Open Images 图库、3 万张 GPA 图 | Google Drive 的 `pose69_max/images/`（`coco2017.tar`、`openimages.tar`、`local_images_meta.tar`）和 `pose69_max/base/gpa_datasets.tar` |
 | MAE ViT-B 预训练权重 | `Flash训练/pretrained/`，下载地址见 [Flash训练/README.md](Flash训练/README.md) |
 | Flash 的主权重、质量头、校准和联合不确定度 | 公开下载：[MorSerO/ZZPosture-Flash](https://huggingface.co/MorSerO/ZZPosture-Flash)；训练用的原件在 `Flash训练/work/` |
-| Flash 的标签数组 | `Flash训练/work/data/` |
+| Flash 的标签数组 | Google Drive 的 `pose69_max/data/` |
 | Max 的图片包、MAE ViT-L 权重、断点和最佳权重 | Google Drive 的 `pose69_max/` |
 | 17/34/133 点和 Sapiens2 实验的数据集与模型权重 | 各实验目录内 |
+| 教师标注的原始标注文件、清单和教师交换包 | Google Drive 的 `pose69_max/base/`（`annotations/`、`manifests/`、`teacher_exchange/`、`teacher_migrations/`） |
+
+2026-12-16 起，上表中标签库、图库、标签数组和教师标注的数据只存在 Google Drive 上，本机副本已删除。要在本机重新生成 Flash 标签、续训或评测，先按 [Flash训练/训练操作手册.md](Flash训练/训练操作手册.md) 第 2 节下载恢复。Max 在 Colab 上直接读 Drive，不受影响。
 
 ## 移动或改名前要注意
 
 - `本地教师标注/.venv` 是 Flash 训练使用的 Python 环境，**不能删**。`run.sh` 按固定路径找它，换位置要设置环境变量 `FLASH_PYTHON`。
-- `Flash训练/source/`、`pretrained/` 和 `work/` 由 `config.json` 和程序直接引用，改名后训练和评测会找不到文件。
+- `Flash训练/source/`、`pretrained/` 和 `work/` 由 `config.json` 和程序直接引用，改名后训练和评测会找不到文件。`source/` 目前是空的，从 Drive 恢复时要放回原来的路径。
 - 各实验目录里的 `模型/`、`数据/`、`COCO2017/` 等是权重和测试集存放处，后续对比会复用。
 - 以 `.` 开头的文件夹是运行环境或缓存，平常不用打开。
 

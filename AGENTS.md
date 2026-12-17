@@ -1,6 +1,6 @@
 # 正姿项目全局记忆
 
-最后更新：2026-12-16。后续在本目录工作时先读取本文件，核对实际文件；区分提案、用户决定、建议和实测结果。用户新指令优先，重大进展后更新记忆，不把未运行的事项写成完成。
+最后更新：2026-12-17。后续在本目录工作时先读取本文件，核对实际文件；区分提案、用户决定、建议和实测结果。用户新指令优先，重大进展后更新记忆，不把未运行的事项写成完成。
 
 ## 0. 全项目强制规则
 
@@ -13,6 +13,10 @@
 - 这是一项持续生效的项目约束；只有用户后续明确修改要求时才调整，不因模型切换、文档生成或实验留档自动放宽。
 
 ## 1. 最新任务与当前状态
+
+2026-12-17（同日后续）按用户要求写成系统技术报告 `技术报告/正姿技术报告.md`（论文式，覆盖 Flash 训练与置信度、测量层与分级、Harness 工具与约束规则、API/MCP 接入、桌面端、各项准确率与 LLM 联调），数字逐项取自 Flash 技术报告与实验报告、`knowledge/evidence.json`、`knowledge/levels.json`、外部贡献的 `Flash评测`（integrate-prs 分支，未在本项目重跑精度）和 runs 日志，附录列出出处。系统结构图 `技术报告/figures/fig_system.png` 由 `技术报告/make_figures.py` 生成；演示叠加图和桌面端截图含 Open Images 真人照片，已加入根目录 .gitignore，只留本机。写作时由助手扮演接入的 LLM，经桌面端的 MCP HTTP 接入分析两张未用于训练的全身照（runs `2026-12-17_001` 正面、`_002` 侧面），两份报告一次通过检查：正面照头往本人右侧歪约 5.7°（有些，很有把握）、全身往右斜约 2.2°（轻微），侧面照 5 项均正常；作废右腕点被程序拒绝（须先放大看过）；侧面照助手在依据里把近侧说成左侧，程序的位置事实给出右侧。同时发现程序问题：正面报告中颈侧拉伸的“重点”同时写了多拉右侧（针对歪头）和多拉偏高的左侧（针对约七成把握的高低肩），两句矛盾；已修复：同一练习只写最该管一项的重点（report._training），新增回归测试，离线测试共 83 项通过；按同样判断重跑为 runs 2026-12-17_003（先 view_region 放大看过再作废右腕点，程序接受），报告只剩多拉右侧，其余结论不变，技术报告第 6.7 节已同步。stand_back.jpg 含能指向地点的招牌和车牌，未用于报告。未提交 Git。
+
+2026-12-17 按用户确认的方案完成 Harness 桌面端（主要用于开发调试和答辩展示；用户说明这是有意先做的内部调试版，面向普通用户的图形界面以后再做）。结构：`posture_harness/desktop/`（`core.py` 全部逻辑，`server.py` 用 Starlette+uvicorn 提供接口、SSE 实时事件和 `/mcp` 的 Streamable HTTP，`static/` 为纯 HTML/CSS/JS 界面），新命令 `python -m posture_harness desktop --port 8765`；外壳 `正姿Harness/desktop_app/`（Electron 45.8.1，`node_modules` 约 373 MB，不进 Git），双击 `start_desktop.cmd` 启动，后备 `posture.ps1 desktop` 用 Edge 应用模式。没有新装 Python 包（Starlette、uvicorn、sse_starlette 随 mcp 已有）。界面四页：分析（只测量或 LLM 分析；左侧照片叠加 69 点、骨架、95% 误差圈、头肩放大和从头到脚检查，中间实时时间线标出程序打回的地方，右侧报告和追问）、历史（回放 `runs/` 记录，不花 token）、MCP（HTTP 与 stdio 两种配置一键复制，外部客户端的分析实时显示）、设置（LLM 设置写 `config.json` 的 llm 部分；密钥只在服务内存里）。对现有代码只做了小改动：`session.LISTENERS` 让每条日志同时发给桌面端；`agent.py` 记录提醒、追问回答和回答被打回；`consent.record()` 供终端和桌面端共用（必须本人输入“同意”）；`mcp_server.build()` 可传入已载入的模型；以上不改变原命令行和 stdio MCP 的行为。安全：只监听 127.0.0.1，核对 Host 和 Origin，`/api` 和 `/events` 需要每次启动随机生成的令牌，上传照片只存像素（PNG）。验证：新增 `tests/test_desktop.py` 11 项（假模型、假 LLM），全部 82 项离线测试通过；真实模型下只测量正常（站立正面照头往本人右侧歪约 5.7°，与之前一致），在 WSL 内用 mcp 客户端经 `/mcp` 走完看图到检查的流程并实时显示在界面里，Electron 与 Edge 两种窗口均实际启动、关闭后服务随之退出、端口释放。尚未接真实 LLM 在桌面端跑过（需用户在界面里输入自己的密钥），Electron 窗口未做截图检查（界面已在内置浏览器中检查过）。未提交 Git。
 
 2026-12-16 本机 Flash 训练结束后，按用户要求把训练数据只保留在 Google Drive 的`pose69_max/`下，并删除本机副本。删除前逐项核对：图片包清单指纹与本机一致（100,743 张），`download_state`记录 0 差异，本机`work/data`的 8 个文件（7 个标签数组和`build.json`）与 Drive`data/SUMS.json`一致，3 万张 GPA 图与`base/gpa_datasets.tar`逐张一致；新上传的`base/index.sqlite`（来自`Flash训练/source`）、`base/gpa_train_records`、`base/manifests`、`base/annotations`（原`本地教师标注/work/input`）、`base/teacher_exchange`、`base/teacher_migrations`用`rclone check`核对均 0 差异。`本地教师标注/work/data/index.sqlite`与 Flash 的标签库 SHA-256 相同，没有另传。经用户确认删除了`Flash训练/source/`下的`local_images`、`gpa_train`、`index.sqlite`，`Flash训练/work/data`，以及`本地教师标注/work/`下的`data`、`input`、`manifests`、`exchange`、`migrations`、`cache`、`cache.sqlite`；D 盘可用空间从约 11.8 GB 增加到约 48.5 GB。代码、环境、权重、断点、运行日志、各实验测试集和 Harness 照片未动。本机要重新生成 Flash 标签、续训或评测时，按`Flash训练/训练操作手册.md`第 2.0 节从 Drive 恢复（命令已过语法检查，尚未完整运行）；Max 在 Colab 上直接读 Drive，不受影响。根目录、`Flash训练`和`本地教师标注`的 README 已同步说明。
 

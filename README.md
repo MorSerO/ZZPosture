@@ -13,6 +13,7 @@
 
 | 想做什么 | 打开 |
 |---|---|
+| 看整个系统（模型训练、Harness/MCP 工作流、效果和准确率） | [技术报告/正姿技术报告.md](技术报告/正姿技术报告.md) |
 | 用自己的大模型检查体态 | [正姿Harness/README.md](正姿Harness/README.md) |
 | 下载或单独使用 Flash 模型 | [Hugging Face：MorSerO/ZZPosture-Flash](https://huggingface.co/MorSerO/ZZPosture-Flash) |
 | 看 Flash 的完整结果（成绩、与教师对比、置信度、体态量范围） | [Flash训练/实验报告_2026-12-11.md](Flash训练/实验报告_2026-12-11.md) |
@@ -61,7 +62,7 @@
 | `Sapiens2教师实验/` | 在云端测试 Sapiens2-5B，与前面的模型比较 69 点中可对齐的部分。 | 已完成，封存 |
 | `本地教师标注/` | 用 5 个教师模型给 33 万个人体生成伪标签的程序和协作指南。 | 标注已完成，保留 |
 | `Flash训练/` | Flash 的训练程序、离线测试、操作手册和报告。 | **正在使用** |
-| `正姿Harness/` | 体态检查和练习建议工具，接用户自己的大模型，支持 API 密钥和 MCP 两种接入。 | **正在使用** |
+| `正姿Harness/` | 体态检查和练习建议工具，接用户自己的大模型，支持 API 密钥和 MCP 两种接入；有用于开发和展示的桌面端（`start_desktop.cmd`）。 | **正在使用** |
 | `Max训练/` | Max 的训练程序和 Colab 脚本。 | 分多次训练中 |
 | `output/` | 调研与规划（`research/`）、隐私清理记录（`privacy/`）、外部资料（`资料/`）。 | 持续更新 |
 

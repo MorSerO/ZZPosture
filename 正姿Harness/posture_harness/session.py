@@ -14,6 +14,9 @@ class ToolError(ValueError):
     """返回给 LLM 的可修正错误。"""
 
 
+LISTENERS = []   # 桌面端用来实时显示过程：每条日志都会传给 listener(session, event, data)；监听出错不影响分析
+
+
 def _overlap(a, b):
     """两个 [左, 上, 宽, 高] 框的交并比。"""
     w = min(a[0] + a[2], b[0] + b[2]) - max(a[0], b[0]); h = min(a[1] + a[3], b[1] + b[3]) - max(a[1], b[1]); both = max(w, 0) * max(h, 0)
@@ -46,8 +49,14 @@ class Session:
                 n += 1
 
     def log(self, event, **data):
+        row = {'elapsed_s': round(time.monotonic() - self.started, 1), 'event': event, **data}
         with open(self.folder / 'log.jsonl', 'a', encoding='utf-8') as f:
-            f.write(json.dumps({'elapsed_s': round(time.monotonic() - self.started, 1), 'event': event, **data}, ensure_ascii=False, default=str) + '\n')
+            f.write(json.dumps(row, ensure_ascii=False, default=str) + '\n')
+        for listener in list(LISTENERS):
+            try:
+                listener(self, event, row)
+            except Exception:
+                pass
 
     def photo(self, key):
         if key not in self.photos:

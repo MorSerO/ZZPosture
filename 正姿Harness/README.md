@@ -81,6 +81,34 @@ claude mcp add zzposture -- wsl.exe --cd "D:\Personal Documents\2026个人项目
 
 这种方式下，最后聊天里的话由客户端写出，程序检查不到；**经过检查的是保存在 `runs/` 里的报告**。
 
+## 桌面端（开发和展示用）
+
+双击 `start_desktop.cmd`。第一次会安装 Electron（约 370 MB，装在 `desktop_app/node_modules`），之后打开窗口；关闭窗口时，WSL 里的服务一起退出。
+
+不想装 Electron 时，用 Edge 打开同一个界面：
+
+```powershell
+.\posture.ps1 desktop
+```
+
+窗口里有四页：
+
+| 页面 | 做什么 |
+|---|---|
+| 分析 | 选照片或拖进来。**只测量**：不用 LLM，直接看 69 个点、95% 误差圈和从头到脚的检查。**LLM 分析**：右侧实时显示 LLM 每一轮调用了哪个工具，以及哪里被程序打回，最后显示通过检查的报告，之后可以继续追问 |
+| 历史 | `runs/` 里的每次分析，可以按顺序回放过程，不花 token |
+| MCP | 窗口开着时，客户端可以用 HTTP 连到 `http://127.0.0.1:8765/mcp`，和窗口共用已载入的模型。客户端做的分析会实时显示在“分析”页 |
+| 设置 | LLM 接口、模型、地址。API 密钥只放在这次运行的内存里，不写文件、不进日志 |
+
+- 服务只监听本机，每次启动生成新的令牌，网页凭令牌访问；别的网页和地址的请求会被拒绝。
+- 用户协议照样要本人同意：在弹出的框里亲手输入“同意”。
+- 在窗口里添加的照片存进 `photos/uploads/`，只保存像素（PNG），拍摄时间、定位等信息都会去掉。
+- 用 Claude Code 通过 HTTP 连接：
+
+```powershell
+claude mcp add --transport http zzposture http://127.0.0.1:8765/mcp
+```
+
 ## 报告写什么
 
 **总体 → 从头到脚 → 这样练 → 复查 → 全部测量**。坐、走、跑的照片还有“平时这样做”。
@@ -118,9 +146,11 @@ claude mcp add zzposture -- wsl.exe --cd "D:\Personal Documents\2026个人项目
 
 | 位置 | 内容 |
 |---|---|
-| `posture_harness/` | 程序。工具定义都在 `tools.py`，两种接入方式共用 |
+| `posture_harness/` | 程序。工具定义都在 `tools.py`，两种接入方式共用；桌面端的服务和界面在 `desktop/` |
+| `desktop_app/` | 桌面端的 Electron 外壳：启动 WSL 里的服务、打开窗口 |
+| `start_desktop.cmd` | 双击启动桌面端 |
 | `knowledge/` | 检查单、练习、关键点、指标、场景、活动、原因的资料和系统提示词。改这里就能调整 LLM 的知识，不用改程序 |
-| `photos/` | MCP 模式的照片文件夹 |
+| `photos/` | MCP 模式和桌面端的照片文件夹 |
 | `runs/` | 每次分析的报告（`report.html`）、标记图和完整日志 |
 | `tests/` | 离线测试：`.venv/bin/python -B -m unittest discover -s tests` |
 | `tools/` | 四个统计程序：各视角的误差、80% 和 50% 范围、同类照片的分布、站姿检查用的范围。需要本项目的数据，普通使用者不用运行 |

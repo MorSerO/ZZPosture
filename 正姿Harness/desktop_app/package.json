@@ -1,0 +1,13 @@
+{
+  "name": "zzposture-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "正姿 Harness 桌面端：启动 WSL 里的本机服务，并在窗口里显示界面",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.8.1"
+  }
+}

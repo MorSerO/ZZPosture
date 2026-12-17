@@ -100,6 +100,7 @@ def main(argv=None):
     p = sub.add_parser('run', help='用自己的 API 密钥分析照片；可以给照片或文件夹'); p.add_argument('photos', nargs='+'); p.add_argument('--same-person', action='store_true', help='这些照片是同一个人')
     p.add_argument('--question', help='想知道什么'); p.add_argument('--chat', action='store_true', help='报告之后继续提问')
     p.add_argument('--separate', action='store_true', help='每张照片单独分析、单独出报告')
+    p = sub.add_parser('desktop', help='启动桌面端的本机服务（界面、实时过程、MCP 的 HTTP 接入）'); p.add_argument('--port', type=int, default=8765)
     p = sub.add_parser('measure', help='不用 LLM，只看测量结果'); p.add_argument('photo'); p.add_argument('--posture', default='standing', choices=['standing', 'sitting', 'walking', 'running', 'other'])
     p.add_argument('--view', choices=['front', 'back', 'side', 'oblique']); p.add_argument('--facing', choices=['image_left', 'image_right']); p.add_argument('--box', type=lambda s: [float(v) for v in s.split(',')], help='x,y,宽,高（像素）')
     p.add_argument('--all', action='store_true', help='同时列出可选指标'); p.add_argument('--why', action='store_true', help='列出误差来源'); p.add_argument('--output', help='保存叠加图')
@@ -112,6 +113,10 @@ def main(argv=None):
         if args.command == 'serve':
             from .mcp_server import serve
             return serve(cfg)
+        if args.command == 'desktop':   # 令牌由启动它的窗口通过环境变量传入；没有时随机生成并打印
+            import os
+            from .desktop.server import serve as desktop
+            return desktop(cfg, args.port, os.environ.get('POSTURE_DESKTOP_TOKEN') or None)
         {'setup': lambda: setup(cfg), 'check': lambda: check(cfg), 'run': lambda: run(cfg, args), 'measure': lambda: measure(cfg, args)}[args.command]()
     except (consent.ConsentRequired, ProviderError, ToolError, RuntimeError) as e:
         raise SystemExit(f'错误：{e}') from None

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正姿 · 体态分析</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="app">
+  <nav class="nav">
+    <div class="brand"><span class="mark">正</span><span class="word">正姿</span></div>
+    <button class="tab active" data-view="analyse"><span class="ico">◎</span><span>分析</span></button>
+    <button class="tab" data-view="history"><span class="ico">≡</span><span>历史</span></button>
+    <button class="tab" data-view="mcp"><span class="ico">⇄</span><span>MCP</span></button>
+    <button class="tab" data-view="settings"><span class="ico">⚙</span><span>设置</span></button>
+    <div class="nav-foot"><span id="engine-dot" class="dot wait"></span><span id="engine-text">载入模型</span></div>
+  </nav>
+
+  <main>
+    <!-- 分析 -->
+    <section id="view-analyse" class="view active">
+      <header class="bar">
+        <div class="strip" id="strip"></div>
+        <div class="bar-actions">
+          <label class="upload">＋ 添加照片<input id="file-input" type="file" accept="image/*" multiple hidden></label>
+        </div>
+      </header>
+      <div class="bar controls">
+        <div class="field grow"><input id="question" placeholder="想知道什么？（可不填：从头到脚检查）" maxlength="300"></div>
+        <label class="switch"><input type="checkbox" id="same-person"><span>同一个人</span></label>
+        <select id="posture" title="只测量时的姿势">
+          <option value="standing">站</option><option value="sitting">坐</option><option value="walking">走</option><option value="running">跑</option><option value="other">其他</option>
+        </select>
+        <button id="btn-measure" class="ghost">只测量</button>
+        <button id="btn-analyse" class="primary">LLM 分析</button>
+      </div>
+      <div class="board">
+        <div class="panel stage-panel">
+          <div class="panel-head">
+            <div class="photo-tabs" id="photo-tabs"></div>
+            <div class="toggles" id="toggles">
+              <button data-layer="box" class="on">框</button>
+              <button data-layer="skeleton" class="on">骨架</button>
+              <button data-layer="points" class="on">点</button>
+              <button data-layer="circles" class="on">误差圈</button>
+              <button data-layer="labels">编号</button>
+              <button data-layer="face">脸部</button>
+              <button data-layer="zoom">头肩放大</button>
+            </div>
+          </div>
+          <div class="stage" id="stage">
+            <div class="empty" id="stage-empty">
+              <div class="empty-title">拖入照片，或在上方选择</div>
+              <div class="empty-sub">只测量：不用 LLM，直接看模型的点、误差范围和体态检查<br>LLM 分析：你接入的 LLM 和程序一起完成，过程实时显示在右侧</div>
+            </div>
+            <svg id="canvas" class="hidden"></svg>
+            <div id="tip" class="tip hidden"></div>
+          </div>
+          <div class="legend">
+            <span><i class="sw L"></i>本人左侧</span><span><i class="sw R"></i>本人右侧</span><span><i class="sw C"></i>中线</span><span>圆圈：95% 误差范围</span>
+            <span class="grow"></span><span id="scene-line" class="muted"></span>
+          </div>
+          <div class="results" id="results"></div>
+        </div>
+
+        <div class="panel timeline-panel">
+          <div class="panel-head"><div class="title">过程</div><div class="stats" id="stats"></div></div>
+          <div class="timeline" id="timeline"><div class="placeholder">LLM 每一步调用了什么、哪里被程序打回，会显示在这里。</div></div>
+        </div>
+
+        <div class="panel report-panel">
+          <div class="panel-head"><div class="title">报告</div><a id="report-open" class="link hidden" target="_blank">新窗口打开</a></div>
+          <div class="report-box"><iframe id="report" title="报告"></iframe><div class="placeholder" id="report-empty">报告通过程序检查后显示在这里。</div></div>
+          <div class="ask">
+            <input id="ask-input" placeholder="报告之后继续追问" maxlength="300" disabled>
+            <button id="btn-ask" class="ghost" disabled>提问</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 历史 -->
+    <section id="view-history" class="view">
+      <header class="bar"><div class="title-lg">历史记录</div><span class="muted">runs/ 下的每一次分析，可以回放过程，不花 token</span></header>
+      <div class="history">
+        <div class="panel run-list" id="run-list"></div>
+        <div class="panel run-detail" id="run-detail"><div class="placeholder">选择左侧的一次记录。</div></div>
+      </div>
+    </section>
+
+    <!-- MCP -->
+    <section id="view-mcp" class="view">
+      <header class="bar"><div class="title-lg">MCP 接入</div><span class="muted">让 Claude Code、Claude 桌面版、Cursor 等客户端用它们自己的 LLM 调用这里的工具</span></header>
+      <div class="cards">
+        <div class="card">
+          <div class="card-title">HTTP（推荐，和本窗口共用模型）</div>
+          <div class="kv"><span>地址</span><code id="mcp-url"></code></div>
+          <div class="snippet"><div class="snippet-head">Claude Code<button class="copy" data-copy="cc-http">复制</button></div><pre id="cc-http"></pre></div>
+          <div class="snippet"><div class="snippet-head">通用 JSON<button class="copy" data-copy="json-http">复制</button></div><pre id="json-http"></pre></div>
+          <p class="muted">需要这个窗口开着。照片要放在照片文件夹里（在本窗口添加的照片会自动放进去）。客户端连进来做的分析，会实时显示在“分析”页。</p>
+        </div>
+        <div class="card">
+          <div class="card-title">stdio（不开窗口也能用）</div>
+          <div class="snippet"><div class="snippet-head">Claude Code<button class="copy" data-copy="cc-stdio">复制</button></div><pre id="cc-stdio"></pre></div>
+          <p class="muted">客户端自己启动一个服务进程，单独载入模型，过程不显示在本窗口。</p>
+        </div>
+        <div class="card wide">
+          <div class="card-title">外部客户端的分析</div>
+          <div id="mcp-runs" class="mini-list"><div class="placeholder">还没有客户端连进来做分析。</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 设置 -->
+    <section id="view-settings" class="view">
+      <header class="bar"><div class="title-lg">设置</div></header>
+      <div class="cards">
+        <div class="card">
+          <div class="card-title">LLM</div>
+          <div class="form">
+            <label>接口<select id="s-provider"><option value="anthropic">Anthropic（Claude）</option><option value="openai_compatible">兼容 OpenAI 的接口</option></select></label>
+            <label>模型<input id="s-model" placeholder="claude-opus-5-5"></label>
+            <label>地址<input id="s-base" placeholder="官方地址留空；DeepSeek 填 https://api.deepseek.com"></label>
+            <label>密钥环境变量名<input id="s-env" placeholder="POSTURE_API_KEY"></label>
+            <label>effort<input id="s-effort" placeholder="medium；只用于 Claude，不支持时留空"></label>
+            <div class="row"><button id="s-save" class="primary">保存设置</button><span id="s-msg" class="muted"></span></div>
+          </div>
+          <p class="muted">模型必须能看图、能调用工具。设置文件里只保存环境变量的名字，不保存密钥。</p>
+        </div>
+        <div class="card">
+          <div class="card-title">API 密钥</div>
+          <div class="form">
+            <label>密钥<input id="k-key" type="password" autocomplete="off" placeholder="只保存在本次运行的内存里"></label>
+            <div class="row"><button id="k-save" class="primary">使用这个密钥</button><button id="k-clear" class="ghost">清除</button><span id="k-msg" class="muted"></span></div>
+          </div>
+          <p class="muted">不写入文件、不进日志、不会再显示出来。关闭窗口后需要重新输入，或者事先设好环境变量。</p>
+        </div>
+        <div class="card">
+          <div class="card-title">运行状态</div>
+          <div id="sys" class="kv-list"></div>
+          <div class="row"><button id="btn-terms" class="ghost">查看用户协议</button></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- 用户协议 -->
+<div class="modal hidden" id="terms-modal">
+  <div class="sheet">
+    <div class="sheet-head">用户协议<button class="x" data-close>×</button></div>
+    <div class="terms" id="terms-text"></div>
+    <div class="sheet-foot">
+      <span id="terms-state" class="muted"></span>
+      <input id="terms-input" placeholder="同意请本人输入：同意" maxlength="10">
+      <button id="terms-agree" class="primary">确认</button>
+    </div>
+  </div>
+</div>
+<div id="toast" class="toast hidden"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

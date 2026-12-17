@@ -426,6 +426,19 @@ class Report(unittest.TestCase):
         self.assertIn('bad_karma', self.submit(s, uncertain=[{**doubt, 'causes': [{**cause, 'cause': 'bad_karma'}]}])['error'])
         d = self.submit(s, uncertain=[doubt]); self.assertTrue(d['accepted'], d); self.assertIn('照片中看到上衣下摆盖住了两侧髋部', d['report_markdown'])
 
+    def test_exercise_focus_never_contradicts_itself(self):
+        """头往右歪（更该管）要多拉右侧，左肩高（次要）要多拉左侧：颈侧拉伸只写最该管的那一侧。"""
+        from posture_harness import report
+        rows = [{'says': '头往右歪', 'train': ['neck_side_stretch'], 'focus': '颈侧拉伸时，头往左边歪，多拉右侧的脖子', 'rank': 2.0},
+                {'says': '高低肩，右肩低、左肩高', 'train': ['neck_side_stretch'], 'focus': '颈侧拉伸多拉偏高的左侧', 'rank': 0.7}]
+        saved = report.checkup.off; report.checkup.off = lambda *a, **k: rows
+        try:
+            text = '\n'.join(report._training(None, {'training': [{'exercise': 'neck_side_stretch', 'why': ''}]}, ()))
+        finally:
+            report.checkup.off = saved
+        self.assertEqual(text.count('重点：'), 1); self.assertIn('多拉右侧的脖子', text); self.assertNotIn('偏高的左侧', text)
+        self.assertIn('头往右歪；高低肩', text)   # 两个偏差仍都列在“针对”里
+
     def test_every_photo_is_accounted_for(self):
         s = session(photos=2); prepare(s); self.assertIn('photo2', ' '.join(self.submit(s)['problems']))
         self.assertTrue(self.submit(s, skipped=[{'photo': 'photo2', 'reason': '照片里没有人。'}])['accepted'])

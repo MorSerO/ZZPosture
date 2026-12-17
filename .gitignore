@@ -78,3 +78,7 @@ predictions*.json
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# ---- 技术报告的示例图：含 Open Images 真人照片，按项目约定只留在本机 ----
+技术报告/figures/demo_*
+技术报告/figures/desktop_*

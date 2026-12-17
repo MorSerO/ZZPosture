@@ -35,8 +35,15 @@ def ask():
         print('你已经同意过这份协议。'); return True
     if not sys.stdin.isatty():
         raise SystemExit('请在终端里亲自运行这个命令。')
-    if input('同意请输入“同意”两个字，其他输入视为不同意：').strip() != '同意':
+    if not record(input('同意请输入“同意”两个字，其他输入视为不同意：')):
         print('没有记录同意，照片分析不可用。'); return False
-    RECORD.write_text(json.dumps({'terms_sha256': terms_hash(), 'date': datetime.date.today().isoformat()}), encoding='utf-8')
     print('已记录。以后想撤回，删除 consent.json 即可。')
+    return True
+
+
+def record(typed):
+    """本人亲手输入“同意”才记录（终端或桌面端的输入框）；LLM 和 MCP 工具都不会调用它。"""
+    if str(typed).strip() != '同意':
+        return False
+    RECORD.write_text(json.dumps({'terms_sha256': terms_hash(), 'date': datetime.date.today().isoformat()}), encoding='utf-8')
     return True

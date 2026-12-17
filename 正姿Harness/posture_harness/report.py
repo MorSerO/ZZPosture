@@ -244,8 +244,11 @@ def _checkup(session, report, skipped):
 def _training(session, report, skipped):
     table = knowledge.table('exercises'); rows = checkup.off(session, report, skipped); L = []
     for n, t in enumerate(report['training'], 1):
-        e = table[t['exercise']]; aims = list(dict.fromkeys(c['says'] for c in rows if t['exercise'] in c['train'])); focus = list(dict.fromkeys(c['focus'] for c in rows if c['focus'] and t['exercise'] in c['train'] and e['name'] in c['focus'])); source = e.get('source')
-        L += [f"- **{n}. {e['name']}**（{e['dose']}，{e['days']}）", f"  - 做法：{e['do']}"] + ([f"  - 重点：{'；'.join(focus)}。"] if focus else []) + [f"  - 练哪里：{e['works']}" + (f"。针对：{'；'.join(aims)}" if aims else '')]
+        e = table[t['exercise']]; aims = list(dict.fromkeys(c['says'] for c in rows if t['exercise'] in c['train'])); source = e.get('source')
+        # “重点”说的是练哪一侧。几个偏差可能指向相反的两侧（例如头往右歪要多拉右侧，左肩高要多拉左侧），
+        # 合在一起会自相矛盾，所以只用最该管的那一项（rows 已按该管的程度排好）
+        focus = next((c['focus'] for c in rows if c['focus'] and t['exercise'] in c['train'] and e['name'] in c['focus']), '')
+        L += [f"- **{n}. {e['name']}**（{e['dose']}，{e['days']}）", f"  - 做法：{e['do']}"] + ([f"  - 重点：{focus}。"] if focus else []) + [f"  - 练哪里：{e['works']}" + (f"。针对：{'；'.join(aims)}" if aims else '')]
         if t.get('why'):
             L.append(f"  - 为什么：{fill(session, t['why'])}")
         if e.get('evidence'):

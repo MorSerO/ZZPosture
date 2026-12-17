@@ -5,3 +5,7 @@ runs/
 consent.json
 config.json
 models/
+
+# 桌面端：Electron 依赖、Edge 后备模式的浏览器资料
+desktop_app/node_modules/
+.edge-profile/

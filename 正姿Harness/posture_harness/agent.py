@@ -35,7 +35,7 @@ class Agent:
             if t.calls:
                 self._run_calls(t)
             elif reminders < 2:
-                reminders += 1; self.provider.add_user('还没有提交报告。请继续用工具完成分析，最后调用 submit_report。')
+                reminders += 1; s.log('reminder', text=t.text); self.provider.add_user('还没有提交报告。请继续用工具完成分析，最后调用 submit_report。')
             else:
                 break
         if s.report is None:
@@ -53,8 +53,11 @@ class Agent:
                 self._run_calls(t); continue
             problems = report.check_text(self.session, t.text, '回答')
             if not problems:
-                return report.fill(self.session, t.text)
+                answer = report.fill(self.session, t.text); self.session.log('answer', question=question, text=answer)
+                return answer
+            self.session.log('rejected', where='answer', problems=problems)
             if fixes == 2:
                 break
             fixes += 1; self.provider.add_user('这段回答没有通过检查，用户还没有看到。请改写：\n' + '\n'.join(problems))
-        return '这个问题没能得到通过检查的回答。已有的测量结果请看报告。'
+        answer = '这个问题没能得到通过检查的回答。已有的测量结果请看报告。'; self.session.log('answer', question=question, text=answer, failed=True)
+        return answer

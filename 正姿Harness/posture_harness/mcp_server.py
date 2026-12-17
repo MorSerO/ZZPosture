@@ -25,8 +25,8 @@ EXTRA = [
 
 
 class PostureServer:
-    def __init__(self, config):
-        self.config = config; self.folder = resolve(config['photos']); self.engine = Engine(config); self.session = None
+    def __init__(self, config, engine=None):
+        self.config = config; self.folder = resolve(config['photos']); self.engine = engine or Engine(config); self.session = None
 
     def photos(self):
         return sorted(p.relative_to(self.folder).as_posix() for p in self.folder.rglob('*') if p.is_file() and p.suffix.lower() in SUFFIXES) if self.folder.is_dir() else []
@@ -52,8 +52,9 @@ class PostureServer:
             return {'error': str(e)}, [], True
 
 
-def build(config):
-    state = PostureServer(config); lock = asyncio.Lock()
+def build(config, engine=None):
+    """engine：桌面端传入已载入的模型，和桌面端共用；不传时自己载入。"""
+    state = PostureServer(config, engine); lock = asyncio.Lock()
 
     async def list_tools(ctx, params):
         return types.ListToolsResult(tools=[types.Tool(name=s['name'], description=s['description'], input_schema=s['schema']) for s in EXTRA + tools.SPECS])

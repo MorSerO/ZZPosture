@@ -2,6 +2,8 @@
 
 训练好的模型：**[huggingface.co/MorSerO/ZZPosture-Flash](https://huggingface.co/MorSerO/ZZPosture-Flash)**（推理代码、主权重、置信度和误差范围；CC BY-NC 4.0）。发布包由 `build_huggingface.py` 生成在 `huggingface/`，权重文件不进 Git。
 
+[单人推理耗时与输出核对](单人推理性能.md) 记录了误差范围求导优化及复现步骤。测速使用本仓库推理代码配合已有权重。
+
 更新日期：2026-12-08
 
 这是重新写过的 flash 训练程序，替代原来的 `本地训练`（已删除）。目标是让 flash 尽量接近教师模型的精度。

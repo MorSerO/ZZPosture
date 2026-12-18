@@ -93,7 +93,18 @@ class Engine:
 
     def measure(self, image, box):
         """完整测量：全身一遍，再放大头肩一遍。脸部的点和指标用第二遍的结果，其余用第一遍的；最后补上站姿的两项。"""
-        result = self.predict(image, box); close = self.predict(image, extra.head_box(result['points'], image.size))
+        return self._finish_measure(image, self.predict(image, box))
+
+    def measure_with_expansion(self, image, box):
+        """返回最终人体框和测量结果。仅在扩框后重新定位全身，首轮结果只用于本次请求。"""
+        first = self.predict(image, box)
+        wider = widen_box(first, image.size, box)
+        if wider is not None:
+            return wider, self.measure(image, wider)
+        return box, self._finish_measure(image, first)
+
+    def _finish_measure(self, image, result):
+        close = self.predict(image, extra.head_box(result['points'], image.size))
         points = [b if a['id'][0] == 'F' else a for a, b in zip(result['points'], close['points'])]; face = {m['measure']: m for m in close['measures']}
         return {**result, 'points': points, 'measures': [face[m['measure']] if m['measure'] in extra.FACE else m for m in result['measures']] + extra.rows(points)}
 

@@ -17,7 +17,7 @@ from pathlib import Path
 from .. import __version__, config as settings, consent, images, knowledge, measures, providers, session as session_module
 from ..agent import Agent
 from ..checkup import AMOUNT, SURE, run as run_checkup
-from ..engine import Engine, geometry_hint, open_photo, photo_quality, widen_box
+from ..engine import Engine, geometry_hint, open_photo, photo_quality
 from ..session import Photo, Session, ToolError
 
 SUFFIXES = {'.jpg', '.jpeg', '.png', '.webp', '.bmp'}
@@ -170,8 +170,8 @@ class Desktop:
         self.counter += 1; key = f'm{self.counter}'; p = Photo('photo1', self.path_of(name)); e = self.engine
         people = e.find_people(p.image); W, H = p.image.size
         p.people = people; box = people[0]['box'] if people else [0.0, 0.0, float(W), float(H)]
-        first = e.predict(p.image, box); box = widen_box(first, p.image.size, box) or box
-        p.box = box; p.result = e.measure(p.image, box); p.quality = photo_quality(p.image, box); p.hint = hint = geometry_hint(p.result)
+        p.box, p.result = e.measure_with_expansion(p.image, box)
+        p.quality = photo_quality(p.image, p.box); p.hint = hint = geometry_hint(p.result)
         guess_view = hint['view'] if hint['reliable'] else 'oblique'
         guess_facing = hint['body_faces'] or (hint['nose_points_to'] if hint['nose_points_to'] in ('image_left', 'image_right') else 'unclear')
         p.scene = {'posture': posture, 'view': view or guess_view, 'facing': facing or guess_facing, 'evidence': '只测量：视角和朝向由程序按点的位置推断',

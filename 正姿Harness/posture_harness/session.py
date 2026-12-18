@@ -7,7 +7,7 @@ from pathlib import Path
 
 from . import consent, images
 from .config import resolve
-from .engine import geometry_hint, open_photo, photo_quality, widen_box
+from .engine import geometry_hint, open_photo, photo_quality
 
 
 class ToolError(ValueError):
@@ -72,10 +72,7 @@ class Session:
         """选定人体框并测量；之前的场景和测量作废。"""
         if p.box and _overlap(p.box, box) < 0.5:   # 换了一个人，读图内容也作废
             p.about = None
-        p.box = [float(v) for v in box]; p.result = self.engine.predict(p.image, p.box); wider = widen_box(p.result, p.image.size, p.box)
-        if wider:
-            p.box = wider
-        p.result = self.engine.measure(p.image, p.box)
+        p.box, p.result = self.engine.measure_with_expansion(p.image, [float(v) for v in box])
         p.quality = photo_quality(p.image, p.box); p.hint = geometry_hint(p.result); p.scene = p.conflict = p.checkup = None; p.measured = {}; p.viewed = set(); p.rejected = {}
 
     def ready(self, key, scene=True):

@@ -7,6 +7,7 @@ import tempfile
 import threading
 import time
 import unittest
+from unittest.mock import patch
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -65,6 +66,16 @@ class Core(Base):
             self.desk.measure_only('../secret.jpg')
         with self.assertRaises(ToolError):
             self.desk.measure_only('a.jpg', posture='flying')
+
+    def test_measure_only_reuses_body_including_whole_image_fallback(self):
+        engine = self.desk.engine
+        for count in (1, 0):
+            engine.count = count
+            with patch.object(engine, 'predict', wraps=engine.predict) as predict:
+                view = self.desk.measure_only('a.jpg')
+            self.assertEqual(predict.call_count, 2)
+            self.assertEqual(predict.call_args_list[0].args[1], view['box'])
+            self.assertLess(predict.call_args_list[1].args[1][3], 200)
 
     def test_upload_keeps_only_pixels(self):
         image = Image.new('RGB', (64, 48), (120, 80, 40)); exif = Image.Exif(); exif[0x0110] = 'TestCamera'; buffer = io.BytesIO(); image.save(buffer, 'JPEG', exif=exif)

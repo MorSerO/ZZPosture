@@ -39,15 +39,16 @@ def check(cfg):
 def measure(cfg, args):
     """不用 LLM，只看程序的输出；场景由你在命令里指定。"""
     from . import images, measures
-    from .engine import Engine, geometry_hint, open_photo, photo_quality, widen_box
+    from .engine import Engine, geometry_hint, open_photo, photo_quality
     e = Engine(cfg); image = open_photo(args.photo); box = args.box
     if box is None:
         people = e.find_people(image)
         if not people:
             raise SystemExit('没有检测到人，请用 --box 指定。')
-        box = people[0]['box']; result = e.predict(image, box); wider = widen_box(result, image.size, box)
-        box = wider or box
-    result = e.measure(image, box); quality = photo_quality(image, box); hint = geometry_hint(result)
+        box, result = e.measure_with_expansion(image, people[0]['box'])
+    else:
+        result = e.measure(image, box)
+    quality = photo_quality(image, box); hint = geometry_hint(result)
     print('人体框', [round(float(v), 1) for v in box], '| 画质提醒', quality['notes'] or '无'); print('几何线索', json.dumps(hint, ensure_ascii=False))
     scene = {'posture': args.posture, 'view': args.view or (hint['view'] if hint['reliable'] else 'oblique'), 'facing': args.facing or hint['nose_points_to']}
     plan = measures.plan(scene); print('场景', scene['posture'], scene['view'], '|', plan['note'])

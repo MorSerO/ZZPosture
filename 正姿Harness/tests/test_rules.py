@@ -3,6 +3,7 @@ import io
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 from PIL import Image
@@ -378,6 +379,49 @@ class Scene(unittest.TestCase):
         self.assertTrue(do(s, 'inspect_photo', photo='photo1', person=3)[1])
         d, _ = do(s, 'inspect_photo', photo='photo1', box=[0.1, 0.05, 0.9, 0.98]); self.assertEqual(d['measured_person_box'], [0.1, 0.05, 0.9, 0.98])
         d, failed = do(session(people=0), 'inspect_photo', photo='photo1'); self.assertFalse(failed); self.assertEqual(d['people'], [])
+
+    def test_choose_does_not_cache_across_selections(self):
+        s = session()
+        p = s.photos['photo1']
+        box = [110, 30, 180, 455]
+        with patch.object(s.engine, 'predict', wraps=s.engine.predict) as predict:
+            s.choose(p, box)
+            self.assertEqual(predict.call_count, 2)
+            expected = p.result
+            s.choose(p, box)
+            self.assertEqual(predict.call_count, 4)
+            self.assertEqual(p.result, expected)
+        self.assertEqual(expected, s.engine.measure(p.image, box))
+
+    def test_choose_recomputes_after_expansion(self):
+        s = session()
+        p = s.photos['photo1']
+        short = [110, 30, 180, 250]
+        with patch.object(s.engine, 'predict', wraps=s.engine.predict) as predict:
+            s.choose(p, short)
+        boxes = [call.args[1] for call in predict.call_args_list]
+        self.assertEqual(len(boxes), 3)
+        self.assertEqual(boxes[0], short)
+        self.assertNotEqual(boxes[1], short)
+        self.assertEqual(boxes[1], p.box)
+        self.assertEqual(p.result, s.engine.measure(p.image, p.box))
+        self.assertEqual(p.quality, engine.photo_quality(p.image, p.box))
+
+    def test_cli_auto_and_explicit_boxes(self):
+        from contextlib import redirect_stdout
+        from types import SimpleNamespace
+        from posture_harness import __main__ as cli
+        s = session()
+        e = s.engine
+        for box in (None, [110, 30, 180, 250]):
+            args = SimpleNamespace(photo=s.photos['photo1'].path, box=box, posture='standing',
+                                   view='front', facing='camera', all=False, why=False, output=None)
+            with patch.object(engine, 'Engine', return_value=e), redirect_stdout(io.StringIO()), \
+                    patch.object(e, 'predict', wraps=e.predict) as predict:
+                cli.measure(s.config, args)
+            self.assertEqual(predict.call_count, 2)
+            if box:
+                self.assertEqual(predict.call_args_list[0].args[1], box)
 
     def test_cut_off_legs_widen_the_box(self):
         r = FakeEngine(config()).predict(None, [110, 30, 180, 250])

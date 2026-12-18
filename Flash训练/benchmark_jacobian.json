@@ -1,0 +1,273 @@
+{
+  "cpu": {
+    "device": "cpu",
+    "torch": "2.9.1+cu128",
+    "threads": 4,
+    "warmup": {
+      "n": 5,
+      "jacobian_equal": true,
+      "width_diffs": 0,
+      "max_abs_width_diff": 0.0,
+      "original": {
+        "total": {
+          "median_ms": 1741.659,
+          "p95_ms": 1996.734
+        }
+      },
+      "optimized": {
+        "total": {
+          "median_ms": 1376.446,
+          "p95_ms": 1883.563
+        }
+      }
+    },
+    "paired": {
+      "n": 50,
+      "jacobian_equal": true,
+      "width_diffs": 0,
+      "max_abs_width_diff": 0.0,
+      "original": {
+        "total": {
+          "median_ms": 1785.782,
+          "p95_ms": 2234.748
+        }
+      },
+      "optimized": {
+        "total": {
+          "median_ms": 1306.635,
+          "p95_ms": 1589.054
+        }
+      }
+    },
+    "profile": {
+      "n": 10,
+      "jacobian_equal": true,
+      "width_diffs": 0,
+      "max_abs_width_diff": 0.0,
+      "original": {
+        "transform": {
+          "median_ms": 4.047,
+          "p95_ms": 4.704
+        },
+        "infer": {
+          "median_ms": 1429.202,
+          "p95_ms": 1833.365
+        },
+        "head_outputs": {
+          "median_ms": 1.178,
+          "p95_ms": 1.442
+        },
+        "apply_calibration": {
+          "median_ms": 1.902,
+          "p95_ms": 2.465
+        },
+        "raw_halfwidth": {
+          "median_ms": 36.063,
+          "p95_ms": 45.585
+        },
+        "jacobian": {
+          "median_ms": 620.935,
+          "p95_ms": 946.989
+        },
+        "predict_raw": {
+          "median_ms": 6.541,
+          "p95_ms": 10.052
+        },
+        "total": {
+          "median_ms": 2272.29,
+          "p95_ms": 2720.624
+        }
+      },
+      "optimized": {
+        "transform": {
+          "median_ms": 3.862,
+          "p95_ms": 4.846
+        },
+        "infer": {
+          "median_ms": 1445.781,
+          "p95_ms": 1825.493
+        },
+        "head_outputs": {
+          "median_ms": 0.941,
+          "p95_ms": 1.218
+        },
+        "apply_calibration": {
+          "median_ms": 1.71,
+          "p95_ms": 2.476
+        },
+        "raw_halfwidth": {
+          "median_ms": 32.749,
+          "p95_ms": 41.521
+        },
+        "jacobian": {
+          "median_ms": 58.268,
+          "p95_ms": 67.185
+        },
+        "predict_raw": {
+          "median_ms": 7.714,
+          "p95_ms": 10.191
+        },
+        "total": {
+          "median_ms": 1576.396,
+          "p95_ms": 1981.809
+        }
+      }
+    }
+  },
+  "cuda": {
+    "device": "cuda",
+    "torch": "2.9.1+cu128",
+    "threads": 4,
+    "warmup": {
+      "n": 5,
+      "jacobian_equal": true,
+      "width_diffs": 1,
+      "max_abs_width_diff": 2.052212277892096e-07,
+      "original": {
+        "total": {
+          "median_ms": 632.408,
+          "p95_ms": 1306.439
+        }
+      },
+      "optimized": {
+        "total": {
+          "median_ms": 131.575,
+          "p95_ms": 878.647
+        }
+      }
+    },
+    "paired": {
+      "n": 50,
+      "jacobian_equal": true,
+      "width_diffs": 14,
+      "max_abs_width_diff": 3.499255489103348e-05,
+      "original": {
+        "total": {
+          "median_ms": 512.778,
+          "p95_ms": 595.741
+        }
+      },
+      "optimized": {
+        "total": {
+          "median_ms": 126.217,
+          "p95_ms": 154.937
+        }
+      }
+    },
+    "profile": {
+      "n": 10,
+      "jacobian_equal": true,
+      "width_diffs": 1,
+      "max_abs_width_diff": 1.1117780829295043e-06,
+      "original": {
+        "transform": {
+          "median_ms": 3.645,
+          "p95_ms": 4.61
+        },
+        "infer": {
+          "median_ms": 41.191,
+          "p95_ms": 51.935
+        },
+        "head_outputs": {
+          "median_ms": 1.379,
+          "p95_ms": 1.81
+        },
+        "apply_calibration": {
+          "median_ms": 1.387,
+          "p95_ms": 1.895
+        },
+        "raw_halfwidth": {
+          "median_ms": 26.906,
+          "p95_ms": 33.71
+        },
+        "jacobian": {
+          "median_ms": 450.929,
+          "p95_ms": 617.745
+        },
+        "predict_raw": {
+          "median_ms": 6.916,
+          "p95_ms": 11.591
+        },
+        "total": {
+          "median_ms": 564.055,
+          "p95_ms": 750.138
+        }
+      },
+      "optimized": {
+        "transform": {
+          "median_ms": 3.85,
+          "p95_ms": 4.381
+        },
+        "infer": {
+          "median_ms": 32.971,
+          "p95_ms": 58.939
+        },
+        "head_outputs": {
+          "median_ms": 1.333,
+          "p95_ms": 1.903
+        },
+        "apply_calibration": {
+          "median_ms": 1.324,
+          "p95_ms": 2.314
+        },
+        "raw_halfwidth": {
+          "median_ms": 22.871,
+          "p95_ms": 35.052
+        },
+        "jacobian": {
+          "median_ms": 39.375,
+          "p95_ms": 65.297
+        },
+        "predict_raw": {
+          "median_ms": 7.915,
+          "p95_ms": 11.306
+        },
+        "total": {
+          "median_ms": 130.968,
+          "p95_ms": 210.491
+        }
+      }
+    }
+  },
+  "repeat": {
+    "device": "cuda",
+    "torch": "2.9.1+cu128",
+    "threads": 4,
+    "warmup": {
+      "n": 5,
+      "jacobian_equal": true,
+      "width_diffs": 1,
+      "max_abs_width_diff": 2.052212277892096e-07,
+      "optimized_a": {
+        "total": {
+          "median_ms": 208.09,
+          "p95_ms": 2184.175
+        }
+      },
+      "optimized_b": {
+        "total": {
+          "median_ms": 195.076,
+          "p95_ms": 206.024
+        }
+      }
+    },
+    "paired": {
+      "n": 50,
+      "jacobian_equal": true,
+      "width_diffs": 16,
+      "max_abs_width_diff": 3.499255489103348e-05,
+      "optimized_a": {
+        "total": {
+          "median_ms": 219.931,
+          "p95_ms": 293.179
+        }
+      },
+      "optimized_b": {
+        "total": {
+          "median_ms": 223.832,
+          "p95_ms": 270.35
+        }
+      }
+    }
+  }
+}

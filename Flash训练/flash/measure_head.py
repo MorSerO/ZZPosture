@@ -56,10 +56,20 @@ def units(config):
 
 def jacobian(xy):
     """d measure / d point, (N, pairs, 2), per pixel."""
-    x = torch.as_tensor(np.asarray(xy, np.float64)).requires_grad_(True); v = posture.compute(x); out = []
-    for k in range(N_MEASURES):
-        g, = torch.autograd.grad(v[:, k].sum(), x, retain_graph=k + 1 < N_MEASURES)
-        out.append(torch.nan_to_num(g[:, PAIR_POINT[PAIR_MEASURE == k]], nan=0.0, posinf=0.0, neginf=0.0))
+    x = torch.as_tensor(np.asarray(xy, np.float64)).requires_grad_(True)
+    # Differentiating one column of a stack traverses every measure each time.
+    # Keep their graphs separate so each backward visits only its own points.
+    values = [posture._value(x, m).sum() for m in posture._R]
+    # Preserve the original stacked backward at singularities (e.g. atan2(0,0)).
+    # Even a zero upstream gradient can give NaN on a shared coordinate.
+    zero, = torch.autograd.grad(torch.stack(values), x, x.new_zeros(len(values)), retain_graph=True)
+    invalid = ~torch.isfinite(zero)
+    out = []
+    for k, value in enumerate(values):
+        g, = torch.autograd.grad(value, x)
+        ids = PAIR_POINT[PAIR_MEASURE == k]
+        part = g[:, ids].masked_fill(invalid[:, ids], 0.0)
+        out.append(torch.nan_to_num(part, nan=0.0, posinf=0.0, neginf=0.0))
     return torch.cat(out, 1)
 
 

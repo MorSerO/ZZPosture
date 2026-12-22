@@ -7,7 +7,7 @@ import base64
 import html
 import re
 
-from . import advice, checkup, knowledge, measures
+from . import advice, checkup, fusion, knowledge, measures
 
 PLACEHOLDER = re.compile(r'\{(photo\d+)\.([a-z_]+)\}')
 NUMBER = re.compile(r'(?:[0-9０-９]+(?:[.．][0-9０-９]+)?|[一二三四五六七八九十]+(?:点[一二三四五六七八九十零]+)?)\s*(?:°|度(?!过|假)|%|％|厘米|公分|毫米|cm\b|mm\b|像素|px\b|倍)|百分之')
@@ -57,6 +57,35 @@ def lookup_measure(session, ref):
     return photo.measured.get(name) if photo else None
 
 
+# Limit text checks to the disputed item; an unrelated clear finding can still be explained.
+CLAIM_PATTERNS = {
+    'shoulders': r'高低肩|[左右双两]肩.{0,5}(高|低|平|齐)|肩膀?.{0,5}(一样高|不平|偏高|偏低)',
+    'hips': r'[左右双两]胯.{0,5}(高|低|平|齐)|[髋胯].{0,4}(一样高|不平|偏高|偏低)',
+    'head_tilt': r'头.{0,5}(左右歪|左歪|右歪|歪向|是正的)|歪头',
+    'trunk_lean': r'(上身|躯干).{0,6}(左斜|右斜|左倾|右倾|竖直)',
+    'head_forward': r'头.{0,5}(前伸|前探|后仰)',
+}
+
+
+def _unsupported_claims(rows, text, where):
+    problems = []
+    for row in rows:
+        if row['state'] not in ('conflict', 'uncertain', 'lost', 'possible'):
+            continue
+        pattern = CLAIM_PATTERNS.get(row['item'])
+        for clause in re.split(r'[，,。；;！!？?\n]', text):
+            if re.search('无法|说不准|不确定|待复核|冲突|分辨不出|不判断', clause):
+                continue
+            if row['state']=='possible' and re.search('可能|疑似', clause):
+                continue
+            claim = pattern and re.search(pattern, clause)
+            side_tip = row['state']=='conflict' and re.search(r'(多拉|加强|重点练|多练).{0,6}[左右]', clause)
+            if claim or side_tip:
+                problems.append(f"{where}：{row['name']}缺少一致证据，不能写成明确结论或单侧练习")
+                break
+    return problems
+
+
 def check_text(session, text, where, evidence=False):
     problems = []
     for key, name in PLACEHOLDER.findall(text):
@@ -65,6 +94,12 @@ def check_text(session, text, where, evidence=False):
             problems.append(f'{where}：{{{key}.{name}}} 没有测过')
         elif m['status'] not in USABLE:
             problems.append(f"{where}：{{{key}.{name}}} 的状态是“{m['status_text']}”，不能引用数值")
+    issues = checkup.found(session)
+    unavailable = fusion.blocked_refs(session, issues)
+    if any(f'{key}.{name}' in unavailable for key, name in PLACEHOLDER.findall(text)):
+        problems.append(f'{where}：该指标待复核，不能引用为确定依据')
+    if not evidence or where.startswith(('training', 'advice', 'observations')):
+        problems.extend(_unsupported_claims(issues, text, where))
     plain = PLACEHOLDER.sub('', text); photos = [p for p in session.photos.values() if p.scene]
     if re.search(r'\{[^}]*\}', plain):
         problems.append(f'{where}：有写错的占位符，格式是 {{photo1.shoulder_line}}')
@@ -119,7 +154,10 @@ def check(session, report):
     problems += check_text(session, report['summary'], 'summary'); hit = ABOUT_PHOTO.search(report['summary'])
     if hit and len(skipped) < len(session.photos):
         problems.append(f'summary：这里只说体态和最值得改的地方，不要谈照片和测量的问题（“{hit.group()}”）')
+    blocked = fusion.blocked_refs(session, checkup.found(session, skipped))
     for i, f in enumerate(report['findings']):
+        if f['measure'] in blocked or f['measure'].partition('.')[0] in skipped:
+            problems.append(f"{f['measure']} 缺乏一致证据，不能作为确定发现")
         where = f"findings[{i}]（{f['measure']}）"; m = lookup_measure(session, f['measure']); problems += check_text(session, f['text'], where)
         if m is None:
             problems.append(f'{where}：这个指标没有测过'); continue
@@ -233,6 +271,10 @@ def _checkup(session, report, skipped):
     for c in rest:
         if c['state'] == 'lost':
             lost.setdefault(c['says'], []).append(c['name'])
+        elif c['state'] in ('possible', 'uncertain', 'conflict', 'separate'):
+            L.append(f"- **{c['name']}**：{c['says']}。")
+        if c.get('support'):
+            L.append(f"  - {c['name']} · {c['support']}（{'、'.join(r.split('.')[0] for r in c['refs'])}）")
     if mild:
         L.append('- **还有轻微的：**' + '；'.join(f"{c['says']}（{checkup.SURE[c['sure']]}）" for c in mild) + '。先练上面几项，复查时再看这些。')
     if fine:
@@ -285,7 +327,8 @@ def markdown(session, report, by='LLM'):
         L.append(f'- **{key}**（{p.path.name}）：' + (f'没有分析。{skipped[key]}' if key in skipped else scene_line(p)))
     if done:
         L += ['', '## 从头到脚', ''] + _checkup(session, report, skipped)
-    covered = {f"{c['photo']}.{c['measure']}" for c in checkup.found(session, skipped)}; other = [f for f in report['findings'] if f['measure'] not in covered]; L += ['', '## 其他发现' if done else '## 你的体态', '']; start = len(L)
+    covered = {ref for c in checkup.found(session, skipped)
+               for ref in c.get('refs', [f"{c['photo']}.{c['measure']}"])}; other = [f for f in report['findings'] if f['measure'] not in covered]; L += ['', '## 其他发现' if done else '## 你的体态', '']; start = len(L)
     for f in sorted(other, key=lambda f: rank[lookup_measure(session, f['measure'])['status']]):
         L.append(_finding(session, f['measure'], f['text']))
     for o in report['observations']:
@@ -315,9 +358,19 @@ def markdown(session, report, by='LLM'):
     if notes:
         L += ['', '## 这张照片量不了什么', ''] + notes
     L += ['', '## 全部测量', '', '| 照片 | 指标 | 数值 | 判断 |', '|---|---|---|---|']
+    combined = {ref: c for c in checkup.found(session, skipped) for ref in c.get('refs', [])}
+    held = {f'{k}.{c["measure"]}' for k,p in session.photos.items() for c in p.checkup or []
+            if c['state'] in ('uncertain','possible','lost')}
     for key, p in session.photos.items():
+        if key in skipped:
+            continue
         for m in p.measured.values():
-            L.append(f"| {key} | {m['name']} | {_value(m)} | {m.get('reason') or _verdict(session, key + '.' + m['measure'], m)} |")
+            match = combined.get(key + '.' + m['measure'])
+            if match and match['state'] == 'conflict':
+                L.append(f"| {key} | {m['name']} | {m.get('text', '—')} | 多视角冲突，暂不判断 |")
+                continue
+            reading = m.get('text', '—') if key + '.' + m['measure'] in held else _value(m)
+            L.append(f"| {key} | {m['name']} | {reading} | {m.get('reason') or _verdict(session, key + '.' + m['measure'], m)} |")
     return '\n'.join(L + ['', '## 怎样理解这些结果', '', DISCLAIMER, ''])
 
 

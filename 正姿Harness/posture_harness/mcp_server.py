@@ -19,7 +19,7 @@ EXTRA = [
     {'name': 'start_analysis', 'description': '开始一次新的分析，返回工作说明和照片编号。之后的工具都针对这次分析。先调用它。',
      'schema': {'type': 'object', 'additionalProperties': False, 'required': ['files'], 'properties': {
          'files': {'type': 'array', 'items': {'type': 'string'}, 'minItems': 1, 'maxItems': 8, 'description': 'list_photos 返回的文件名'},
-         'same_person': {'type': 'boolean', 'description': '用户是否明确说过这些照片是同一个人'},
+         'same_person': {'type': 'boolean', 'description': '用户是否明确确认同一人同次拍摄'},
          'question': {'type': 'string', 'description': '用户想知道什么，用原话'}}}},
 ]
 
@@ -41,6 +41,8 @@ class PostureServer:
                 files = arguments.get('files') or []; missing = [f for f in files if f not in self.photos()]   # 只接受列表里的文件，不能读文件夹以外的内容
                 if missing:
                     raise ToolError(f"照片文件夹里没有：{', '.join(map(str, missing))}")
+                if len(files) > 1 and arguments.get('same_person') is not True:
+                    raise ToolError('多张照片请确认同一人同次拍摄，否则逐张调用 start_analysis')
                 self.session = Session(self.config, self.engine, [self.folder / f for f in files], arguments.get('same_person', False), str(arguments.get('question', '')))
                 return {'instructions': knowledge.text('system_prompt.md'), 'photos': {k: p.path.name for k, p in self.session.photos.items()},
                         'same_person': self.session.same_person, 'question': self.session.question}, [], False

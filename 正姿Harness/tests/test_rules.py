@@ -271,7 +271,7 @@ class Checkup(unittest.TestCase):
         return next(c for c in s.photos['photo1'].checkup if c['item'] == key)
 
     def test_low_shoulder_becomes_a_finding_with_training(self):
-        s, d = self.check(LOWER_LEFT); self.assertEqual(self.item(s, 'head_shift')['state'], 'ok')   # 高低肩不能算成头偏
+        s, d = self.check(LOWER_LEFT); self.assertEqual(self.item(s, 'head_shift')['state'], 'uncertain')   # 高低肩不能算成头偏
         c = self.item(s, 'shoulders'); self.assertEqual((c['says'], c['amount'], c['sure'], c['side']), ('高低肩，左肩低、右肩高', 3, 'sure', '左'))
         self.assertEqual(d['results'][0]['item'], '两肩平不平'); self.assertIn('photo1.shoulder_line', d['must_mention']); self.assertIn('standing_row', d['suggested_training'])
         out = self.submit(s); self.assertTrue(out['accepted'], out); text = out['report_markdown']
@@ -281,7 +281,14 @@ class Checkup(unittest.TestCase):
 
     def test_straight_person_gets_base_training(self):
         s, d = self.check(); self.assertNotIn('off', {c['state'] for c in s.photos['photo1'].checkup}); text = self.submit(s)['report_markdown']
-        self.assertIn('没有比较明显的歪斜', text); self.assertIn('两肩一样高', text); self.assertIn('靠墙站', text)
+        # 旧夹具的肩线为 0±3°，范围跨过 1.5° 分界，不能断言两肩一样高。
+        self.assertIn('部分项目待复核', text)
+        self.assertNotIn('两肩一样高', text)
+        self.assertIn('靠墙站', text)
+        clear = session(halfwidth=0.5)
+        prepare(clear)
+        do(clear, 'check_posture', photo='photo1')
+        self.assertIn('两肩一样高', self.submit(clear)['report_markdown'])
 
     def test_directions_are_the_persons_own(self):
         right = {'C5': (230, 130), 'C6': (130, 130)}   # 肩整体移向画面左边，正面照里是本人右侧

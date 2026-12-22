@@ -16,7 +16,7 @@ from pathlib import Path
 
 from .. import __version__, config as settings, consent, images, knowledge, measures, providers, session as session_module
 from ..agent import Agent
-from ..checkup import AMOUNT, SURE, run as run_checkup
+from ..checkup import AMOUNT, SURE, found, run as run_checkup
 from ..engine import Engine, geometry_hint, open_photo, photo_quality, widen_box
 from ..session import Photo, Session, ToolError
 
@@ -197,7 +197,18 @@ class Desktop:
                    'p': q['probability_within_tolerance'] and round(q['probability_within_tolerance'], 3), 'side': _side(q['id']), 'rejected': q['id'] in p.rejected}
                   for q in p.result['points']]
         shown = [{k: m[k] for k in SHOW if k in m and m[k] not in (None, '', [])} for m in p.measured.values()]
-        checks = [{**c, 'amount_text': AMOUNT.get(c.get('amount')), 'sure_text': SURE.get(c.get('sure'))} for c in p.checkup or [] if c['state'] != 'merged']
+        rows = p.checkup or []
+        session = self.live.get(owner)
+        if session and len(session.photos) > 1:
+            conflicts = {ref: row for row in found(session) if row['state'] == 'conflict' for ref in row['refs']}
+            rows = [conflicts.get(p.key + '.' + row['measure'], row) for row in rows]
+        decisions = {row['measure']: row for row in rows}
+        for m in shown:
+            row = decisions.get(m['measure'])
+            if row and row['state'] in ('uncertain', 'possible', 'lost', 'conflict'):
+                m.update(direction='', verdict=row['says'], status='descriptive')
+        checks = [{**c, 'amount_text': AMOUNT.get(c.get('amount')), 'sure_text': SURE.get(c.get('sure'))}
+                  for c in rows if c['state'] != 'merged']
         return _plain({'owner': owner, 'photo': p.key, 'file': p.path.name, 'size': list(p.image.size), 'ready': True, 'box': p.box, 'points': points,
                        'skeleton': images.SKELETON, 'people': p.people or [], 'quality': p.quality, 'hint': p.hint, 'scene': p.scene, 'about': p.about,
                        'measures': shown, 'checkup': checks, 'rejected': p.rejected})
@@ -223,7 +234,8 @@ class Desktop:
             self.hub.publish('run', run=run, source=self.sources[run], photos={k: p.path.name for k, p in s.photos.items()}, question=s.question)
         self.hub.publish('log', run=run, source=self.sources[run], row=_plain(row))
         if event == 'tool' and row.get('name') in ('inspect_photo', 'set_scene', 'check_posture', 'measure', 'reject_points') and row.get('arguments', {}).get('photo'):
-            self.hub.publish('photo', run=run, photo=row['arguments']['photo'])
+            for key in s.photos:
+                self.hub.publish('photo', run=run, photo=key)
         if event == 'tool' and row.get('name') == 'submit_report' and (row.get('result') or {}).get('accepted'):
             self.hub.publish('report', run=run)
 
@@ -245,6 +257,8 @@ class Desktop:
         consent.require()
         if self.job and self.job.is_alive():
             raise Busy('上一个任务还没结束')
+        if len(names) > 1 and not same_person:
+            raise ToolError('多张照片请确认同一人同次拍摄，或每次只选一张')
         paths = [self.path_of(n) for n in names]; provider = providers.create(self.config, self._key())
         s = Session(self.config, self.engine, paths, same_person, str(question or '')[:500]); run = s.folder.name
         self.sources[run] = 'desktop'; self.live[run] = s

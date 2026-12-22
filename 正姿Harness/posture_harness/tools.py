@@ -107,7 +107,7 @@ def set_scene(session, photo, posture, view, evidence, facing='unclear', not_vis
     if p.about is None:
         raise ToolError(f'请先用 describe_photo 读 {photo}：这个人在做什么、手脚怎么放。先看懂照片，再判断姿势和视角')
     scene = {'posture': posture, 'view': view, 'evidence': evidence, 'facing': facing, 'not_visible': list(not_visible),
-                                                   'mirrored': bool(mirrored), 'camera': camera, 'confounders': list(confounders)}
+                                                   'mirrored': mirrored, 'camera': camera, 'confounders': list(confounders)}
     if view == 'side' and facing not in ('image_left', 'image_right'):
         raise ToolError('侧面照要说明人朝画面哪一边：facing 用 image_left 或 image_right')
     unknown = [c for c in confounders if c not in knowledge.table('causes')]
@@ -141,7 +141,14 @@ def check_posture(session, photo):
         rest = [m for m in measures.plan(p.scene)['primary'] if m not in p.measured]; got = measure(session, photo, rest).data; more = {'other_results': got['results'], 'advice_options': got['advice_options']}
     if not rows:
         return Result({'photo': photo, 'results': [], 'next': '这个视角没有能直接检查的项目，请用 measure 测 set_scene 列出的 primary 指标。'})
-    return Result({'photo': photo, 'results': [checkup.brief(c) for c in sorted(rows, key=lambda c: -c.get('rank', 0)) if c['state'] != 'merged'], **({'notes': notes} if notes else {}),
+    combined = checkup.found(session)
+    conflicts = [c for c in combined if c['state'] == 'conflict']
+    if conflicts:
+        notes.append('同一指标的证据有冲突。核对镜像、视角和遮挡，仍冲突时不判断方向、不安排专项练习。')
+    by_ref = {ref: c for c in conflicts for ref in c['refs']}
+    rows = [by_ref.get(photo + '.' + c['measure'], c) for c in rows]
+    return Result({'photo': photo, 'cross_view': [checkup.brief(c) | {'refs': c['refs']} for c in combined if 'refs' in c],
+                   'results': [checkup.brief(c) for c in sorted(rows, key=lambda c: -c.get('rank', 0)) if c['state'] != 'merged'], **({'notes': notes} if notes else {}),
                    'look_at_the_photo': [{'item': k, 'ask': v['ask']} for k, v in checkup.to_look(p.scene).items()], 'must_mention': report.must_mention(session),
                    'exercises': [{'exercise': e, 'name': table[e]['name'], 'works': table[e]['works'], 'for': why} for e, why in checkup.choices(session).items()], 'suggested_training': checkup.suggest(session), **more,
                    'next': 'results 已按该管的程度排好。对着照片回答 look_at_the_photo 的每一条，再从 exercises 里安排 3 到 5 个练习，然后 submit_report。' + ('advice 从 advice_options 里选。' if more else '') + '点明显标错时才用 diagnose 或 view_region。'})
@@ -196,6 +203,8 @@ def reject_points(session, photo, points, reason):
     for name in p.measured:
         if {pid for _, pid in measures.points_of(session.engine.posture, name)} & set(points):
             p.measured[name] = measures.evaluate(name, p.scene, p.result, p.image.size, session.engine.posture); changed.append(name)
+    if p.checkup is not None:
+        checkup.run(p, p.image.size, session.engine.posture)
     return Result({'photo': photo, 'rejected': p.rejected, 'no_longer_usable': changed, 'next': '这些指标请写进 uncertain。'})
 
 
@@ -247,7 +256,7 @@ TOOLS = [
               'evidence': {'type': 'string', 'minLength': 6, 'description': '你凭照片里的什么这样判断'},
               'facing': {'type': 'string', 'enum': ['image_left', 'image_right', 'camera', 'away', 'unclear'], 'description': '脸和胸口朝哪边；侧面照必填 image_left 或 image_right'},
               'not_visible': {'type': 'array', 'items': {'type': 'string', 'enum': _PARTS}, 'description': '画面里完全看不见的部位（在画面外，或被完全挡住）。只有一侧看不见时写 left_ankle 这样的一侧。只是衣服宽松不要写在这里'},
-              'mirrored': {'type': 'boolean', 'description': '是否为镜像照片，例如对着镜子拍、文字左右相反'},
+              'mirrored': {'type': ['boolean', 'null'], 'description': '无法确认请传 null。是否为镜像照片，例如对着镜子拍、文字左右相反'},
               'camera': {'type': 'string', 'enum': ['level', 'tilted', 'unknown'], 'description': '画面里本该竖直或水平的东西（门框、墙角、地平线）是否正；没有参照就写 unknown'},
               'confounders': {'type': 'array', 'items': {'type': 'string', 'enum': _CAUSES}, 'description': '已经看到的干扰；列表里没有的写进 evidence'}}, ['photo', 'posture', 'view', 'evidence'])),
     ('check_posture', check_posture, '从头到脚检查体态：头颈、五官、肩、躯干、腰胯、腿膝。返回哪里歪、往哪边、多明显、可以练什么。站立照必用；坐着和走路的照片会查其中能查的部分。', _schema({'photo': PHOTO}, ['photo'])),

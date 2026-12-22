@@ -23,6 +23,7 @@
       <header class="bar">
         <div class="strip" id="strip"></div>
         <div class="bar-actions">
+          <button class="ghost" id="btn-capture">拍摄指导</button>
           <label class="upload">＋ 添加照片<input id="file-input" type="file" accept="image/*" multiple hidden></label>
         </div>
       </header>
@@ -146,6 +147,9 @@
   </main>
 </div>
 
+<dialog id="camera-dialog" aria-label="实时拍摄指导">
+  <iframe id="camera-page" title="实时拍摄指导" allow="camera 'self'; accelerometer 'self'; gyroscope 'self'"></iframe>
+</dialog>
 <!-- 用户协议 -->
 <div class="modal hidden" id="terms-modal">
   <div class="sheet">

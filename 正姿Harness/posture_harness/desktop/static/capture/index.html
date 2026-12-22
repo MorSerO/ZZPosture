@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <title>正姿 · 拍摄</title>
+  <link rel="stylesheet" href="capture.css">
+</head>
+<body>
+<main>
+  <header><strong>正姿 <span> / 拍摄</span></strong><button id="close" hidden>返回分析</button></header>
+  <div class="layout">
+    <section class="frame" aria-label="取景区">
+      <div id="viewport">
+        <video playsinline muted id="video" hidden></video>
+        <div id="grid" hidden><div id="box" hidden></div></div>
+        <canvas id="still" hidden></canvas>
+      </div>
+      <div id="empty">选择拍摄角度，打开相机<br>或从本机选择一张单人全身照</div>
+      <div class="banner"><div id="guide" role="status">请留出头顶和脚下的空间</div><progress id="progress" value="0" max="1"></progress></div>
+    </section>
+    <section class="controls">
+      <div id="before">
+        <fieldset><legend>拍摄角度</legend>
+          <label><input type="radio" name="view" value="front" checked>正面</label>
+          <label><input type="radio" name="view" value="side">侧面</label>
+          <label><input type="radio" name="view" value="back">背面</label>
+        </fieldset>
+        <p id="pose"></p>
+        <div class="row"><button class="primary" id="start">打开相机</button><button id="switch" hidden>切换镜头</button>
+        <label class="button">选择照片<input type="file" id="file" accept="image/*" hidden></label></div>
+        <div id="live" hidden>
+          <p id="level">请对齐网格与竖直参照物</p>
+          <label id="manual"><input type="checkbox" id="level-ok">我已对齐网格与竖直参照物</label>
+          <label><input type="checkbox" id="auto" checked>稳定后自动选取清晰帧</label>
+          <div class="row"><button id="snap" class="primary" disabled>手动拍照</button><button id="stop">停止取景</button></div>
+        </div>
+      </div>
+      <div id="after" hidden>
+        <div class="row"><button id="again">重新选择</button><a id="save" class="button" download="posture.jpg">保存照片</a></div>
+        <button id="use" class="primary" hidden>确认并加入分析</button>
+        <h2>端侧定位</h2>
+        <label><input type="checkbox" id="flip" checked>翻转复测（两次推理）</label>
+        <button id="locate">在本机运行 Flash</button>
+        <a id="download" hidden class="button" download="posture-69.json">保存测量 JSON</a>
+        <p id="result" role="status"></p>
+      </div>
+      <p id="info" role="status"></p>
+      <p class="foot">预览帧只在当前设备处理。请自然站立，保留原本的肩部和头部姿势。取景提示用于检查拍摄条件。</p>
+    </section>
+  </div>
+</main>
+<script type="module" src="capture.mjs"></script>
+</body>
+</html>

@@ -8,4 +8,7 @@ models/
 
 # 桌面端：Electron 依赖、Edge 后备模式的浏览器资料
 desktop_app/node_modules/
+edge/node_modules/
+posture_harness/desktop/static/capture/vendor/
+posture_harness/desktop/static/capture/vendor.previous/
 .edge-profile/

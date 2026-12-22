@@ -112,6 +112,33 @@ for (const zone of [$('#stage'), $('#strip')]) {
   zone.addEventListener('drop', e => { e.preventDefault(); $('#stage').classList.remove('drop'); uploadFiles([...e.dataTransfer.files]); });
 }
 
+/* ---------------- 本机拍摄 ---------------- */
+const captureDialog = $('#camera-dialog');
+const capturePage = $('#camera-page');
+$('#btn-capture').onclick = () => {
+  capturePage.src = '/static/capture/index.html?desktop';
+  captureDialog.showModal();
+};
+captureDialog.onclose = () => { capturePage.src = 'about:blank'; };
+window.addEventListener('message', async event => {
+  if (!captureDialog.open || event.origin !== location.origin || event.source !== capturePage.contentWindow) return;
+  const data = event.data;
+  if (data?.type === 'capture-close') { captureDialog.close(); return; }
+  if (data?.type !== 'capture-use' || !(data.blob instanceof Blob) || data.blob.type !== 'image/png') return;
+  try {
+    const uploaded = await api('/api/photos', {method:'POST', raw:data.blob, headers:{'X-Filename':'capture.png'}});
+    if (state.selected.length >= 8 && !state.selected.includes(uploaded.file)) {
+      toast('已保存到照片库。当前已选满 8 张，请手动切换。');
+    } else {
+      toast('已加入本机照片库，可以继续拍摄或选择分析。');
+    }
+    await loadPhotos([uploaded.file]);
+    if (captureDialog.open) captureDialog.close();
+  } catch (error) {
+    capturePage.contentWindow.postMessage({type:'capture-error', message:error.message}, location.origin);
+  }
+});
+
 /* ---------------- 只测量 ---------------- */
 $('#btn-measure').addEventListener('click', async () => {
   state.measuring = true; syncButtons(); state.run = null; resetTimeline('只测量：没有用 LLM。左侧是模型的点、误差圈和程序的体态检查。'); clearReport();

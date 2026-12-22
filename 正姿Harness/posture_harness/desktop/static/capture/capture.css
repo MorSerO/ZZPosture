@@ -1,0 +1,49 @@
+:root { color-scheme: dark; font: 15px/1.55 "Segoe UI","Microsoft YaHei UI",sans-serif;
+  --accent:#3dd6b5; --line:#303844; color:#e7e9ee; background:#0d0f13; }
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body { margin:0 }
+main { max-width:1200px; margin:auto; padding:16px clamp(12px,3vw,34px) 28px }
+header,.row { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+header { justify-content:space-between; margin-bottom:14px; min-height:42px; font-size:18px }
+span,.foot { color:#a4afbe; font-weight:400 }
+.layout { display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:18px }
+.frame,.controls { border:1px solid var(--line); border-radius:16px; background:#14171d }
+.frame { position:relative; display:grid; place-items:center; min-height:420px; height:calc(100dvh - 108px); overflow:hidden; background:#080a0d }
+#viewport { position:relative; width:fit-content; min-width:0; max-width:100%; line-height:0 }
+video,canvas { display:block; max-width:100%; max-height:max(420px,calc(100dvh - 110px)); width:auto; height:auto }
+#grid,#box { position:absolute; inset:0; pointer-events:none }
+#grid { background:linear-gradient(to right,transparent 49.85%,#ffffff65 50%,transparent 50.15%),
+  linear-gradient(#ffffff42 1px,transparent 1px),linear-gradient(90deg,#ffffff42 1px,transparent 1px);
+  background-size:100% 100%,100% 33.333%,33.333% 100% }
+#box { border:2px solid var(--accent); border-radius:12px }
+#empty { position:absolute; color:#b0b8c7; text-align:center }
+.banner { position:absolute; top:12px; padding:9px 18px; max-width:94%; text-align:center;
+  background:#090d14db; border-radius:12px; pointer-events:none }
+progress { display:block; width:100%; height:4px; margin-top:6px; accent-color:var(--accent) }
+.controls { align-self:start; padding:18px }
+h2,legend { font-size:16px; font-weight:600 }
+fieldset { margin:0; border:0; padding:0; display:flex; gap:16px }
+legend { padding:0; margin-bottom:6px }
+label { cursor:pointer; display:flex; gap:5px; align-items:center; min-height:38px }
+input { accent-color:var(--accent) }
+button,.button { cursor:pointer; display:inline-flex; align-items:center; justify-content:center; text-decoration:none;
+ color:inherit; font:inherit; font-size:14px; background:#1c212b; border:1px solid #394252; padding:9px 14px; border-radius:10px; min-height:42px }
+button:disabled { opacity:.45; cursor:default }
+button:hover:not(:disabled),.button:hover { border-color:var(--accent) }
+.primary { background:var(--accent); border-color:transparent; color:#05251e; font-weight:600 }
+#use { width:100%; margin-top:12px }
+#live .row,#locate,#download { margin-top:12px }
+#info,#level { color:#edc68d; overflow-wrap:anywhere }
+#result { white-space:pre-line }
+.foot { font-size:13px; border-top:1px solid var(--line); padding-top:14px; margin-bottom:0 }
+@media(max-width:760px) {
+  main { padding-top:8px }
+  header { margin-bottom:6px }
+  .layout { grid-template-columns:1fr; gap:10px }
+  .frame { min-height:240px; height:49dvh }
+  video,canvas { max-height:49dvh }
+  .controls { padding:12px }
+  p { margin:8px 0 }
+  .banner { top:6px; font-size:14px }
+}

@@ -1,3 +1,8 @@
+#camera-dialog { width:min(1180px,96vw); max-width:96vw; height:94dvh; max-height:94dvh;
+  padding:0; border:1px solid var(--line-2); border-radius:16px; background:var(--bg); overflow:hidden }
+#camera-dialog::backdrop { background:#000b }
+#camera-page { display:block; width:100%; height:100%; border:0 }
+.bar-actions { display:flex; gap:8px; align-items:center }
 :root {
   --bg: #0d0f13; --panel: #14171d; --panel-2: #1a1e26; --line: #242a35; --line-2: #2f3744;
   --text: #e7e9ee; --muted: #8a92a0; --dim: #5d6573;

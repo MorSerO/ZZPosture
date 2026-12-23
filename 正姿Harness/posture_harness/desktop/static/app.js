@@ -158,6 +158,10 @@ $('#btn-measure').addEventListener('click', async () => {
 $('#btn-analyse').addEventListener('click', () => startAnalyse());
 async function startAnalyse() {
   const s = state.status || {};
+  if (state.selected.length > 1 && !$('#same-person').checked) {
+    toast('请仅选择一张照片，或确认是同一人同次拍摄。', true);
+    return;
+  }
   if (!s.consent) { state.pendingAnalyse = true; openTerms(); return; }
   if (s.needs_key && !s.has_key && !s.env_key) { toast('还没有 API 密钥：请在“设置”里输入', true); show('settings'); return; }
   state.busy = true; syncButtons();
@@ -267,9 +271,10 @@ function renderResults(view) {
   const q = view.quality?.notes?.length ? `<div class="check"><span class="part">画质</span><div class="says">${esc(view.quality.notes.join('；'))}</div><span></span></div>` : '';
   if (view.checkup?.length) {
     box.insertAdjacentHTML('beforeend', `<div class="group-title">从头到脚</div>${q}`);
-    const order = { off: 0, ok: 1, lost: 2 };
+    const order = { off: 0, conflict: 1, possible: 2, uncertain: 3, ok: 4, lost: 5 };
+    const statusLabel = { conflict: '视角冲突', possible: '疑似', uncertain: '证据不足', lost: '无法测量' };
     for (const c of [...view.checkup].sort((a, b) => order[a.state] - order[b.state] || (b.rank || 0) - (a.rank || 0))) {
-      const pill = c.state === 'off' ? `<span class="pill off">${esc(c.amount_text || '')}${c.sure_text ? ' · ' + esc(c.sure_text) : ''}</span>` : c.state === 'ok' ? '<span class="pill ok">正常</span>' : '<span class="pill lost">说不准</span>';
+      const pill = c.state === 'off' ? `<span class="pill off">${esc(c.amount_text || '')}${c.sure_text ? ' · ' + esc(c.sure_text) : ''}</span>` : c.state === 'ok' ? '<span class="pill ok">正常</span>' : `<span class="pill lost">${esc(statusLabel[c.state] || '待复核')}</span>`;
       box.insertAdjacentHTML('beforeend', `<div class="check"><span class="part">${esc(c.part)}</span><div><div class="says">${esc(c.name)}：${esc(c.says)}${c.value ? ' <span class="muted">' + esc(c.value) + '</span>' : ''}</div>${c.fix ? `<div class="fix">${esc(c.fix)}</div>` : ''}</div>${pill}</div>`);
     }
   } else if (q) box.insertAdjacentHTML('beforeend', `<div class="group-title">画质</div>${q}`);

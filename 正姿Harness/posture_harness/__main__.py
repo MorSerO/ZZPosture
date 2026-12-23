@@ -74,7 +74,7 @@ def run(cfg, args):
         raise SystemExit('找不到照片：' + '、'.join(missing or args.photos))
     key = providers.needs_key(cfg) and providers.api_key(cfg['llm']); llm = cfg['llm']; engine = Engine(cfg)
     print(f"原图将发给 {llm['base_url'] or 'Anthropic 官方接口'} 的 {llm['model']}。")
-    for group in [[p] for p in photos] if args.separate else [photos]:
+    for group in [[p] for p in photos] if args.separate or not args.same_person else [photos]:
         print('\n=== ' + '、'.join(p.name for p in group))
         session = Session(cfg, engine, group, args.same_person, args.question or ''); agent = Agent(session, providers.create(cfg, key), print)
         print('\n' + agent.analyse()); print(f"报告：{session.folder / 'report.html'}")
@@ -97,7 +97,7 @@ def main(argv=None):
     sub = top.add_subparsers(dest='command', required=True)
     for name, text in (('setup', '下载需要的模型'), ('check', '检查环境'), ('consent', '阅读并同意用户协议'), ('serve', '启动 MCP 服务，供 AI 客户端连接')):
         sub.add_parser(name, help=text)
-    p = sub.add_parser('run', help='用自己的 API 密钥分析照片；可以给照片或文件夹'); p.add_argument('photos', nargs='+'); p.add_argument('--same-person', action='store_true', help='这些照片是同一个人')
+    p = sub.add_parser('run', help='用自己的 API 密钥分析照片；可以给照片或文件夹'); p.add_argument('photos', nargs='+'); p.add_argument('--same-person', action='store_true', help='确认同一人同次拍摄，允许合并判断')
     p.add_argument('--question', help='想知道什么'); p.add_argument('--chat', action='store_true', help='报告之后继续提问')
     p.add_argument('--separate', action='store_true', help='每张照片单独分析、单独出报告')
     p = sub.add_parser('desktop', help='启动桌面端的本机服务（界面、实时过程、MCP 的 HTTP 接入）'); p.add_argument('--port', type=int, default=8765)

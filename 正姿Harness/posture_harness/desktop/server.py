@@ -100,7 +100,7 @@ def create_app(desk: Desktop, token: str, port: int, mcp=True):
         b = await body(request); files = b.get('files') or []
         if not isinstance(files, list) or not 1 <= len(files) <= 8:
             raise ToolError('一次选 1 到 8 张照片')
-        return _json({'run': await asyncio.to_thread(desk.analyse, files, bool(b.get('same_person')), b.get('question') or '')})
+        return _json({'run': await asyncio.to_thread(desk.analyse, files, b.get('same_person') is True, b.get('question') or '')})
 
     async def ask(request):
         b = await body(request); await asyncio.to_thread(desk.ask, b.get('run'), b.get('question'))

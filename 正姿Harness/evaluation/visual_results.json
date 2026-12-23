@@ -1,0 +1,8190 @@
+{
+ "development": {
+  "scores": {
+   "A": {
+    "n": 60,
+    "answered": 40,
+    "coverage": 0.66667,
+    "accuracy_given_answer": 0.55,
+    "wrong_per_case": 0.3,
+    "false_normal": 4,
+    "reversed": 13,
+    "precision": 0.57576,
+    "recall": 0.37255,
+    "f1": 0.45238,
+    "correct": 22,
+    "wrong": 18,
+    "parts": {
+     "shoulders": {
+      "n": 30,
+      "answered": 24,
+      "coverage": 0.8,
+      "accuracy_given_answer": 0.54167,
+      "wrong_per_case": 0.36667,
+      "false_normal": 3,
+      "reversed": 7,
+      "precision": 0.61905,
+      "recall": 0.46429,
+      "f1": 0.53061
+     },
+     "hips": {
+      "n": 30,
+      "answered": 16,
+      "coverage": 0.53333,
+      "accuracy_given_answer": 0.5625,
+      "wrong_per_case": 0.23333,
+      "false_normal": 1,
+      "reversed": 6,
+      "precision": 0.5,
+      "recall": 0.26087,
+      "f1": 0.34286
+     }
+    }
+   },
+   "B": {
+    "n": 60,
+    "answered": 60,
+    "coverage": 1.0,
+    "accuracy_given_answer": 0.48333,
+    "wrong_per_case": 0.51667,
+    "false_normal": 7,
+    "reversed": 17,
+    "precision": 0.52941,
+    "recall": 0.52941,
+    "f1": 0.52941,
+    "correct": 29,
+    "wrong": 31,
+    "parts": {
+     "shoulders": {
+      "n": 30,
+      "answered": 30,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.56667,
+      "wrong_per_case": 0.43333,
+      "false_normal": 3,
+      "reversed": 9,
+      "precision": 0.61538,
+      "recall": 0.57143,
+      "f1": 0.59259
+     },
+     "hips": {
+      "n": 30,
+      "answered": 30,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.4,
+      "wrong_per_case": 0.6,
+      "false_normal": 4,
+      "reversed": 8,
+      "precision": 0.44,
+      "recall": 0.47826,
+      "f1": 0.45833
+     }
+    }
+   },
+   "C": {
+    "n": 60,
+    "answered": 57,
+    "coverage": 0.95,
+    "accuracy_given_answer": 0.64912,
+    "wrong_per_case": 0.33333,
+    "false_normal": 8,
+    "reversed": 6,
+    "precision": 0.73913,
+    "recall": 0.66667,
+    "f1": 0.70103,
+    "correct": 37,
+    "wrong": 20,
+    "parts": {
+     "shoulders": {
+      "n": 30,
+      "answered": 28,
+      "coverage": 0.93333,
+      "accuracy_given_answer": 0.71429,
+      "wrong_per_case": 0.26667,
+      "false_normal": 4,
+      "reversed": 3,
+      "precision": 0.82609,
+      "recall": 0.67857,
+      "f1": 0.7451
+     },
+     "hips": {
+      "n": 30,
+      "answered": 29,
+      "coverage": 0.96667,
+      "accuracy_given_answer": 0.58621,
+      "wrong_per_case": 0.4,
+      "false_normal": 4,
+      "reversed": 3,
+      "precision": 0.65217,
+      "recall": 0.65217,
+      "f1": 0.65217
+     }
+    }
+   },
+   "D": {
+    "n": 60,
+    "answered": 60,
+    "coverage": 1.0,
+    "accuracy_given_answer": 0.66667,
+    "wrong_per_case": 0.33333,
+    "false_normal": 9,
+    "reversed": 9,
+    "precision": 0.75,
+    "recall": 0.64706,
+    "f1": 0.69474,
+    "correct": 40,
+    "wrong": 20,
+    "parts": {
+     "shoulders": {
+      "n": 30,
+      "answered": 30,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.73333,
+      "wrong_per_case": 0.26667,
+      "false_normal": 5,
+      "reversed": 3,
+      "precision": 0.86957,
+      "recall": 0.71429,
+      "f1": 0.78431
+     },
+     "hips": {
+      "n": 30,
+      "answered": 30,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.6,
+      "wrong_per_case": 0.4,
+      "false_normal": 4,
+      "reversed": 6,
+      "precision": 0.61905,
+      "recall": 0.56522,
+      "f1": 0.59091
+     }
+    }
+   },
+   "E": {
+    "n": 60,
+    "answered": 4,
+    "coverage": 0.06667,
+    "accuracy_given_answer": 1.0,
+    "wrong_per_case": 0.0,
+    "false_normal": 0,
+    "reversed": 0,
+    "precision": 1.0,
+    "recall": 0.07843,
+    "f1": 0.14545,
+    "correct": 4,
+    "wrong": 0,
+    "parts": {
+     "shoulders": {
+      "n": 30,
+      "answered": 3,
+      "coverage": 0.1,
+      "accuracy_given_answer": 1.0,
+      "wrong_per_case": 0.0,
+      "false_normal": 0,
+      "reversed": 0,
+      "precision": 1.0,
+      "recall": 0.10714,
+      "f1": 0.19355
+     },
+     "hips": {
+      "n": 30,
+      "answered": 1,
+      "coverage": 0.03333,
+      "accuracy_given_answer": 1.0,
+      "wrong_per_case": 0.0,
+      "false_normal": 0,
+      "reversed": 0,
+      "precision": 1.0,
+      "recall": 0.04348,
+      "f1": 0.08333
+     }
+    }
+   },
+   "F": {
+    "n": 60,
+    "answered": 4,
+    "coverage": 0.06667,
+    "accuracy_given_answer": 1.0,
+    "wrong_per_case": 0.0,
+    "false_normal": 0,
+    "reversed": 0,
+    "precision": 1.0,
+    "recall": 0.07843,
+    "f1": 0.14545,
+    "correct": 4,
+    "wrong": 0,
+    "parts": {
+     "shoulders": {
+      "n": 30,
+      "answered": 3,
+      "coverage": 0.1,
+      "accuracy_given_answer": 1.0,
+      "wrong_per_case": 0.0,
+      "false_normal": 0,
+      "reversed": 0,
+      "precision": 1.0,
+      "recall": 0.10714,
+      "f1": 0.19355
+     },
+     "hips": {
+      "n": 30,
+      "answered": 1,
+      "coverage": 0.03333,
+      "accuracy_given_answer": 1.0,
+      "wrong_per_case": 0.0,
+      "false_normal": 0,
+      "reversed": 0,
+      "precision": 1.0,
+      "recall": 0.04348,
+      "f1": 0.08333
+     }
+    }
+   },
+   "policy": {
+    "n": 60,
+    "answered": 9,
+    "coverage": 0.15,
+    "accuracy_given_answer": 0.88889,
+    "wrong_per_case": 0.01667,
+    "false_normal": 0,
+    "reversed": 1,
+    "precision": 0.88889,
+    "recall": 0.15686,
+    "f1": 0.26667,
+    "correct": 8,
+    "wrong": 1,
+    "parts": {
+     "shoulders": {
+      "n": 30,
+      "answered": 6,
+      "coverage": 0.2,
+      "accuracy_given_answer": 1.0,
+      "wrong_per_case": 0.0,
+      "false_normal": 0,
+      "reversed": 0,
+      "precision": 1.0,
+      "recall": 0.21429,
+      "f1": 0.35294
+     },
+     "hips": {
+      "n": 30,
+      "answered": 3,
+      "coverage": 0.1,
+      "accuracy_given_answer": 0.66667,
+      "wrong_per_case": 0.03333,
+      "false_normal": 0,
+      "reversed": 1,
+      "precision": 0.66667,
+      "recall": 0.08696,
+      "f1": 0.15385
+     }
+    }
+   },
+   "geometry": {
+    "n": 60,
+    "answered": 60,
+    "coverage": 1.0,
+    "accuracy_given_answer": 0.66667,
+    "wrong_per_case": 0.33333,
+    "false_normal": 8,
+    "reversed": 6,
+    "precision": 0.7551,
+    "recall": 0.72549,
+    "f1": 0.74,
+    "correct": 40,
+    "wrong": 20,
+    "parts": {
+     "shoulders": {
+      "n": 30,
+      "answered": 30,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.76667,
+      "wrong_per_case": 0.23333,
+      "false_normal": 4,
+      "reversed": 2,
+      "precision": 0.88,
+      "recall": 0.78571,
+      "f1": 0.83019
+     },
+     "hips": {
+      "n": 30,
+      "answered": 30,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.56667,
+      "wrong_per_case": 0.43333,
+      "false_normal": 4,
+      "reversed": 4,
+      "precision": 0.625,
+      "recall": 0.65217,
+      "f1": 0.6383
+     }
+    }
+   }
+  },
+  "deltas": {
+   "B-A": {
+    "wrong": {
+     "change_pp": 21.67,
+     "ci95_pp": [
+      3.33,
+      40.0
+     ]
+    },
+    "correct": {
+     "change_pp": 11.67,
+     "ci95_pp": [
+      -8.33,
+      31.67
+     ]
+    },
+    "coverage": {
+     "change_pp": 33.33,
+     "ci95_pp": [
+      20.0,
+      48.33
+     ]
+    }
+   },
+   "C-B": {
+    "wrong": {
+     "change_pp": -18.33,
+     "ci95_pp": [
+      -33.33,
+      -5.0
+     ]
+    },
+    "correct": {
+     "change_pp": 13.33,
+     "ci95_pp": [
+      0.0,
+      30.0
+     ]
+    },
+    "coverage": {
+     "change_pp": -5.0,
+     "ci95_pp": [
+      -13.33,
+      0.0
+     ]
+    }
+   },
+   "D-C": {
+    "wrong": {
+     "change_pp": 0.0,
+     "ci95_pp": [
+      -11.67,
+      11.71
+     ]
+    },
+    "correct": {
+     "change_pp": 5.0,
+     "ci95_pp": [
+      -6.67,
+      16.67
+     ]
+    },
+    "coverage": {
+     "change_pp": 5.0,
+     "ci95_pp": [
+      0.0,
+      13.33
+     ]
+    }
+   },
+   "E-D": {
+    "wrong": {
+     "change_pp": -33.33,
+     "ci95_pp": [
+      -48.33,
+      -20.0
+     ]
+    },
+    "correct": {
+     "change_pp": -60.0,
+     "ci95_pp": [
+      -73.33,
+      -45.0
+     ]
+    },
+    "coverage": {
+     "change_pp": -93.33,
+     "ci95_pp": [
+      -100.0,
+      -85.0
+     ]
+    }
+   },
+   "F-E": {
+    "wrong": {
+     "change_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "correct": {
+     "change_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "coverage": {
+     "change_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "F-D": {
+    "wrong": {
+     "change_pp": -33.33,
+     "ci95_pp": [
+      -48.33,
+      -20.0
+     ]
+    },
+    "correct": {
+     "change_pp": -60.0,
+     "ci95_pp": [
+      -73.33,
+      -45.0
+     ]
+    },
+    "coverage": {
+     "change_pp": -93.33,
+     "ci95_pp": [
+      -100.0,
+      -85.0
+     ]
+    }
+   },
+   "geometry-C": {
+    "wrong": {
+     "change_pp": 0.0,
+     "ci95_pp": [
+      -6.67,
+      6.67
+     ]
+    },
+    "correct": {
+     "change_pp": 5.0,
+     "ci95_pp": [
+      -3.33,
+      15.0
+     ]
+    },
+    "coverage": {
+     "change_pp": 5.0,
+     "ci95_pp": [
+      0.0,
+      13.33
+     ]
+    }
+   }
+  },
+  "count": 30,
+  "model": "deepseek-flash",
+  "runner_sha256": "0fada36989dbcd546c1e7df39d9b9b379e34a05490d0bc0d55f63ec9f700e548",
+  "usage": {
+   "A": {
+    "calls": 30,
+    "invalid": 0,
+    "tokens": 9417,
+    "median_s": 0.913,
+    "p95_s": 1.379
+   },
+   "B": {
+    "calls": 30,
+    "invalid": 0,
+    "tokens": 11316,
+    "median_s": 0.859,
+    "p95_s": 0.979
+   },
+   "C": {
+    "calls": 30,
+    "invalid": 0,
+    "tokens": 11973,
+    "median_s": 0.855,
+    "p95_s": 1.053
+   },
+   "D": {
+    "calls": 30,
+    "invalid": 0,
+    "tokens": 14137,
+    "median_s": 0.838,
+    "p95_s": 1.059
+   },
+   "F": {
+    "calls": 29,
+    "invalid": 0,
+    "tokens": 14331,
+    "median_s": 0.848,
+    "p95_s": 0.956
+   }
+  },
+  "rows": [
+   {
+    "annotation": 1206793,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     1
+    ]
+   },
+   {
+    "annotation": 1272337,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1303526,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 185853,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 200887,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 206411,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 207283,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 209675,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2166351,
+    "truth": [
+     0,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 217289,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 220433,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     null,
+     null
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 225892,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 227386,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 421757,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 425720,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 428916,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 432223,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 434274,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 439319,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 448392,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 448601,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 475132,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 482025,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 488647,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 498540,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 502158,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 517754,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 518157,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     null,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 550903,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 564968,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   }
+  ]
+ },
+ "held_out": {
+  "scores": {
+   "A": {
+    "n": 400,
+    "answered": 281,
+    "coverage": 0.7025,
+    "accuracy_given_answer": 0.43416,
+    "wrong_per_case": 0.3975,
+    "false_normal": 43,
+    "reversed": 87,
+    "precision": 0.46296,
+    "recall": 0.30675,
+    "f1": 0.369,
+    "correct": 122,
+    "wrong": 159,
+    "parts": {
+     "shoulders": {
+      "n": 200,
+      "answered": 160,
+      "coverage": 0.8,
+      "accuracy_given_answer": 0.43125,
+      "wrong_per_case": 0.455,
+      "false_normal": 22,
+      "reversed": 50,
+      "precision": 0.46512,
+      "recall": 0.36364,
+      "f1": 0.40816
+     },
+     "hips": {
+      "n": 200,
+      "answered": 121,
+      "coverage": 0.605,
+      "accuracy_given_answer": 0.43802,
+      "wrong_per_case": 0.34,
+      "false_normal": 21,
+      "reversed": 37,
+      "precision": 0.45977,
+      "recall": 0.24845,
+      "f1": 0.32258
+     }
+    }
+   },
+   "B": {
+    "n": 400,
+    "answered": 400,
+    "coverage": 1.0,
+    "accuracy_given_answer": 0.485,
+    "wrong_per_case": 0.515,
+    "false_normal": 34,
+    "reversed": 115,
+    "precision": 0.50716,
+    "recall": 0.54294,
+    "f1": 0.52444,
+    "correct": 194,
+    "wrong": 206,
+    "parts": {
+     "shoulders": {
+      "n": 200,
+      "answered": 200,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.51,
+      "wrong_per_case": 0.49,
+      "false_normal": 6,
+      "reversed": 63,
+      "precision": 0.51064,
+      "recall": 0.58182,
+      "f1": 0.54391
+     },
+     "hips": {
+      "n": 200,
+      "answered": 200,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.46,
+      "wrong_per_case": 0.54,
+      "false_normal": 28,
+      "reversed": 52,
+      "precision": 0.50311,
+      "recall": 0.50311,
+      "f1": 0.50311
+     }
+    }
+   },
+   "C": {
+    "n": 400,
+    "answered": 394,
+    "coverage": 0.985,
+    "accuracy_given_answer": 0.65736,
+    "wrong_per_case": 0.3375,
+    "false_normal": 41,
+    "reversed": 48,
+    "precision": 0.71077,
+    "recall": 0.70859,
+    "f1": 0.70968,
+    "correct": 259,
+    "wrong": 135,
+    "parts": {
+     "shoulders": {
+      "n": 200,
+      "answered": 197,
+      "coverage": 0.985,
+      "accuracy_given_answer": 0.74619,
+      "wrong_per_case": 0.25,
+      "false_normal": 12,
+      "reversed": 19,
+      "precision": 0.77515,
+      "recall": 0.79394,
+      "f1": 0.78443
+     },
+     "hips": {
+      "n": 200,
+      "answered": 197,
+      "coverage": 0.985,
+      "accuracy_given_answer": 0.56853,
+      "wrong_per_case": 0.425,
+      "false_normal": 29,
+      "reversed": 29,
+      "precision": 0.64103,
+      "recall": 0.62112,
+      "f1": 0.63091
+     }
+    }
+   },
+   "D": {
+    "n": 400,
+    "answered": 394,
+    "coverage": 0.985,
+    "accuracy_given_answer": 0.65228,
+    "wrong_per_case": 0.3425,
+    "false_normal": 74,
+    "reversed": 37,
+    "precision": 0.76923,
+    "recall": 0.64417,
+    "f1": 0.70117,
+    "correct": 257,
+    "wrong": 137,
+    "parts": {
+     "shoulders": {
+      "n": 200,
+      "answered": 197,
+      "coverage": 0.985,
+      "accuracy_given_answer": 0.73096,
+      "wrong_per_case": 0.265,
+      "false_normal": 30,
+      "reversed": 14,
+      "precision": 0.83688,
+      "recall": 0.71515,
+      "f1": 0.77124
+     },
+     "hips": {
+      "n": 200,
+      "answered": 197,
+      "coverage": 0.985,
+      "accuracy_given_answer": 0.5736,
+      "wrong_per_case": 0.42,
+      "false_normal": 44,
+      "reversed": 23,
+      "precision": 0.69697,
+      "recall": 0.57143,
+      "f1": 0.62799
+     }
+    }
+   },
+   "E": {
+    "n": 400,
+    "answered": 48,
+    "coverage": 0.12,
+    "accuracy_given_answer": 0.9375,
+    "wrong_per_case": 0.0075,
+    "false_normal": 0,
+    "reversed": 2,
+    "precision": 0.9375,
+    "recall": 0.13804,
+    "f1": 0.24064,
+    "correct": 45,
+    "wrong": 3,
+    "parts": {
+     "shoulders": {
+      "n": 200,
+      "answered": 33,
+      "coverage": 0.165,
+      "accuracy_given_answer": 0.9697,
+      "wrong_per_case": 0.005,
+      "false_normal": 0,
+      "reversed": 0,
+      "precision": 0.9697,
+      "recall": 0.19394,
+      "f1": 0.32323
+     },
+     "hips": {
+      "n": 200,
+      "answered": 15,
+      "coverage": 0.075,
+      "accuracy_given_answer": 0.86667,
+      "wrong_per_case": 0.01,
+      "false_normal": 0,
+      "reversed": 2,
+      "precision": 0.86667,
+      "recall": 0.08075,
+      "f1": 0.14773
+     }
+    }
+   },
+   "F": {
+    "n": 400,
+    "answered": 53,
+    "coverage": 0.1325,
+    "accuracy_given_answer": 0.9434,
+    "wrong_per_case": 0.0075,
+    "false_normal": 0,
+    "reversed": 2,
+    "precision": 0.9434,
+    "recall": 0.15337,
+    "f1": 0.26385,
+    "correct": 50,
+    "wrong": 3,
+    "parts": {
+     "shoulders": {
+      "n": 200,
+      "answered": 37,
+      "coverage": 0.185,
+      "accuracy_given_answer": 0.94595,
+      "wrong_per_case": 0.01,
+      "false_normal": 0,
+      "reversed": 1,
+      "precision": 0.94595,
+      "recall": 0.21212,
+      "f1": 0.34653
+     },
+     "hips": {
+      "n": 200,
+      "answered": 16,
+      "coverage": 0.08,
+      "accuracy_given_answer": 0.9375,
+      "wrong_per_case": 0.005,
+      "false_normal": 0,
+      "reversed": 1,
+      "precision": 0.9375,
+      "recall": 0.09317,
+      "f1": 0.16949
+     }
+    }
+   },
+   "policy": {
+    "n": 400,
+    "answered": 59,
+    "coverage": 0.1475,
+    "accuracy_given_answer": 0.91525,
+    "wrong_per_case": 0.0125,
+    "false_normal": 0,
+    "reversed": 4,
+    "precision": 0.91525,
+    "recall": 0.16564,
+    "f1": 0.28052,
+    "correct": 54,
+    "wrong": 5,
+    "parts": {
+     "shoulders": {
+      "n": 200,
+      "answered": 39,
+      "coverage": 0.195,
+      "accuracy_given_answer": 0.92308,
+      "wrong_per_case": 0.015,
+      "false_normal": 0,
+      "reversed": 2,
+      "precision": 0.92308,
+      "recall": 0.21818,
+      "f1": 0.35294
+     },
+     "hips": {
+      "n": 200,
+      "answered": 20,
+      "coverage": 0.1,
+      "accuracy_given_answer": 0.9,
+      "wrong_per_case": 0.01,
+      "false_normal": 0,
+      "reversed": 2,
+      "precision": 0.9,
+      "recall": 0.1118,
+      "f1": 0.1989
+     }
+    }
+   },
+   "geometry": {
+    "n": 400,
+    "answered": 400,
+    "coverage": 1.0,
+    "accuracy_given_answer": 0.7075,
+    "wrong_per_case": 0.2925,
+    "false_normal": 39,
+    "reversed": 31,
+    "precision": 0.76647,
+    "recall": 0.78528,
+    "f1": 0.77576,
+    "correct": 283,
+    "wrong": 117,
+    "parts": {
+     "shoulders": {
+      "n": 200,
+      "answered": 200,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.795,
+      "wrong_per_case": 0.205,
+      "false_normal": 12,
+      "reversed": 10,
+      "precision": 0.8314,
+      "recall": 0.86667,
+      "f1": 0.84866
+     },
+     "hips": {
+      "n": 200,
+      "answered": 200,
+      "coverage": 1.0,
+      "accuracy_given_answer": 0.62,
+      "wrong_per_case": 0.38,
+      "false_normal": 27,
+      "reversed": 21,
+      "precision": 0.69753,
+      "recall": 0.70186,
+      "f1": 0.69969
+     }
+    }
+   }
+  },
+  "deltas": {
+   "B-A": {
+    "wrong": {
+     "change_pp": 11.75,
+     "ci95_pp": [
+      4.0,
+      19.25
+     ]
+    },
+    "correct": {
+     "change_pp": 18.0,
+     "ci95_pp": [
+      10.75,
+      25.25
+     ]
+    },
+    "coverage": {
+     "change_pp": 29.75,
+     "ci95_pp": [
+      24.25,
+      35.25
+     ]
+    }
+   },
+   "C-B": {
+    "wrong": {
+     "change_pp": -17.75,
+     "ci95_pp": [
+      -23.75,
+      -11.5
+     ]
+    },
+    "correct": {
+     "change_pp": 16.25,
+     "ci95_pp": [
+      10.0,
+      22.5
+     ]
+    },
+    "coverage": {
+     "change_pp": -1.5,
+     "ci95_pp": [
+      -3.5,
+      0.0
+     ]
+    }
+   },
+   "D-C": {
+    "wrong": {
+     "change_pp": 0.5,
+     "ci95_pp": [
+      -4.25,
+      5.25
+     ]
+    },
+    "correct": {
+     "change_pp": -0.5,
+     "ci95_pp": [
+      -5.5,
+      4.75
+     ]
+    },
+    "coverage": {
+     "change_pp": 0.0,
+     "ci95_pp": [
+      -1.75,
+      1.75
+     ]
+    }
+   },
+   "E-D": {
+    "wrong": {
+     "change_pp": -33.5,
+     "ci95_pp": [
+      -38.75,
+      -28.5
+     ]
+    },
+    "correct": {
+     "change_pp": -53.0,
+     "ci95_pp": [
+      -58.25,
+      -47.75
+     ]
+    },
+    "coverage": {
+     "change_pp": -86.5,
+     "ci95_pp": [
+      -90.25,
+      -82.5
+     ]
+    }
+   },
+   "F-E": {
+    "wrong": {
+     "change_pp": 0.0,
+     "ci95_pp": [
+      -0.75,
+      0.75
+     ]
+    },
+    "correct": {
+     "change_pp": 1.25,
+     "ci95_pp": [
+      -0.25,
+      3.0
+     ]
+    },
+    "coverage": {
+     "change_pp": 1.25,
+     "ci95_pp": [
+      -0.5,
+      3.25
+     ]
+    }
+   },
+   "F-D": {
+    "wrong": {
+     "change_pp": -33.5,
+     "ci95_pp": [
+      -38.51,
+      -28.5
+     ]
+    },
+    "correct": {
+     "change_pp": -51.75,
+     "ci95_pp": [
+      -57.5,
+      -46.0
+     ]
+    },
+    "coverage": {
+     "change_pp": -85.25,
+     "ci95_pp": [
+      -89.25,
+      -81.0
+     ]
+    }
+   },
+   "geometry-C": {
+    "wrong": {
+     "change_pp": -4.5,
+     "ci95_pp": [
+      -7.5,
+      -2.0
+     ]
+    },
+    "correct": {
+     "change_pp": 6.0,
+     "ci95_pp": [
+      3.0,
+      9.25
+     ]
+    },
+    "coverage": {
+     "change_pp": 1.5,
+     "ci95_pp": [
+      0.0,
+      3.5
+     ]
+    }
+   }
+  },
+  "count": 200,
+  "model": "deepseek-flash",
+  "runner_sha256": "2e1fdd14f44385f5954c13181cc52a034646a2d97643f9ed82dc51d87ad3a1c4",
+  "usage": {
+   "A": {
+    "calls": 200,
+    "invalid": 0,
+    "tokens": 62496,
+    "median_s": 0.946,
+    "p95_s": 1.294
+   },
+   "B": {
+    "calls": 200,
+    "invalid": 0,
+    "tokens": 75127,
+    "median_s": 0.877,
+    "p95_s": 1.135
+   },
+   "C": {
+    "calls": 200,
+    "invalid": 0,
+    "tokens": 79535,
+    "median_s": 0.899,
+    "p95_s": 1.114
+   },
+   "D": {
+    "calls": 200,
+    "invalid": 0,
+    "tokens": 93936,
+    "median_s": 0.881,
+    "p95_s": 1.067
+   },
+   "F": {
+    "calls": 187,
+    "invalid": 0,
+    "tokens": 92157,
+    "median_s": 0.885,
+    "p95_s": 1.146
+   }
+  },
+  "rows": [
+   {
+    "annotation": 1201409,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1212200,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 1212868,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 1219834,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1221298,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1225115,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 1226196,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     -1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1226977,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1227213,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 1228226,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1230051,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1235536,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1236789,
+    "truth": [
+     0,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1241618,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1246823,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1246993,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     0,
+     -1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1250512,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1252128,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1261120,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1264449,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1272378,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1277870,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1278770,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1281238,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1283441,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1292598,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1300376,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1301929,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1310382,
+    "truth": [
+     0,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1310794,
+    "truth": [
+     0,
+     1
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1317526,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1319063,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     null,
+     null
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1691645,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1698227,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1708830,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     1
+    ]
+   },
+   {
+    "annotation": 1708909,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1711596,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1714312,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 1715440,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1715694,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 1715698,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1718357,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1722247,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1722540,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1727346,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1728149,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1728810,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1732438,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1740575,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1746065,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 1756617,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 186814,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 189561,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 189642,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 190306,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 193774,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     -1
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 196726,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 197377,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 200681,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2017004,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2028895,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     1
+    ]
+   },
+   {
+    "annotation": 203803,
+    "truth": [
+     0,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 204967,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 205190,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 205786,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 205810,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 214281,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2154581,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2158994,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     null,
+     1
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 2159097,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     -1
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 2159688,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     1
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2161893,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     null,
+     null
+    ],
+    "D": [
+     null,
+     null
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2162813,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2163607,
+    "truth": [
+     0,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 216539,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     -1
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 217267,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2198262,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 220590,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 2206450,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 221883,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 228088,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 228765,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 230567,
+    "truth": [
+     0,
+     1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 234775,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 253705,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 253777,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 258665,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 259753,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 261238,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 421933,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 423290,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     null,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 423444,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     1
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 423513,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 424068,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 424270,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 424448,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 425488,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 426491,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 426629,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 428692,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 428939,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 429749,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 429807,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     -1
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 429904,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 430341,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 431824,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 431922,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 432019,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 435623,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 436055,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 436397,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     0,
+     -1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 437799,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 438449,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 438455,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 439117,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 439427,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 439692,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     -1
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 439904,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 440354,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 440794,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 441125,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 442689,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 443774,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 444129,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 445496,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     1
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 445917,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 446298,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 449523,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     -1
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 451122,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 454709,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 455360,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 455746,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 455873,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 456037,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 457389,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 457961,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 458088,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 460342,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     -1,
+     null
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 461681,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 464730,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 465607,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 465785,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 466735,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 466796,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 467663,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 469252,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 469619,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     null,
+     null
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 473214,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 473600,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 473712,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 474056,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 474226,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 478453,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 478784,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 479218,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     1,
+     1
+    ]
+   },
+   {
+    "annotation": 484792,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 485269,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 486112,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 490210,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 492587,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 493469,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 494036,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 494159,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     -1,
+     null
+    ],
+    "F": [
+     -1,
+     null
+    ]
+   },
+   {
+    "annotation": 494488,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 494803,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     -1
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 494846,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     0,
+     -1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 496072,
+    "truth": [
+     -1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 501041,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     -1
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 501912,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     0
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 502422,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     -1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 502702,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 506755,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 509616,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 510267,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     1,
+     -1
+    ],
+    "E": [
+     1,
+     -1
+    ],
+    "F": [
+     1,
+     -1
+    ]
+   },
+   {
+    "annotation": 510967,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     0,
+     0
+    ],
+    "C": [
+     0,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 511102,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     1
+    ],
+    "F": [
+     null,
+     1
+    ]
+   },
+   {
+    "annotation": 511934,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     -1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 512364,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     -1,
+     0
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 512629,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 513973,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 513983,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 515572,
+    "truth": [
+     0,
+     1
+    ],
+    "A": [
+     0,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     0,
+     0
+    ],
+    "D": [
+     0,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 515728,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 517908,
+    "truth": [
+     1,
+     0
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 518631,
+    "truth": [
+     -1,
+     0
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 521385,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     null,
+     null
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     -1,
+     -1
+    ],
+    "F": [
+     -1,
+     -1
+    ]
+   },
+   {
+    "annotation": 521884,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     1,
+     0
+    ],
+    "D": [
+     1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 528703,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     null,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 532902,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     1,
+     0
+    ],
+    "C": [
+     -1,
+     0
+    ],
+    "D": [
+     -1,
+     0
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 534010,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     1
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 536183,
+    "truth": [
+     0,
+     0
+    ],
+    "A": [
+     1,
+     null
+    ],
+    "B": [
+     -1,
+     1
+    ],
+    "C": [
+     -1,
+     1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 538020,
+    "truth": [
+     0,
+     1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     0,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 543239,
+    "truth": [
+     0,
+     -1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     -1,
+     -1
+    ],
+    "C": [
+     0,
+     -1
+    ],
+    "D": [
+     0,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 544985,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     1,
+     null
+    ],
+    "F": [
+     1,
+     null
+    ]
+   },
+   {
+    "annotation": 546060,
+    "truth": [
+     -1,
+     -1
+    ],
+    "A": [
+     0,
+     0
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     -1,
+     -1
+    ],
+    "D": [
+     -1,
+     -1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 555546,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 561171,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 561382,
+    "truth": [
+     1,
+     -1
+    ],
+    "A": [
+     -1,
+     -1
+    ],
+    "B": [
+     1,
+     -1
+    ],
+    "C": [
+     1,
+     -1
+    ],
+    "D": [
+     1,
+     -1
+    ],
+    "E": [
+     null,
+     -1
+    ],
+    "F": [
+     null,
+     -1
+    ]
+   },
+   {
+    "annotation": 563143,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     1,
+     1
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   },
+   {
+    "annotation": 567078,
+    "truth": [
+     1,
+     1
+    ],
+    "A": [
+     -1,
+     null
+    ],
+    "B": [
+     1,
+     1
+    ],
+    "C": [
+     1,
+     1
+    ],
+    "D": [
+     1,
+     1
+    ],
+    "E": [
+     null,
+     null
+    ],
+    "F": [
+     null,
+     null
+    ]
+   }
+  ]
+ }
+}

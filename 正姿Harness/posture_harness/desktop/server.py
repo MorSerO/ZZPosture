@@ -17,6 +17,7 @@ from starlette.staticfiles import StaticFiles
 from .. import consent, providers
 from ..session import ToolError
 from .core import Busy, Desktop
+from . import profiles
 
 STATIC = Path(__file__).resolve().parent / 'static'
 NO_CACHE = {'Cache-Control': 'no-store'}
@@ -169,6 +170,7 @@ def create_app(desk: Desktop, token: str, port: int, mcp=True):
 
     routes = [
         Route('/', index),
+        *profiles.routes(desk, handler, _json, NO_CACHE),
         Route('/api/status', handler(status)),
         Route('/api/photos', handler(photos), methods=['GET', 'POST']),
         Route('/api/thumb', handler(thumb)),

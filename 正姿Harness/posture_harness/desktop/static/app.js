@@ -64,6 +64,7 @@ async function refreshStatus() {
   state.busy = s.busy; syncButtons(); renderSys();
 }
 function syncButtons() {
+  window.dispatchEvent(new Event('posture-view-changed'));
   const none = !state.selected.length; const block = state.busy || state.measuring;
   $('#btn-measure').disabled = none || block || state.status?.state !== 'ready';
   $('#btn-analyse').disabled = none || block;
@@ -218,6 +219,7 @@ function el(name, attrs = {}, parent) {
 const COLOR = { L: '#4ea8ff', R: '#ff8a3d', C: '#4cd68a' };
 
 function renderStage() {
+  window.dispatchEvent(new Event('posture-view-changed'));
   const s = state.stage; const svg = $('#canvas'); const view = s && s.active ? s.views[s.active] : null;
   renderTabs(); renderResults(view);
   if (!view) {
@@ -373,6 +375,7 @@ function appendRow(box, row, stats) {
 /* ---------------- 报告 ---------------- */
 function clearReport() { $('#report').removeAttribute('src'); $('#report-empty').classList.remove('hidden'); $('#report-open').classList.add('hidden'); }
 function showReport(run) {
+  window.dispatchEvent(new Event('posture-view-changed'));
   const url = withToken(`/api/runs/${encodeURIComponent(run)}/files/report.html`);
   $('#report').src = url; $('#report-empty').classList.add('hidden'); const a = $('#report-open'); a.href = url; a.classList.remove('hidden');
 }
@@ -400,7 +403,14 @@ function handle(item) {
     case 'job':
       if (item.state === 'started') state.busy = true;
       else {
-        state.busy = false; if (item.what === 'analyse') r.done = true;
+        state.busy = false;
+        if (item.what === 'analyse') {
+          r.done = true;
+          if (item.report && !r.report) {
+            r.report = true;
+            if (item.run === state.run) showReport(item.run);
+          }
+        }
         if (item.state === 'failed') toast('出错了：' + item.error, true);
         else if (item.what === 'analyse' && item.run === state.run) toast(item.report ? '分析完成' : '分析结束');
         if (item.run === state.run && item.state === 'failed') appendRow($('#timeline'), { event: 'error', elapsed_s: 0, error: item.error }, statsOf('main'));

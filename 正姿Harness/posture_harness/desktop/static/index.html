@@ -5,12 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>正姿 · 体态分析</title>
 <link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/profiles.css">
 </head>
 <body>
 <div class="app">
   <nav class="nav">
     <div class="brand"><span class="mark">正</span><span class="word">正姿</span></div>
     <button class="tab active" data-view="analyse"><span class="ico">◎</span><span>分析</span></button>
+    <button class="tab" data-view="profiles"><span class="ico">◫</span><span>档案</span></button>
     <button class="tab" data-view="history"><span class="ico">≡</span><span>历史</span></button>
     <button class="tab" data-view="mcp"><span class="ico">⇄</span><span>MCP</span></button>
     <button class="tab" data-view="settings"><span class="ico">⚙</span><span>设置</span></button>
@@ -33,6 +35,7 @@
         <select id="posture" title="只测量时的姿势">
           <option value="standing">站</option><option value="sitting">坐</option><option value="walking">走</option><option value="running">跑</option><option value="other">其他</option>
         </select>
+        <button id="pf-save" class="ghost" disabled>存入档案</button>
         <button id="btn-measure" class="ghost">只测量</button>
         <button id="btn-analyse" class="primary">LLM 分析</button>
       </div>
@@ -77,6 +80,52 @@
             <input id="ask-input" placeholder="报告之后继续追问" maxlength="300" disabled>
             <button id="btn-ask" class="ghost" disabled>提问</button>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-profiles" class="view">
+      <header class="bar">
+        <div class="title-lg">个人档案</div>
+        <select id="pf-person" aria-label="切换档案"></select>
+        <button class="ghost" id="pf-new">＋ 新建档案</button>
+        <button class="ghost" id="pf-edit">编辑档案</button>
+        <span class="grow"></span>
+        <button class="primary" id="pf-retest">去测量</button>
+      </header>
+      <div id="pf-empty" class="panel placeholder" hidden></div>
+      <div id="pf-work" hidden>
+        <aside class="panel">
+          <div class="panel-head"><strong>测量记录</strong><span class="stats" id="pf-count"></span></div>
+          <div id="pf-goal"></div>
+          <div id="pf-list"></div>
+        </aside>
+        <div id="pf-content">
+          <section class="panel">
+            <div class="panel-head pf-row">
+              <strong>前后对比</strong>
+              <label>基准 <select id="pf-base"></select></label>
+              <label>对照 <select id="pf-current"></select></label>
+              <span class="grow"></span>
+              <label class="switch"><input id="pf-bones" type="checkbox" checked>骨架</label>
+              <label class="switch"><input id="pf-mix" type="checkbox">叠加</label>
+            </div>
+            <div id="pf-photos"></div>
+            <div id="pf-caption"></div>
+            <div class="pf-row" id="pf-opacity-row" hidden>
+              基准 <input id="pf-opacity" type="range" min="0" max="100" value="50" aria-label="对照照片不透明度"> 对照
+            </div>
+          </section>
+          <section class="panel">
+            <div class="panel-head pf-row">
+              <strong>变化追踪</strong>
+              <select id="pf-metric" aria-label="趋势指标"></select>
+              <span class="grow"></span><span id="pf-total"></span>
+            </div>
+            <div id="pf-chart"></div>
+            <div class="pf-help">按拍摄日期排列，同日按保存顺序。曲线显示原始读数，断点表示缺测或不可比。差值为对照减基准，数值变化不能单独证明体态改善。</div>
+            <div id="pf-table"></div>
+          </section>
         </div>
       </div>
     </section>
@@ -150,6 +199,22 @@
 <dialog id="camera-dialog" aria-label="实时拍摄指导">
   <iframe id="camera-page" title="实时拍摄指导" allow="camera 'self'; accelerometer 'self'; gyroscope 'self'"></iframe>
 </dialog>
+<dialog id="pf-dialog">
+  <form id="pf-form">
+    <div class="sheet-head"><strong id="pf-title"></strong><button class="x" type="button" id="pf-cancel" aria-label="关闭">×</button></div>
+    <div class="pf-fields">
+      <p id="pf-subtitle"></p>
+      <label id="pf-choose">归入档案<select id="pf-target"></select></label>
+      <label id="pf-name-row">姓名或昵称<input id="pf-name" maxlength="40" autocomplete="off" required></label>
+      <label id="pf-goal-row">关注目标（选填）<textarea id="pf-goal-input" maxlength="240" rows="2"></textarea></label>
+      <label id="pf-date-row">拍摄日期<input id="pf-date" type="date" required></label>
+      <label id="pf-note-row">备注（选填）<textarea id="pf-note" maxlength="240" rows="2" placeholder="例如拍摄条件、练习记录"></textarea></label>
+      <div id="pf-error" role="alert"></div>
+    </div>
+    <div class="sheet-foot"><button id="pf-delete" type="button" class="ghost">删除</button><span></span><button id="pf-submit" class="primary">保存</button></div>
+  </form>
+</dialog>
+
 <!-- 用户协议 -->
 <div class="modal hidden" id="terms-modal">
   <div class="sheet">
@@ -164,5 +229,6 @@
 </div>
 <div id="toast" class="toast hidden"></div>
 <script src="/static/app.js"></script>
+<script type="module" src="/static/profiles.mjs"></script>
 </body>
 </html>

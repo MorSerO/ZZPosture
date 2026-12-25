@@ -16,6 +16,22 @@ K = posture.NAMES.index
 
 
 class Pieces(unittest.TestCase):
+    def test_jacobian_matches_stacked_backward(self):
+        from benchmark_jacobian import stacked, ranges
+        rng = np.random.default_rng(20261218)
+        xy = rng.uniform(0, 600, size=(8, 69, 2))
+        xy[1, 5] = xy[1, 6]  # collapsed shoulder line
+        xy[2, 7] = xy[2, 9]  # zero-length segment shared by multiple measures
+        xy[3] = 0
+        xy[4] = standing_person()[0]
+        xy[5, 0] = np.nan
+        xy[6, 6] = xy[6, 5] + 1e-9
+        for points in (xy[:1], xy):
+            expected = stacked(points)
+            self.assertTrue(torch.isfinite(expected).all())
+            self.assertTrue(torch.equal(mh.jacobian(points), expected))
+            self.assertTrue(torch.equal(ranges.jacobian(points), expected))
+
     def test_jacobian_matches_finite_differences(self):
         xy = standing_person(); jac = mh.jacobian(xy)[0]
         base = posture.compute(torch.as_tensor(xy))

@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>人工真值标注器 · 正姿项目</title>
+<style>
+  :root { --bg:#f6f7f9; --panel:#fff; --line:#d9dde3; --brand:#2563eb; --ok:#16a34a; --warn:#f59e0b; --err:#dc2626; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 "Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:#1f2937; }
+  header { background:#111827; color:#fff; padding:10px 16px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:15px; margin:0; }
+  header .sp { flex:1; }
+  .btn { border:1px solid var(--line); background:#fff; border-radius:6px; padding:5px 10px; cursor:pointer; font-size:13px; }
+  .btn:hover { background:#eef2ff; }
+  .btn.primary { background:var(--brand); color:#fff; border-color:var(--brand); }
+  .btn.primary:hover { background:#1d4ed8; }
+  .btn.danger { color:var(--err); border-color:#fecaca; }
+  .btn:disabled { opacity:.45; cursor:not-allowed; }
+  .wrap { display:flex; gap:12px; padding:12px; align-items:flex-start; }
+  .side { width:280px; flex:0 0 280px; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px; }
+  .main { flex:1; min-width:0; background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:10px; }
+  .ptbtn { display:flex; justify-content:space-between; align-items:center; width:100%; margin:4px 0; padding:6px 8px;
+           border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; font-size:13px; text-align:left; }
+  .ptbtn.active { border-color:var(--brand); background:#eff6ff; box-shadow:0 0 0 2px #bfdbfe inset; }
+  .ptbtn .st { font-size:11px; padding:1px 6px; border-radius:10px; background:#e5e7eb; color:#4b5563; }
+  .ptbtn .st.done { background:#dcfce7; color:#166534; }
+  .ptbtn .st.na { background:#fef3c7; color:#92400e; }
+  .ptbtn .st.miss { background:#fee2e2; color:#991b1b; }
+  #stage { position:relative; background:#0f172a; border-radius:6px; overflow:hidden; display:flex; justify-content:center; }
+  canvas { display:block; cursor:crosshair; max-width:100%; }
+  .toolbar { display:flex; gap:8px; align-items:center; margin-top:8px; flex-wrap:wrap; }
+  .hint { color:#6b7280; font-size:12px; }
+  .list { max-height:300px; overflow:auto; margin-top:8px; border-top:1px solid var(--line); padding-top:6px; }
+  .list div { padding:3px 6px; border-radius:4px; cursor:pointer; font-size:12px; display:flex; justify-content:space-between; gap:6px; }
+  .list div:hover { background:#f3f4f6; }
+  .list div.cur { background:#dbeafe; }
+  .list .cnt { color:#6b7280; }
+  .warnbox { background:#fff7ed; border:1px solid #fed7aa; color:#9a3412; padding:8px 10px; border-radius:6px; font-size:12px; margin-bottom:8px; }
+  .stat { font-size:12px; color:#374151; margin-top:6px; }
+  .kbd { background:#f3f4f6; border:1px solid var(--line); border-radius:4px; padding:0 4px; font-size:11px; }
+  input[type=text] { padding:4px 6px; border:1px solid var(--line); border-radius:5px; font-size:13px; }
+  .row { display:flex; gap:6px; align-items:center; margin:6px 0; }
+  #msg { min-height:18px; font-size:12px; color:#166534; }
+</style>
+</head>
+<body>
+<header>
+  <h1>人工真值标注器 · 正姿项目</h1>
+  <span class="hint" style="color:#9ca3af">纯本地运行 · 不需要服务器/模型</span>
+  <span class="sp"></span>
+  <label class="btn">选择图片文件夹<input id="fileDir" type="file" webkitdirectory multiple accept="image/*" hidden></label>
+  <label class="btn">载入点定义(points.json)<input id="filePoints" type="file" accept=".json" hidden></label>
+  <button class="btn" id="btnExport">导出标注 JSON</button>
+  <button class="btn danger" id="btnReset">清空重来</button>
+</header>
+
+<div class="wrap">
+  <aside class="side">
+    <div class="row">
+      <span>标注者</span>
+      <input id="annotator" type="text" placeholder="如 czm" style="width:100px">
+    </div>
+    <div id="warn" class="warnbox" hidden></div>
+    <div style="font-weight:600;margin:8px 0 4px">点位清单（点选后到图上单击）</div>
+    <div id="points"></div>
+    <div class="toolbar" style="margin-top:8px">
+      <button class="btn" id="btnNA">标为不可标注</button>
+      <button class="btn" id="btnClearPt">清除该点</button>
+    </div>
+    <div class="stat" id="stat"></div>
+    <div style="font-weight:600;margin-top:10px">图片（<span id="imgCount">0</span>）</div>
+    <div class="list" id="imgList"></div>
+  </aside>
+
+  <main class="main">
+    <div id="stage"><canvas id="cv" width="640" height="480"></canvas></div>
+    <div class="toolbar">
+      <button class="btn" id="btnPrev">← 上一张</button>
+      <button class="btn primary" id="btnNext">下一张 →</button>
+      <span class="hint" id="curName">未选择图片</span>
+      <span class="sp" style="flex:1"></span>
+      <span class="hint">
+        快捷键：<span class="kbd">1-9</span> 选点 · <span class="kbd">Enter</span> 下一张 · <span class="kbd">Ctrl+Z</span> 撤销当前图最后一个点 · <span class="kbd">N</span> 不可标注
+      </span>
+    </div>
+    <div id="msg"></div>
+    <div class="hint" style="margin-top:6px">
+      规则：点被遮挡/模糊/图中没有该人 → 用"标为不可标注"，不要瞎猜；不要旋转/裁剪图片；按 points.json 的口径标注。
+    </div>
+  </main>
+</div>
+
+<script>
+"use strict";
+
+// 点定义必须与教师原生定义一致（教师按 COCO 关键点定义输出）。
+// 不要自行细化为"外眼角/耳垂/肩峰"等更细标志，否则比的不是同一个点，核验会作废。
+const TARGET_BOXES = {};
+const DEFAULT_POINTS = [
+  { id: "left_eye",       name: "左眼（眼睛中心，COCO）", need: true },
+  { id: "right_eye",      name: "右眼（眼睛中心，COCO）", need: true },
+  { id: "left_shoulder",  name: "左肩（肩关节位置，COCO）", need: true },
+  { id: "right_shoulder", name: "右肩（肩关节位置，COCO）", need: true },
+  { id: "left_ear",       name: "左耳（耳部代表点，COCO）", need: true },
+  { id: "right_ear",      name: "右耳（耳部代表点，COCO）", need: true },
+  { id: "nose",           name: "鼻（鼻尖，COCO）", need: true }
+];
+
+const COLORS = ["#22c55e","#3b82f6","#f59e0b","#ef4444","#a855f7","#06b6d4","#eab308","#ec4899","#14b8a6","#f97316"];
+
+const state = {
+  points: DEFAULT_POINTS.slice(),
+  images: [],          // [{name, url, file}]
+  idx: -1,
+  activePoint: 0,
+  annotations: {},     // name -> {pointId: [x,y] | null}
+  history: [],         // undo per image: {name, pointId}
+  imgEl: null,
+};
+
+const $ = (id) => document.getElementById(id);
+const cv = $("cv");
+const ctx = cv.getContext("2d");
+
+/* ---------- 存储 ---------- */
+const LS_KEY = () => "zhengzi_annot_v1_" + ($("annotator").value.trim() || "anon");
+
+function saveLocal() {
+  try {
+    localStorage.setItem(LS_KEY(), JSON.stringify({
+      annotations: state.annotations,
+      annotator: $("annotator").value.trim(),
+      points: state.points
+    }));
+  } catch (e) { /* ignore quota */ }
+}
+function loadLocal() {
+  state.annotations = {};
+  state.history = [];
+  state.activePoint = 0;
+  try {
+    const raw = localStorage.getItem(LS_KEY());
+    if (!raw) return;
+    const d = JSON.parse(raw);
+    if (d.points && d.points.length) state.points = d.points;
+    if (d.annotations) state.annotations = d.annotations;
+    if (d.annotator) $("annotator").value = d.annotator;
+    flash("已恢复上次进度（" + Object.keys(state.annotations).length + " 张）");
+  } catch (e) {}
+}
+function flash(t) { $("msg").textContent = t; setTimeout(()=>{ if($("msg").textContent===t) $("msg").textContent=""; }, 2500); }
+
+/* ---------- 点定义 ---------- */
+function renderPoints() {
+  const box = $("points");
+  box.innerHTML = "";
+  state.points.forEach((p, i) => {
+    const rec = state.annotations[curName()] || {};
+    let cls = "", txt = "未标";
+    if (Object.prototype.hasOwnProperty.call(rec, p.id)) {
+      if (rec[p.id] === null) { cls = "na"; txt = "不可标"; }
+      else { cls = "done"; txt = "已标"; }
+    } else if (p.need) { cls = "miss"; txt = "缺"; }
+    const b = document.createElement("button");
+    b.className = "ptbtn" + (i === state.activePoint ? " active" : "");
+    b.innerHTML = '<span>' + (i+1) + '. ' + esc(p.name) + (p.need ? ' <span style="color:#dc2626">*</span>' : '') + '</span><span class="st ' + cls + '">' + txt + '</span>';
+    b.onclick = () => { state.activePoint = i; renderPoints(); };
+    box.appendChild(b);
+  });
+  updateStat();
+}
+
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c])); }
+
+function curName() { return state.idx >= 0 && state.images[state.idx] ? state.images[state.idx].name : ""; }
+
+function updateStat() {
+  const total = state.points.filter(p => p.need).length;
+  const rec = state.annotations[curName()] || {};
+  let done = 0, na = 0;
+  state.points.filter(p => p.need).forEach(p => {
+    const v = rec[p.id];
+    if (v === null) na++; else if (Array.isArray(v)) done++;
+  });
+  const finished = state.images.filter(im => {
+    const r = state.annotations[im.name] || {};
+    return state.points.filter(p=>p.need).every(p => Array.isArray(r[p.id]) || r[p.id] === null);
+  }).length;
+  $("stat").textContent = "本张：已标 " + done + "/" + total + (na ? "，不可标 " + na : "") +
+      " ｜ 全部完成：" + finished + "/" + state.images.length;
+  $("imgCount").textContent = state.images.length;
+}
+
+/* ---------- 图片列表 ---------- */
+function renderList() {
+  const box = $("imgList");
+  box.innerHTML = "";
+  state.images.forEach((im, i) => {
+    const r = state.annotations[im.name] || {};
+    const need = state.points.filter(p=>p.need);
+    const ok = need.filter(p => Array.isArray(r[p.id]) || r[p.id] === null).length;
+    const d = document.createElement("div");
+    if (i === state.idx) d.className = "cur";
+    d.innerHTML = '<span>' + esc(im.name) + '</span><span class="cnt">' + ok + "/" + need.length + '</span>';
+    d.onclick = () => goto(i);
+    box.appendChild(d);
+  });
+}
+
+/* ---------- 图像与绘制 ---------- */
+function goto(i) {
+  if (i < 0 || i >= state.images.length) return;
+  state.idx = i;
+  state.imgEl = null;
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  state.activePoint = 0;
+  const im = state.images[i];
+  const img = new Image();
+  img.onload = () => {
+    if (state.images[state.idx] !== im) return;
+    state.imgEl = img;
+    // 等比缩放到合适宽度
+    const maxW = Math.min(1100, Math.max(480, $("stage").clientWidth - 4));
+    const scale = Math.min(1, maxW / img.naturalWidth);
+    cv.width = Math.round(img.naturalWidth * scale);
+    cv.height = Math.round(img.naturalHeight * scale);
+    cv.dataset.scale = scale;
+    cv.dataset.nw = img.naturalWidth;
+    cv.dataset.nh = img.naturalHeight;
+    draw();
+    $("curName").textContent = im.name + "  (" + img.naturalWidth + "×" + img.naturalHeight + ")";
+  };
+  img.onerror = () => { flash("图片加载失败：" + im.name); };
+  img.src = im.url;
+  renderList(); renderPoints();
+}
+
+function draw() {
+  const im = state.imgEl;
+  if (!im) return;
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.drawImage(im, 0, 0, cv.width, cv.height);
+  const rec = state.annotations[curName()] || {};
+  const s = parseFloat(cv.dataset.scale) || 1;
+  const box = TARGET_BOXES[curName()];
+  if (Array.isArray(box)) {
+    ctx.save();
+    ctx.lineWidth = 2;
+    ctx.strokeStyle = "#00e5ff";
+    ctx.shadowColor = "black";
+    ctx.shadowBlur = 3;
+    ctx.setLineDash([7, 4]);
+    ctx.strokeRect(...box.map(v => v * s));
+    ctx.restore();
+  }
+  state.points.forEach((p, i) => {
+    const v = rec[p.id];
+    ctx.lineWidth = 2;
+    ctx.font = "bold 12px system-ui";
+    if (Array.isArray(v)) {
+      const x = v[0] * s, y = v[1] * s;
+      const c = COLORS[i % COLORS.length];
+      ctx.beginPath(); ctx.arc(x, y, 6, 0, Math.PI*2);
+      ctx.fillStyle = c; ctx.fill();
+      ctx.strokeStyle = "#fff"; ctx.stroke();
+      const label = (i+1) + "";
+      ctx.fillStyle = "rgba(0,0,0,.65)";
+      const w = ctx.measureText(label).width + 8;
+      ctx.fillRect(x + 8, y - 9, w, 16);
+      ctx.fillStyle = "#fff";
+      ctx.fillText(label, x + 12, y + 3);
+    } else if (v === null) {
+      // 不可标：不画
+    }
+  });
+}
+
+/* ---------- 点击打点 ---------- */
+cv.addEventListener("click", (e) => {
+  if (!state.imgEl) return;
+  const rect = cv.getBoundingClientRect();
+  const s = parseFloat(cv.dataset.scale) || 1;
+  const cx = (e.clientX - rect.left) * (cv.width / rect.width);
+  const cy = (e.clientY - rect.top) * (cv.height / rect.height);
+  const ox = Math.max(0, Math.min(state.imgEl.naturalWidth - 1, Math.round(cx / s)));
+  const oy = Math.max(0, Math.min(state.imgEl.naturalHeight - 1, Math.round(cy / s)));
+  const p = state.points[state.activePoint];
+  if (!p) return;
+  const n = curName();
+  if (!state.annotations[n]) state.annotations[n] = {};
+  state.annotations[n][p.id] = [ox, oy];
+  state.history.push({ name: n, pointId: p.id });
+  // 自动跳到下一个未标点
+  const rec = state.annotations[n];
+  const nextIdx = state.points.findIndex((q, i) => i > state.activePoint && q.need && !Array.isArray(rec[q.id]) && rec[q.id] !== null);
+  if (nextIdx >= 0) state.activePoint = nextIdx;
+  draw(); renderPoints(); renderList(); saveLocal();
+});
+
+/* ---------- 按钮 ---------- */
+$("btnNA").onclick = () => {
+  const p = state.points[state.activePoint];
+  const n = curName();
+  if (!p || !n) return;
+  if (!state.annotations[n]) state.annotations[n] = {};
+  state.annotations[n][p.id] = null;
+  const rec = state.annotations[n];
+  const nextIdx = state.points.findIndex((q, i) => i > state.activePoint && q.need && !Array.isArray(rec[q.id]) && rec[q.id] !== null);
+  if (nextIdx >= 0) state.activePoint = nextIdx;
+  draw(); renderPoints(); renderList(); saveLocal();
+};
+
+$("btnClearPt").onclick = () => {
+  const p = state.points[state.activePoint];
+  const n = curName();
+  if (!p || !n || !state.annotations[n]) return;
+  delete state.annotations[n][p.id];
+  draw(); renderPoints(); renderList(); saveLocal();
+};
+
+$("btnPrev").onclick = () => goto(state.idx - 1);
+$("btnNext").onclick = () => goto(state.idx + 1);
+
+$("btnReset").onclick = () => {
+  if (!confirm("清空所有已标结果（不可恢复）？")) return;
+  state.annotations = {};
+  localStorage.removeItem(LS_KEY());
+  renderPoints(); renderList(); draw(); flash("已清空");
+};
+
+$("btnExport").onclick = () => {
+  if (!$("annotator").value.trim() || !state.images.length) {
+    alert("请先填写标注者并载入图片。");
+    return;
+  }
+  const out = {
+    points_def: state.points,
+    annotator: $("annotator").value.trim(),
+    created_at: new Date().toISOString(),
+    coordinate_space: "original_pixel_xy",
+    annotations: Object.fromEntries(state.images.filter(im => state.annotations[im.name]).map(im => [im.name, state.annotations[im.name]]))
+  };
+  const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  const who = ($("annotator").value.trim() || "anon");
+  a.href = URL.createObjectURL(blob);
+  a.download = "annotations_" + who + "_" + new Date().toISOString().slice(0,10) + ".json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+  flash("已导出 " + Object.keys(state.annotations).length + " 张的标注");
+};
+
+/* ---------- 文件输入 ---------- */
+$("fileDir").onchange = (e) => {
+  const files = Array.from(e.target.files || []).filter(f => /\.(jpe?g|png|webp|bmp)$/i.test(f.name));
+  files.sort((a,b) => a.name.localeCompare(b.name, "zh"));
+  state.images.forEach(im => URL.revokeObjectURL(im.url));
+  state.images = files.map(f => ({ name: f.name, file: f, url: URL.createObjectURL(f) }));
+  state.idx = -1;
+  renderList();
+  if (state.images.length) goto(0);
+  flash("载入 " + state.images.length + " 张图片");
+};
+
+$("filePoints").onchange = async (e) => {
+  const f = e.target.files && e.target.files[0];
+  if (!f) return;
+  try {
+    const d = JSON.parse(await f.text());
+    const pts = d.points_def || d.points || d;
+    if (!Array.isArray(pts) || !pts.length) throw new Error("格式不对");
+    state.points = pts.map(p => ({ id: p.id || p.name, name: p.name || p.id, need: p.need !== false }));
+    state.activePoint = 0;
+    renderPoints(); renderList(); draw(); saveLocal();
+    flash("已载入 " + state.points.length + " 个点定义");
+  } catch (err) {
+    alert("points.json 解析失败：" + err.message);
+  }
+};
+
+$("annotator").onchange = () => { loadLocal(); renderPoints(); renderList(); draw(); };
+
+/* ---------- 键盘 ---------- */
+document.addEventListener("keydown", (e) => {
+  if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
+  if (e.key >= "1" && e.key <= "9") {
+    const i = parseInt(e.key, 10) - 1;
+    if (i < state.points.length) { state.activePoint = i; renderPoints(); e.preventDefault(); }
+  } else if (e.key === "Enter") { goto(state.idx + 1); e.preventDefault(); }
+  else if (e.key.toLowerCase() === "n") { $("btnNA").click(); e.preventDefault(); }
+  else if (e.key.toLowerCase() === "z" && (e.ctrlKey || e.metaKey)) {
+    const h = state.history.pop();
+    if (h && state.annotations[h.name]) { delete state.annotations[h.name][h.pointId]; draw(); renderPoints(); renderList(); saveLocal(); }
+    e.preventDefault();
+  }
+});
+
+/* ---------- 启动 ---------- */
+renderPoints();
+loadLocal();
+renderPoints();
+if (!state.images.length) {
+  $("warn").hidden = false;
+  $("warn").textContent = "第一步：点左上角「选择图片文件夹」，选中任务包里的 images 文件夹；第二步：点「载入点定义」，选择 points.json。";
+}
+</script>
+</body>
+</html>

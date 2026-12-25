@@ -1,0 +1,10 @@
+﻿{
+  "annotations": "\\data\\person_keypoints_val2017.json",
+  "n_images_total_in_val": 5000,
+  "n_annotations": 11004,
+  "n_valid_person_annotations": 6352,
+  "pool_size": 2346,
+  "sampled": 1000,
+  "seed": 20261030,
+  "protocol": "category=person, iscrowd=0, num_keypoints>0, bbox w/h/area>0; 每图至少 1 个有效人体; 固定 seed 无放回抽样"
+}

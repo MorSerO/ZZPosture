@@ -1,0 +1,13 @@
+{
+  "flash": {
+    "n": 50,
+    "median_ms": 688.38,
+    "p95_ms": 810.44
+  },
+  "single_vs_batch": {
+    "changed": 1,
+    "mean_distance_px": 0.0,
+    "comparable": 46,
+    "mean_width_diff": 0.0010709532973846652
+  }
+}

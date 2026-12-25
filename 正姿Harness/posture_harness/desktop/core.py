@@ -205,7 +205,7 @@ class Desktop:
         decisions = {row['measure']: row for row in rows}
         for m in shown:
             row = decisions.get(m['measure'])
-            if row and row['state'] in ('uncertain', 'possible', 'lost', 'conflict'):
+            if row and row['state'] in ('uncertain', 'possible', 'fine', 'lost', 'conflict'):
                 m.update(direction='', verdict=row['says'], status='descriptive')
         checks = [{**c, 'amount_text': AMOUNT.get(c.get('amount')), 'sure_text': SURE.get(c.get('sure'))}
                   for c in rows if c['state'] != 'merged']

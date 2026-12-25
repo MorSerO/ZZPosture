@@ -271,10 +271,10 @@ function renderResults(view) {
   const q = view.quality?.notes?.length ? `<div class="check"><span class="part">画质</span><div class="says">${esc(view.quality.notes.join('；'))}</div><span></span></div>` : '';
   if (view.checkup?.length) {
     box.insertAdjacentHTML('beforeend', `<div class="group-title">从头到脚</div>${q}`);
-    const order = { off: 0, conflict: 1, possible: 2, uncertain: 3, ok: 4, lost: 5 };
-    const statusLabel = { conflict: '视角冲突', possible: '疑似', uncertain: '证据不足', lost: '无法测量' };
+    const order = { off: 0, conflict: 1, possible: 2, fine: 3, ok: 4, uncertain: 5, lost: 6 };
+    const statusLabel = { conflict: '视角冲突', possible: '可能 · 约七成把握', uncertain: '分不清', lost: '无法测量' };
     for (const c of [...view.checkup].sort((a, b) => order[a.state] - order[b.state] || (b.rank || 0) - (a.rank || 0))) {
-      const pill = c.state === 'off' ? `<span class="pill off">${esc(c.amount_text || '')}${c.sure_text ? ' · ' + esc(c.sure_text) : ''}</span>` : c.state === 'ok' ? '<span class="pill ok">正常</span>' : `<span class="pill lost">${esc(statusLabel[c.state] || '待复核')}</span>`;
+      const pill = c.state === 'off' ? `<span class="pill off">${esc(c.amount_text || '')}${c.sure_text ? ' · ' + esc(c.sure_text) : ''}</span>` : c.state === 'ok' ? '<span class="pill ok">正常</span>' : c.state === 'fine' ? '<span class="pill ok">未见明显</span>' : `<span class="pill lost">${esc(statusLabel[c.state] || '待复核')}</span>`;
       box.insertAdjacentHTML('beforeend', `<div class="check"><span class="part">${esc(c.part)}</span><div><div class="says">${esc(c.name)}：${esc(c.says)}${c.value ? ' <span class="muted">' + esc(c.value) + '</span>' : ''}</div>${c.fix ? `<div class="fix">${esc(c.fix)}</div>` : ''}</div>${pill}</div>`);
     }
   } else if (q) box.insertAdjacentHTML('beforeend', `<div class="group-title">画质</div>${q}`);

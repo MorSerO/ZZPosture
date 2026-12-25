@@ -1,0 +1,343 @@
+{
+ "people": 184,
+ "views": {
+  "side": 41,
+  "back": 41,
+  "front": 102
+ },
+ "items": 1542,
+ "all": {
+  "正背面.now": {
+   "sure": {
+    "n": 371,
+    "share": 0.277,
+    "off_same_way": 0.97,
+    "below_some": 0.159,
+    "same_way": 0.997,
+    "amount_reached": 0.849
+   },
+   "likely": {
+    "n": 202,
+    "share": 0.151,
+    "off_same_way": 0.767,
+    "below_some": 0.54,
+    "same_way": 0.95,
+    "amount_reached": 0.698
+   },
+   "possible": {
+    "n": 178,
+    "share": 0.133,
+    "off_same_way": 0.567,
+    "below_some": 0.607,
+    "same_way": 0.815
+   },
+   "ok": {
+    "n": 4,
+    "share": 0.003,
+    "off_same_way": 0.0,
+    "below_some": 1.0,
+    "same_way": 0.75
+   },
+   "fine": {
+    "n": 342,
+    "share": 0.255,
+    "off_same_way": 0.17,
+    "below_some": 0.985,
+    "same_way": 0.734
+   },
+   "uncertain": {
+    "n": 244,
+    "share": 0.182,
+    "off_same_way": 0.377,
+    "below_some": 0.824,
+    "same_way": 0.652
+   }
+  },
+  "正背面.strict": {
+   "sure": {
+    "n": 248,
+    "share": 0.185,
+    "off_same_way": 1.0,
+    "below_some": 0.028,
+    "same_way": 1.0
+   },
+   "likely": {
+    "n": 130,
+    "share": 0.097,
+    "off_same_way": 0.946,
+    "below_some": 0.246,
+    "same_way": 0.977
+   },
+   "ok": {
+    "n": 4,
+    "share": 0.003,
+    "off_same_way": 0.0,
+    "below_some": 1.0,
+    "same_way": 0.75
+   },
+   "uncertain": {
+    "n": 959,
+    "share": 0.715,
+    "off_same_way": 0.412,
+    "below_some": 0.808,
+    "same_way": 0.774
+   }
+  },
+  "侧面.now": {
+   "sure": {
+    "n": 79,
+    "share": 0.393,
+    "off_same_way": 0.899,
+    "below_some": 0.165,
+    "amount_reached": 0.873
+   },
+   "likely": {
+    "n": 20,
+    "share": 0.1,
+    "off_same_way": 0.75,
+    "below_some": 0.4,
+    "amount_reached": 0.75
+   },
+   "possible": {
+    "n": 6,
+    "share": 0.03,
+    "off_same_way": 0.5,
+    "below_some": 0.667
+   },
+   "ok": {
+    "n": 4,
+    "share": 0.02,
+    "off_same_way": 0.0,
+    "below_some": 1.0
+   },
+   "fine": {
+    "n": 57,
+    "share": 0.284,
+    "off_same_way": 0.0,
+    "below_some": 0.93
+   },
+   "uncertain": {
+    "n": 35,
+    "share": 0.174,
+    "off_same_way": 0.0,
+    "below_some": 0.714
+   }
+  }
+ },
+ "chosen_on": {
+  "正背面.now": {
+   "sure": {
+    "n": 198,
+    "share": 0.295,
+    "off_same_way": 0.985,
+    "below_some": 0.146,
+    "same_way": 1.0,
+    "amount_reached": 0.854
+   },
+   "likely": {
+    "n": 94,
+    "share": 0.14,
+    "off_same_way": 0.734,
+    "below_some": 0.564,
+    "same_way": 0.936,
+    "amount_reached": 0.649
+   },
+   "possible": {
+    "n": 88,
+    "share": 0.131,
+    "off_same_way": 0.614,
+    "below_some": 0.5,
+    "same_way": 0.83
+   },
+   "fine": {
+    "n": 174,
+    "share": 0.259,
+    "off_same_way": 0.184,
+    "below_some": 0.989,
+    "same_way": 0.747
+   },
+   "uncertain": {
+    "n": 117,
+    "share": 0.174,
+    "off_same_way": 0.291,
+    "below_some": 0.889,
+    "same_way": 0.607
+   }
+  },
+  "正背面.strict": {
+   "sure": {
+    "n": 136,
+    "share": 0.203,
+    "off_same_way": 1.0,
+    "below_some": 0.029,
+    "same_way": 1.0
+   },
+   "likely": {
+    "n": 63,
+    "share": 0.094,
+    "off_same_way": 0.952,
+    "below_some": 0.238,
+    "same_way": 0.984
+   },
+   "uncertain": {
+    "n": 472,
+    "share": 0.703,
+    "off_same_way": 0.398,
+    "below_some": 0.811,
+    "same_way": 0.767
+   }
+  },
+  "侧面.now": {
+   "sure": {
+    "n": 31,
+    "share": 0.397,
+    "off_same_way": 0.935,
+    "below_some": 0.129,
+    "amount_reached": 0.871
+   },
+   "likely": {
+    "n": 8,
+    "share": 0.103,
+    "off_same_way": 0.75,
+    "below_some": 0.375,
+    "amount_reached": 0.75
+   },
+   "possible": {
+    "n": 3,
+    "share": 0.038,
+    "off_same_way": 0.333,
+    "below_some": 0.667
+   },
+   "fine": {
+    "n": 21,
+    "share": 0.269,
+    "off_same_way": 0.0,
+    "below_some": 0.905
+   },
+   "uncertain": {
+    "n": 15,
+    "share": 0.192,
+    "off_same_way": 0.0,
+    "below_some": 0.8
+   }
+  }
+ },
+ "checked_on": {
+  "正背面.now": {
+   "sure": {
+    "n": 173,
+    "share": 0.258,
+    "off_same_way": 0.954,
+    "below_some": 0.173,
+    "same_way": 0.994,
+    "amount_reached": 0.844
+   },
+   "likely": {
+    "n": 108,
+    "share": 0.161,
+    "off_same_way": 0.796,
+    "below_some": 0.519,
+    "same_way": 0.963,
+    "amount_reached": 0.741
+   },
+   "possible": {
+    "n": 90,
+    "share": 0.134,
+    "off_same_way": 0.522,
+    "below_some": 0.711,
+    "same_way": 0.8
+   },
+   "ok": {
+    "n": 4,
+    "share": 0.006,
+    "off_same_way": 0.0,
+    "below_some": 1.0,
+    "same_way": 0.75
+   },
+   "fine": {
+    "n": 168,
+    "share": 0.251,
+    "off_same_way": 0.155,
+    "below_some": 0.982,
+    "same_way": 0.72
+   },
+   "uncertain": {
+    "n": 127,
+    "share": 0.19,
+    "off_same_way": 0.457,
+    "below_some": 0.764,
+    "same_way": 0.693
+   }
+  },
+  "正背面.strict": {
+   "sure": {
+    "n": 112,
+    "share": 0.167,
+    "off_same_way": 1.0,
+    "below_some": 0.027,
+    "same_way": 1.0
+   },
+   "likely": {
+    "n": 67,
+    "share": 0.1,
+    "off_same_way": 0.94,
+    "below_some": 0.254,
+    "same_way": 0.97
+   },
+   "ok": {
+    "n": 4,
+    "share": 0.006,
+    "off_same_way": 0.0,
+    "below_some": 1.0,
+    "same_way": 0.75
+   },
+   "uncertain": {
+    "n": 487,
+    "share": 0.727,
+    "off_same_way": 0.425,
+    "below_some": 0.805,
+    "same_way": 0.78
+   }
+  },
+  "侧面.now": {
+   "sure": {
+    "n": 48,
+    "share": 0.39,
+    "off_same_way": 0.875,
+    "below_some": 0.188,
+    "amount_reached": 0.875
+   },
+   "likely": {
+    "n": 12,
+    "share": 0.098,
+    "off_same_way": 0.75,
+    "below_some": 0.417,
+    "amount_reached": 0.75
+   },
+   "possible": {
+    "n": 3,
+    "share": 0.024,
+    "off_same_way": 0.667,
+    "below_some": 0.667
+   },
+   "ok": {
+    "n": 4,
+    "share": 0.033,
+    "off_same_way": 0.0,
+    "below_some": 1.0
+   },
+   "fine": {
+    "n": 36,
+    "share": 0.293,
+    "off_same_way": 0.0,
+    "below_some": 0.944
+   },
+   "uncertain": {
+    "n": 20,
+    "share": 0.163,
+    "off_same_way": 0.0,
+    "below_some": 0.65
+   }
+  }
+ }
+}

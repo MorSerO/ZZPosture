@@ -281,8 +281,8 @@ class Checkup(unittest.TestCase):
 
     def test_straight_person_gets_base_training(self):
         s, d = self.check(); self.assertNotIn('off', {c['state'] for c in s.photos['photo1'].checkup}); text = self.submit(s)['report_markdown']
-        # 旧夹具的肩线为 0±3°，范围跨过 1.5° 分界，不能断言两肩一样高。
-        self.assertIn('部分项目待复核', text)
+        # 假人体的肩线为 0±3°：范围跨过 1.5° 分界，不能断言两肩一样高，只能说没看出明显偏差
+        self.assertIn('没看出明显偏差的：**', text)
         self.assertNotIn('两肩一样高', text)
         self.assertIn('靠墙站', text)
         clear = session(halfwidth=0.5)
@@ -438,13 +438,14 @@ class Report(unittest.TestCase):
         from posture_harness import report
         rows = [{'says': '头往右歪', 'train': ['neck_side_stretch'], 'focus': '颈侧拉伸时，头往左边歪，多拉右侧的脖子', 'rank': 2.0},
                 {'says': '高低肩，右肩低、左肩高', 'train': ['neck_side_stretch'], 'focus': '颈侧拉伸多拉偏高的左侧', 'rank': 0.7}]
-        saved = report.checkup.off; report.checkup.off = lambda *a, **k: rows
+        saved = report.checkup.off, report.checkup.maybe; report.checkup.off = lambda *a, **k: rows
+        report.checkup.maybe = lambda *a, **k: [{'says': '可能头偏向左边', 'train': ['neck_side_stretch'], 'rank': 0.7}]   # 约七成把握的不带“重点”
         try:
             text = '\n'.join(report._training(None, {'training': [{'exercise': 'neck_side_stretch', 'why': ''}]}, ()))
         finally:
-            report.checkup.off = saved
+            report.checkup.off, report.checkup.maybe = saved
         self.assertEqual(text.count('重点：'), 1); self.assertIn('多拉右侧的脖子', text); self.assertNotIn('偏高的左侧', text)
-        self.assertIn('头往右歪；高低肩', text)   # 两个偏差仍都列在“针对”里
+        self.assertIn('头往右歪；高低肩', text); self.assertIn('可能头偏向左边', text)   # 两个偏差仍都列在“针对”里
 
     def test_every_photo_is_accounted_for(self):
         s = session(photos=2); prepare(s); self.assertIn('photo2', ' '.join(self.submit(s)['problems']))

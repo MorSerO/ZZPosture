@@ -67,10 +67,13 @@ CLAIM_PATTERNS = {
 }
 
 
+CROOKED = re.compile(r'高低肩|偏高|偏低|高一|低一|肩高|肩低|胯高|胯低|不平|不一样高|歪|斜|倾|前伸|前探|后仰')
+
+
 def _unsupported_claims(rows, text, where):
     problems = []
     for row in rows:
-        if row['state'] not in ('conflict', 'uncertain', 'lost', 'possible'):
+        if row['state'] not in ('conflict', 'uncertain', 'lost', 'possible', 'fine'):
             continue
         pattern = CLAIM_PATTERNS.get(row['item'])
         for clause in re.split(r'[，,。；;！!？?\n]', text):
@@ -79,6 +82,8 @@ def _unsupported_claims(rows, text, where):
             if row['state']=='possible' and re.search('可能|疑似', clause):
                 continue
             claim = pattern and re.search(pattern, clause)
+            if row['state'] == 'fine' and claim and (NO.search(re.sub('不平|不一样高', '歪', clause)) or not CROOKED.search(clause)):   # 说端正或没看出偏差都可以，不能说歪
+                continue
             side_tip = row['state']=='conflict' and re.search(r'(多拉|加强|重点练|多练).{0,6}[左右]', clause)
             if claim or side_tip:
                 problems.append(f"{where}：{row['name']}缺少一致证据，不能写成明确结论或单侧练习")
@@ -154,10 +159,12 @@ def check(session, report):
     problems += check_text(session, report['summary'], 'summary'); hit = ABOUT_PHOTO.search(report['summary'])
     if hit and len(skipped) < len(session.photos):
         problems.append(f'summary：这里只说体态和最值得改的地方，不要谈照片和测量的问题（“{hit.group()}”）')
-    blocked = fusion.blocked_refs(session, checkup.found(session, skipped))
+    blocked = fusion.blocked_refs(session, checkup.found(session, skipped)); likely = {ref for c in checkup.maybe(session, skipped) for ref in c.get('refs', [f"{c['photo']}.{c['measure']}"])}
     for i, f in enumerate(report['findings']):
         if f['measure'] in blocked or f['measure'].partition('.')[0] in skipped:
             problems.append(f"{f['measure']} 缺乏一致证据，不能作为确定发现")
+        if f['measure'] in likely and not re.search('可能|疑似', f['text']):
+            problems.append(f"{f['measure']} 只有约七成把握，文字里要写“可能”")
         where = f"findings[{i}]（{f['measure']}）"; m = lookup_measure(session, f['measure']); problems += check_text(session, f['text'], where)
         if m is None:
             problems.append(f'{where}：这个指标没有测过'); continue
@@ -269,14 +276,19 @@ def _checkup(session, report, skipped):
             L += [f"  - 这样调整：{c['fix']}。", f"  - 常见情况：{c['often'].removeprefix('常见于')}。"]
     rest = checkup.found(session, skipped); fine = list(dict.fromkeys(c['says'] for c in rest if c['state'] == 'ok')); lost = {}
     for c in rest:
-        if c['state'] == 'lost':
+        if c['state'] in ('lost', 'uncertain'):
             lost.setdefault(c['says'], []).append(c['name'])
-        elif c['state'] in ('possible', 'uncertain', 'conflict', 'separate'):
+        elif c['state'] in ('conflict', 'separate'):
             L.append(f"- **{c['name']}**：{c['says']}。")
         if c.get('support'):
             L.append(f"  - {c['name']} · {c['support']}（{'、'.join(r.split('.')[0] for r in c['refs'])}）")
     if mild:
         L.append('- **还有轻微的：**' + '；'.join(f"{c['says']}（{checkup.SURE[c['sure']]}）" for c in mild) + '。先练上面几项，复查时再看这些。')
+    likely = checkup.maybe(session, skipped); clear = list(dict.fromkeys(c['name'] for c in rest if c['state'] == 'fine'))
+    if likely:
+        L.append(f"- **可能有的（约七成把握）：**{'；'.join(dict.fromkeys(c['says'].removeprefix('可能') for c in likely))}。先当参考，换一天按同样站法再拍一张；两次都往同一边偏，再当回事。")
+    if clear:
+        L.append(f"- **没看出明显偏差的：**{'、'.join(clear)}。很小的偏差这张照片分不出来。")
     if fine:
         L.append(f"- **端正的：**{'；'.join(fine)}。")
     L += [f"- **说不准的：**{'、'.join(dict.fromkeys(names))}（{why}）。" for why, names in lost.items()]
@@ -284,12 +296,12 @@ def _checkup(session, report, skipped):
 
 
 def _training(session, report, skipped):
-    table = knowledge.table('exercises'); rows = checkup.off(session, report, skipped); L = []
+    table = knowledge.table('exercises'); rows = checkup.off(session, report, skipped) + checkup.maybe(session, skipped); L = []
     for n, t in enumerate(report['training'], 1):
         e = table[t['exercise']]; aims = list(dict.fromkeys(c['says'] for c in rows if t['exercise'] in c['train'])); source = e.get('source')
         # “重点”说的是练哪一侧。几个偏差可能指向相反的两侧（例如头往右歪要多拉右侧，左肩高要多拉左侧），
         # 合在一起会自相矛盾，所以只用最该管的那一项（rows 已按该管的程度排好）
-        focus = next((c['focus'] for c in rows if c['focus'] and t['exercise'] in c['train'] and e['name'] in c['focus']), '')
+        focus = next((c['focus'] for c in rows if c.get('focus') and t['exercise'] in c['train'] and e['name'] in c['focus']), '')
         L += [f"- **{n}. {e['name']}**（{e['dose']}，{e['days']}）", f"  - 做法：{e['do']}"] + ([f"  - 重点：{focus}。"] if focus else []) + [f"  - 练哪里：{e['works']}" + (f"。针对：{'；'.join(aims)}" if aims else '')]
         if t.get('why'):
             L.append(f"  - 为什么：{fill(session, t['why'])}")

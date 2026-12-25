@@ -45,48 +45,49 @@ def _row(name, scene):
 
 
 def classify(item, m, scene):
-    """Distinguish evidence for equivalence from lack of evidence for a difference."""
+    """一项测量说明什么。各档的界线用带人工标注的站立照检验过，见 evaluation/分级检验.md。
+
+    off：偏差大于 95%（很有把握）或 80%（八成以上）范围；possible：只大于 50% 范围（约七成），只说可能，不分程度。
+    ok：整个 95% 范围都在分界以内，可以说端正；fine：80% 范围到不了“有些”，只能说没看出明显偏差；其余 uncertain。
+    """
     unknown = {'state': 'uncertain', 'says': '证据不足，暂时无法分辨'}
     if m.get('status') == 'unusable':
         return {'state': 'lost', 'says': m['reason']}
-    r95, r80 = m.get('range95'), m.get('range80')
-    if r95 is None or r80 is None or not 0 <= r80 <= r95 or not np.isfinite(r95):
+    r95, r80, r50 = m.get('range95'), m.get('range80'), m.get('range50')
+    if r95 is None or r80 is None or not np.isfinite(r95) or not 0 <= r80 <= r95:
         return unknown
-    ok = {'state': 'ok', 'says': item['ok']}
+    r50 = r80 if r50 is None else r50
     if item['mode'] == 'zero':
-        value = abs(m['value'])
-        threshold = item['grades'][0]
-        if value + r95 < threshold:
-            return ok
-        if value - r80 <= threshold:
-            return unknown
-        way = m['raw_direction']
-        way = 'inward' if '内侧' in way else 'outward' if '外侧' in way else 'side'
+        value = gap = abs(m['value'])
+        least, some = item['grades'][:2]
+        ok, fine = value + r95 < least, value + r80 < some
+        words = m['raw_direction']
+        way = None if value < least else 'inward' if '内侧' in words else 'outward' if '外侧' in words else 'side'
         amount = sum(value >= limit for limit in item['grades'])
-        decisive = value - r95 > threshold
     else:
         row = _row(m['measure'], scene)
         value = m.get('signed')
         if not row or value is None or not np.isfinite(value):
             return unknown
-        # Invert the existing interpolated 20th and 80th percentile reference limits.
+        # 和同类站立照比：最靠外的两成算偏，最靠外的一成算明显；把握看离中间值多远
         q = row['quantiles']
         lo, hi = np.interp([20, 80], [5, 10, 25, 50, 75, 90, 95], q)
+        low, high = q[1], q[5]
         if item['min']:
-            lo, hi = min(lo, -item['min']), max(hi, item['min'])
-        if value - r95 > lo and value + r95 < hi:
-            return ok
-        if value - r80 > hi:
-            way, decisive = 'forward', value - r95 > hi
-        elif value + r80 < lo:
-            way, decisive = 'backward', value + r95 < lo
-        else:
-            return unknown
+            lo, hi, low, high = min(lo, -item['min']), max(hi, item['min']), min(low, -item['min']), max(high, item['min'])
+        ok, fine = lo < value - r95 and value + r95 < hi, low < value - r80 and value + r80 < high
+        way = 'forward' if value >= hi else 'backward' if value <= lo else None
+        gap = abs(value - q[3])
         amount = 3 if value >= q[5] or value <= q[1] else 2
-    if way not in item['outcomes']:
-        return unknown
-    return {'state': 'off' if decisive else 'possible', 'way': way, 'amount': amount,
-            'sure': 'sure' if decisive else 'likely'}
+    if way in item['outcomes'] and gap > r50:
+        if gap > r80:
+            sure = 'sure' if gap > r95 else 'likely'
+            # 八成把握时说“明显”，对照人工标注只有四成真的到明显，所以最多说“有些”
+            return {'state': 'off', 'way': way, 'amount': amount if sure == 'sure' else min(amount, 2), 'sure': sure}
+        return {'state': 'possible', 'way': way, 'amount': 1, 'sure': 'possible'}
+    if ok:
+        return {'state': 'ok', 'says': item['ok']}
+    return {'state': 'fine', 'says': '没看出明显偏差'} if fine else unknown
 
 
 def _words(text, side):
@@ -114,7 +115,7 @@ def run(photo, size, posture):
         if m.get('askew'):
             out.append({**entry, 'state': 'lost', 'says': '身体朝镜头转了一些，头的前后位置说不准'}); continue
         decision = classify(item, m, scene)
-        if decision['state'] in ('ok', 'uncertain'):
+        if decision['state'] in ('ok', 'fine', 'uncertain'):
             out.append({**entry, **decision})
             continue
         way, amount, sure = decision['way'], decision['amount'], decision['sure']
@@ -126,17 +127,16 @@ def run(photo, size, posture):
         if (way == 'side' and not side) or (scene.get('mirrored') is None and way in ('side', 'inward', 'outward')):
             out.append({**entry, 'state': 'uncertain', 'says': '请确认照片是否镜像，暂不判断左右'})
             continue
-        if decision['state'] == 'possible':
-            text = _words(item['outcomes'][way]['says'], side)
-            out.append({**entry, **decision, 'side': side, 'says': '可能有偏差，待复核：' + text})
-            continue
         o = item['outcomes'][way]
+        if decision['state'] == 'possible':   # 只作参考：可以选练两侧都练的动作，不指定重点练哪一侧
+            out.append({**entry, **decision, 'side': side, 'says': '可能' + _words(o['says'], side), 'train': o['train'], 'rank': WEIGHT[sure]})
+            continue
         out.append({**entry, 'state': 'off', 'way': way, 'side': side, 'says': _words(o['says'], side), 'amount': amount, 'sure': sure, 'value': f"约 {m['value']:.1f}°" if m['unit'] == '°' else '',
                     'fix': _words(o['fix'], side), 'often': o['often'], 'train': o['train'], 'focus': _words(o.get('focus'), side), 'rank': amount * WEIGHT[sure]})
     for c in out:   # 说的是同一件事时只留更明显的一项
-        twin = knowledge.table('checkup')['items'][c['item']].get('same_as'); other = next((x for x in out if x['item'] == twin and x['state'] == 'off'), None)
-        if c['state'] == 'off' and other and (other['way'], other['side']) == (c['way'], c['side']):
-            (c if c['rank'] <= other['rank'] else other)['state'] = 'merged'
+        twin = knowledge.table('checkup')['items'][c['item']].get('same_as'); other = next((x for x in out if x['item'] == twin and x['state'] in ('off', 'possible')), None)
+        if c['state'] in ('off', 'possible') and other and (other['way'], other['side']) == (c['way'], c['side']):
+            min(c, other, key=lambda x: (x['state'] == 'off', x['rank']))['state'] = 'merged'
     photo.checkup = out
     return out
 
@@ -173,6 +173,13 @@ def off(session, report=None, skipped=()):
     return sorted(rows, key=lambda c: -c['rank'])
 
 
+def maybe(session, skipped=()):
+    """约七成把握的项目，只作参考。"""
+    if len(set(session.photos) - set(skipped)) > 1 and not session.same_person:
+        return []
+    return [c for c in found(session, skipped) if c['state'] == 'possible']
+
+
 def checked(session, skipped=()):
     return [k for k, p in session.photos.items() if k not in skipped and p.checkup]
 
@@ -185,7 +192,7 @@ def main(session, skipped=()):
 def choices(session, report=None, skipped=()):
     """可以安排的练习：{练习: 针对哪些偏差}；没有偏差的用基础练习。"""
     out = {}
-    for c in off(session, report, skipped):
+    for c in off(session, report, skipped) + maybe(session, skipped):
         for e in c['train']:
             out.setdefault(e, []).append(c['says'])
     for e in knowledge.table('checkup')['base']:
@@ -194,13 +201,13 @@ def choices(session, report=None, skipped=()):
 
 
 def suggest(session, report=None, skipped=()):
-    """默认安排：先照顾最明显的偏差，每项轮流取，再用基础练习补到至少四个。"""
+    """默认安排：先照顾最明显的偏差，每项轮流取；不到四个时先用可能有的项目补，再用基础练习补。"""
     rows = [c['train'] for c in off(session, report, skipped)]; out = []
     for depth in range(4):
         for train in rows:
             if depth < len(train) and train[depth] not in out and len(out) < LIMIT:
                 out.append(train[depth])
-    for e in knowledge.table('checkup')['base']:
+    for e in [e for c in maybe(session, skipped) for e in c['train'][:1]] + knowledge.table('checkup')['base']:
         if len(out) < 4 and e not in out:
             out.append(e)
     return out
@@ -210,15 +217,17 @@ def headline(session, report=None, skipped=()):
     """一句话总评，由程序写，免得说重或说轻。"""
     rows = off(session, report, skipped); body = [c for c in rows if c['part'] != '五官']; face = [c for c in rows if c['part'] == '五官']; big = [c for c in body if c['amount'] >= 2]; small = [c for c in body if c['amount'] == 1]; names = lambda cs: '；'.join(dict.fromkeys(c['says'] for c in cs)); total = len([c for c in found(session, skipped) if c['state'] != 'lost']); short = lambda cs: names(cs[:4]) + ('等' if len(cs) > 4 else '')
     parts = [f'从头到脚查了 {total} 项。']
-    unsure = any(c['state'] in ('possible','uncertain','lost','conflict','separate') for c in found(session, skipped))
+    unsure = len([c for c in found(session, skipped) if c['state'] in ('uncertain', 'conflict', 'separate')]); likely = maybe(session, skipped)
     if big:
         parts.append(f'最该管的：{short(big)}。')
     elif unsure:
-        parts.append('部分项目待复核，详见下方。')
+        parts.append(f'能分清的项目里没看出明显的歪斜，另有 {unsure} 项分不清。')
     else:
         parts.append('没有比较明显的歪斜。')
     if small:
         parts.append(f'轻微的：{short(small)}。')
+    if likely:
+        parts.append(f"可能有的（约七成把握）：{'；'.join(dict.fromkeys(c['says'].removeprefix('可能') for c in likely))}。")
     if face:
         parts.append(f'五官：{names(face)}。')
     return ''.join(parts)
@@ -226,9 +235,11 @@ def headline(session, report=None, skipped=()):
 
 def brief(c):
     """给 LLM 看的一项。"""
+    if c['state'] == 'possible':
+        return {'item': c['name'], 'state': 'possible', 'measure': c['measure'], 'result': c['says'], 'sureness': SURE['possible'], 'train': c['train'], 'support': c.get('support')}
     if c['state'] != 'off':
         return {'item': c['name'], 'state': c['state'], 'result': c['says'],
-                'unknown': c['state'] != 'ok', 'support': c.get('support')}
+                'unknown': c['state'] not in ('ok', 'fine'), 'support': c.get('support')}
     return {'item': c['name'], 'measure': c['measure'], 'result': c['says'], 'how_much': AMOUNT[c['amount']], 'sureness': SURE[c['sure']], 'often': c['often'], 'train': c['train']}
 
 
